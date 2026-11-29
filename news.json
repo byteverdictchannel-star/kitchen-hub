@@ -1,33 +1,33 @@
 {
- "updated": "2026-11-29T03:19:02+00:00",
+ "updated": "2026-11-29T12:11:04+00:00",
  "items": [
   {
-   "title": "Netanyahu proposes rotational govt as he fights for survival",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T03:07:13+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss"
-  },
-  {
-   "title": "Videos capture 5.0 earthquake across Los Angeles area",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T23:41:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUm5ySFIySUhpemtTWUlJT2dfTmswaGFtWEpPakE2X3czcTFwQzdzcUtoNXloNWpsSEFHeFB2MjMwdlpDRWUxVzZLY3BMdnRUYlM1d3c0N1BrQl8zYTBlN0dZRDN0MG54R19haTQ2RXdnMnFJMGUwWUNYSXNDLTZ4WWItVnVLSDh6N2pMVkJpeUlvNmR3QmxjcTM1Rk1XeFlFMVJj?oc=5"
-  },
-  {
-   "title": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen",
+   "title": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 47 ans après son décès",
    "source": "franceinfo",
    "lang": "fr",
-   "time": "2026-11-28T22:12:37+00:00",
-   "link": "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html#xtor=RSS-3-[lestitres]"
+   "time": "2026-11-29T12:04:48+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "title": "Reconstruction: How America rewrote the end of slavery",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T11:26:00+00:00",
+   "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss"
+  },
+  {
+   "title": "Orgoglio e Pregiudizio, arriva la serie Netflix con Emma Corrin e Jack Lowden",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T10:58:46+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/orgoglio-e-pregiudizio-arriva-la-serie-netflix-con-emma-corrin-e-jack-lowden_4bdf63a8-6b16-4ab0-9e8a-6851944f9774.html"
+  },
+  {
+   "title": "Israeli leadership rivals hold talks to break election deadlock",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-11-28T18:01:05+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+   "time": "2026-11-29T09:15:55+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "breaking": null,
@@ -45,64 +45,66 @@
    "channelId": "UC1mX9vuLOYf8fhaXS_KcDRg"
   }
  },
- "errors": [],
+ "errors": [
+  "CNN: HTTP Error 503: Service Unavailable"
+ ],
  "alerted": [],
  "phone": [
   {
-   "title": "Netanyahu proposes rotational govt as he fights for survival",
+   "title": "Reconstruction: How America rewrote the end of slavery",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-11-29T03:07:13+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss"
+   "time": "2026-11-29T11:26:00+00:00",
+   "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss"
   },
   {
-   "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-11-29T03:03:48+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss"
+   "time": "2026-11-29T10:50:38+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
   },
   {
-   "title": "Videos capture 5.0 earthquake across Los Angeles area",
-   "source": "CNN",
+   "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+   "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-11-28T23:41:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUm5ySFIySUhpemtTWUlJT2dfTmswaGFtWEpPakE2X3czcTFwQzdzcUtoNXloNWpsSEFHeFB2MjMwdlpDRWUxVzZLY3BMdnRUYlM1d3c0N1BrQl8zYTBlN0dZRDN0MG54R19haTQ2RXdnMnFJMGUwWUNYSXNDLTZ4WWItVnVLSDh6N2pMVkJpeUlvNmR3QmxjcTM1Rk1XeFlFMVJj?oc=5"
+   "time": "2026-11-29T10:38:29+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss"
   },
   {
-   "title": "Spanish voters reflect on their choices ahead of elections",
-   "source": "CNN",
+   "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+   "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-11-28T23:04:17+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTRseW8wY25DMk9aNWhoT01zTWJrMmdGREtRUEZrcFEtSkJGb005c2VSSFZGUjZEemZxUElmeTRVeWt4Rm1RNWw3STdZRDZLMnN2aGRqcHZLcUd2a1BwNm9IWURNQi1TazlFSXAzZGZVeFd1OG5NM3l6MDdDYjBCbkt2dG5GSVRhV19hQw?oc=5"
+   "time": "2026-11-29T10:35:29+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss"
   },
   {
-   "title": "Mariano Rivera joins holiday shoppers in New Jersey",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T22:23:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdTJqQ3pBTnFHSzRwTm45TkVTTk90amRmMm11eXRucUJidGNJVE5Tejk2ZTVKeUZZQ3VLdVJXRmo4ZF81dUFILW1SenlXSzRwcW43aWM1Y3dyVEVZMW1NaEZrcmg2STZYcEJHWXh6NWxJUXVIdzBfSXlqMHVBX2FRU0llQjJ0dHRr?oc=5"
-  },
-  {
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "title": "Israeli leadership rivals hold talks to break election deadlock",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-11-28T18:01:05+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+   "time": "2026-11-29T09:15:55+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "title": "Why Spain's election is so important",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-11-28T16:53:20+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+   "time": "2026-11-29T08:41:47+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+   "title": "Spaniards vote in general election with PM Sanchez in tight race",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-11-28T16:18:58+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss"
+   "time": "2026-11-29T08:04:28+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Google halts 'illegal construction' of Belgian AI data centre",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T02:28:05+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -159,66 +161,67 @@
   "since": "2026-11-28T22:00+04:00",
   "items": [
    {
-    "title": "The AirTag is still our go-to Bluetooth tracker, and it’s 38% off on Black Friday",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjRvclgwWjh0a1BEVTBRdkdJdnh4OGdTLXk4QzdKa3ZHQkt6dVdETUV5LXI3U1VUOG5KQVprZGJYM0NxRE81VldVMEVMNDJtTldJVk5wTENEVXNqOXZFdEJuR2F2MUlNaVBlVDRBZ01saGlfb1lFeERNUDA4Uno4MkZDempSc1BFRnBNeg?oc=5",
-    "time": "2026-11-28T18:00:00+00:00",
-    "sources": [
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Netanyahu proposes rotational govt as he fights for survival",
+    "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
-    "time": "2026-11-29T03:07:13+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+    "time": "2026-11-28T20:57:51+00:00",
     "sources": [
-     "Al Jazeera"
+     "Al Jazeera",
+     "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-    "time": "2026-11-29T03:03:48+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen",
+    "title": "En Israël, Benyamin Nétanyahou rencontre Gadi Eisenkot dimanche pour négocier en vue de former un gouvernement",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-11-28T22:12:37+00:00",
+    "link": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-11-29T06:09:06+00:00",
     "sources": [
      "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "La Russa, sincera e affettuosa vicinanza al ministro Roccella",
-    "source": "ANSA",
-    "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/la-russa-sincera-e-affettuosa-vicinanza-al-ministro-roccella_42cfe6c0-919b-4b7f-b158-abf89bcd7a3e.html",
-    "time": "2026-11-28T22:09:39+00:00",
+    "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+    "time": "2026-11-29T04:50:30+00:00",
     "sources": [
-     "ANSA"
+     "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Meloni, si vergogni chi ha superato limite decenza, vicina a Roccella",
+    "title": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 47 ans après son décès",
+    "source": "franceinfo",
+    "lang": "fr",
+    "link": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-11-29T12:04:48+00:00",
+    "sources": [
+     "franceinfo"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Reconstruction: How America rewrote the end of slavery",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
+    "time": "2026-11-29T11:26:00+00:00",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Orgoglio e Pregiudizio, arriva la serie Netflix con Emma Corrin e Jack Lowden",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/meloni-si-vergogni-chi-ha-superato-limite-decenza-vicina-a-roccella_624abe99-568a-4868-9721-00a43fdf0857.html",
-    "time": "2026-11-28T22:05:45+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/orgoglio-e-pregiudizio-arriva-la-serie-netflix-con-emma-corrin-e-jack-lowden_4bdf63a8-6b16-4ab0-9e8a-6851944f9774.html",
+    "time": "2026-11-29T10:58:46+00:00",
     "sources": [
      "ANSA"
     ],
@@ -230,66 +233,67 @@
   "since": "2026-11-28T22:00+04:00",
   "items": [
    {
-    "title": "The AirTag is still our go-to Bluetooth tracker, and it’s 38% off on Black Friday",
-    "source": "CNN",
+    "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+    "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjRvclgwWjh0a1BEVTBRdkdJdnh4OGdTLXk4QzdKa3ZHQkt6dVdETUV5LXI3U1VUOG5KQVprZGJYM0NxRE81VldVMEVMNDJtTldJVk5wTENEVXNqOXZFdEJuR2F2MUlNaVBlVDRBZ01saGlfb1lFeERNUDA4Uno4MkZDempSc1BFRnBNeg?oc=5",
-    "time": "2026-11-28T18:00:00+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+    "time": "2026-11-28T20:57:51+00:00",
     "sources": [
-     "CNN"
+     "Al Jazeera",
+     "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "Netanyahu proposes rotational govt as he fights for survival",
+    "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
-    "time": "2026-11-29T03:07:13+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-    "time": "2026-11-29T03:03:48+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+    "time": "2026-11-29T04:50:30+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+    "title": "Reconstruction: How America rewrote the end of slavery",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
-    "time": "2026-11-29T01:53:50+00:00",
+    "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
+    "time": "2026-11-29T11:26:00+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Police officer set on fire during Albania protests",
+    "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
-    "time": "2026-11-29T01:47:57+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+    "time": "2026-11-29T10:50:38+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Men in Vienna rally against violence towards women",
+    "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-    "time": "2026-11-29T01:08:17+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+    "time": "2026-11-29T10:38:29+00:00",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+    "time": "2026-11-29T10:35:29+00:00",
     "sources": [
      "Al Jazeera"
     ],
@@ -299,6 +303,356 @@
  },
  "breakingLog": [],
  "history": [
+  {
+   "title": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 47 ans après son décès",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T12:04:48+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Le RN reste \"un parti refuge pour les identitaires\", selon le patron du Conseil représentatif des institutions juives de France",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T11:44:30+00:00",
+   "link": "https://www.franceinfo.fr/politique/front-national/le-rn-reste-un-parti-refuge-pour-les-identitaires-selon-le-patron-du-conseil-representatif-des-institutions-juives-de-france_8305545.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Reconstruction: How America rewrote the end of slavery",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T11:26:00+00:00",
+   "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss"
+  },
+  {
+   "title": "Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T11:24:01+00:00",
+   "link": "https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Sept nouveaux jihadistes français ont été condamnés à la perpétuité en Irak, dont Quentin Le Brun",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T11:21:06+00:00",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-ont-ete-condamnes-a-la-perpetuite-en-irak-dont-quentin-le-brun_8305548.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T11:00:03+00:00",
+   "link": "https://www.franceinfo.fr/politique/la-france-insoumise/alexis-corbiere-appelle-a-une-treve-generale-a-gauche-jusqu-a-la-victoire-totale_8305626.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T10:59:59+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Orgoglio e Pregiudizio, arriva la serie Netflix con Emma Corrin e Jack Lowden",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T10:58:46+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/orgoglio-e-pregiudizio-arriva-la-serie-netflix-con-emma-corrin-e-jack-lowden_4bdf63a8-6b16-4ab0-9e8a-6851944f9774.html"
+  },
+  {
+   "title": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T10:51:31+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T10:50:38+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
+  },
+  {
+   "title": "En Israël, Benyamin Nétanyahou rencontre Gadi Eisenkot dimanche pour négocier en vue de former un gouvernement",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T10:46:18+00:00",
+   "link": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "++ Tenta di strozzare la figlia di 8 anni, bimba in prognosi riservata ++",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T10:44:15+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/tenta-di-strozzare-la-figlia-di-8-anni-bimba-in-prognosi-riservata_14b32fac-4d5d-4f11-bc24-66c84032be41.html"
+  },
+  {
+   "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T10:38:29+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss"
+  },
+  {
+   "title": "Les prix des produits alimentaires vont augmenter, avertit le ministre du Commerce",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T10:37:19+00:00",
+   "link": "https://www.franceinfo.fr/economie/pouvoir-achat/les-prix-des-produits-alimentaires-vont-augmenter-avertit-le-ministre-du-commerce_8305458.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T10:35:29+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss"
+  },
+  {
+   "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T10:29:24+00:00",
+   "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss"
+  },
+  {
+   "title": "Marine Le Pen appelle les jeunes militants du RN à \"ne jamais se présenter comme des victimes\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T10:28:44+00:00",
+   "link": "https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T10:19:27+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+  },
+  {
+   "title": "Allergica al lattosio, 14enne uccisa da residui di mozzarella sulla pizza",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T10:18:06+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/allergica-al-lattosio-14enne-uccisa-da-residui-di-mozzarella-sulla-pizza_5be94d77-af69-4573-9605-efb2cf7bd53a.html"
+  },
+  {
+   "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T10:15:23+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss"
+  },
+  {
+   "title": "Le coup de pouce au smic sera d'\"au moins 0,6 %\", confirme le ministre du Travail",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T10:02:13+00:00",
+   "link": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Présidentielle 2027 : Marine Le Pen attendue dimanche matin à la foire des Hérolles dans la Vienne",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T09:52:41+00:00",
+   "link": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T09:40:55+00:00",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss"
+  },
+  {
+   "title": "\"La honte me reste dans la gorge\" : à son procès, la \"revenante\" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T09:40:26+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/la-honte-me-reste-dans-la-gorge-a-son-proces-la-revenante-emilie-konig-confrontee-a-ses-annees-de-radicalisation-islamiste-jusqu-au-jihad-en-syrie_8305146.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Pakistan’s donkey trade to China puts rural livelihoods at risk",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T09:40:14+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss"
+  },
+  {
+   "title": "Spanish journalist assaulted by Israeli settlers",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T09:39:27+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss"
+  },
+  {
+   "title": "Autour de ses saisissantes broderies, Sandrine Torredemer invite six artistes à sa table \"Esmorzar\" installée à la Slow Galerie Luxembourg",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T09:31:02+00:00",
+   "link": "https://www.franceinfo.fr/culture/mode/autour-de-ses-saisissantes-broderies-sandrine-torredemer-invite-six-artistes-a-sa-table-esmorzar-installee-a-la-slow-galerie-luxembourg_8264030.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Israeli leadership rivals hold talks to break election deadlock",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T09:15:55+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T09:05:49+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+  },
+  {
+   "title": "Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l'âge de 85 ans",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T08:59:39+00:00",
+   "link": "https://www.franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why Spain's election is so important",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T08:41:47+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T08:30:03+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss"
+  },
+  {
+   "title": "Spaniards vote in general election with PM Sanchez in tight race",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T08:04:28+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T08:04:10+00:00",
+   "link": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Spain votes in snap election dominated by housing and immigration issues",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T08:01:46+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss"
+  },
+  {
+   "title": "\"J'appréhende de le revoir, la dernière fois j'avais des yeux d'enfant\" : à Bordeaux, d'anciennes élèves se préparent au procès de leur instituteur jugé pour viols et agressions sexuelles",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T07:33:16+00:00",
+   "link": "https://www.franceinfo.fr/societe/pedocriminalite/temoignages-j-apprehende-de-le-revoir-la-derniere-fois-j-avais-des-yeux-d-enfant-a-bordeaux-d-anciennes-eleves-se-preparent-au-proces-de-leur-instituteur-juge-pour-viols-et-agressions-sexuelles_8304687.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T07:13:32+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss"
+  },
+  {
+   "title": "Is there still hope for democracy in the Middle East?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T07:11:21+00:00",
+   "link": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss"
+  },
+  {
+   "title": "Journalism is quietly stifled across Latin America",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T06:41:06+00:00",
+   "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss"
+  },
+  {
+   "title": "A Sainte-Soline, une manifestation dimanche pour protester contre une décision du gouvernement ouvrant la voie au remplissage de la mégabassine",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T06:09:06+00:00",
+   "link": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/megabassine/megabassine-de-sainte-soline/a-sainte-soline-une-manifestation-dimanche-pour-protester-contre-une-decision-du-gouvernement-ouvrant-la-voie-au-remplissage-de-la-megabassine_8304969.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Nvidia sans Jensen Huang, c'est comme les Bulls sans Michael Jordan\" : comment une crise de gouvernance dans le secteur de l'IA a fait trembler les marchés",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T06:00:15+00:00",
+   "link": "https://www.franceinfo.fr/internet/nvidia/recit-nvidia-sans-jensen-huang-c-est-comme-les-bulls-sans-michael-jordan-comment-une-crise-de-gouvernance-dans-le-secteur-de-l-ia-a-fait-trembler-les-marches_8302998.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T05:59:14+00:00",
+   "link": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T05:55:11+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Echanges tronqués\", \"propos déformés\", \"méthodes staliniennes\"... On décrypte la défense de Jordan Bardella face aux accusations d'antisémitisme",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T05:54:01+00:00",
+   "link": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/echanges-tronques-propos-deformes-methodes-staliniennes-on-decrypte-la-defense-de-jordan-bardella-face-aux-accusations-d-antisemitisme_8304696.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "È morto Mike Love, cofondatore dei Beach Boys",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T05:48:39+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_94e8c809-9a75-4413-b5bd-8a4e5341dc7b.html"
+  },
+  {
+   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T05:44:12+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
+  },
+  {
+   "title": "Spain votes as far right eyes first government role in half a century",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T04:50:30+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+  },
+  {
+   "title": "Eight European countries call on Palestinian Authority to hold elections",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T04:40:10+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss"
+  },
+  {
+   "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T04:14:06+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss"
+  },
+  {
+   "title": "Nissan importerà per la prima volta plug-in hybrid cinesi in Giappone",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T04:03:05+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/nissan-importera-per-la-prima-volta-plug-in-hybrid-cinesi-in-giappone_d0c613ad-367c-46d0-9d9f-a58fb734ff5e.html"
+  },
   {
    "title": "Netanyahu proposes rotational govt as he fights for survival",
    "source": "Al Jazeera",
@@ -312,6 +666,20 @@
    "lang": "en",
    "time": "2026-11-29T03:03:48+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss"
+  },
+  {
+   "title": "Google halts 'illegal construction' of Belgian AI data centre",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T02:28:05+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T02:17:31+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
@@ -335,11 +703,32 @@
    "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss"
   },
   {
+   "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T00:58:01+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Pilot ordered to abort landing as earthquake shakes LAX",
    "source": "Al Jazeera",
    "lang": "en",
    "time": "2026-11-29T00:25:48+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
+  },
+  {
+   "title": "Watch: Flight aborts landing at LAX due to earthquake",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T00:15:37+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T00:01:11+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
@@ -375,6 +764,13 @@
    "lang": "en",
    "time": "2026-11-28T23:37:11+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss"
+  },
+  {
+   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-28T23:14:55+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Spanish voters reflect on their choices ahead of elections",
@@ -475,6 +871,13 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZQTkZ6cDZmWmpTOWxyZkpRT3BJMFlQSm5LTEZDVnlkMUdDUlBHcFM5cC1HWWJENVlMakNEUjE2MmZFNm84Vzk2R3NfUGVCV2FhQnVYbThScmpBMnlHN01MbnI0TWg1NDBIdWpEanlPZDVmdW1RenV5SkRhYVNOcTB4c202cVk1WTMyamlnbmlrYUFXSEtEamZVMTl5d0k?oc=5"
   },
   {
+   "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-28T20:57:51+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Will Spain vote in the right wing for the first time in 50 years?",
    "source": "Al Jazeera",
    "lang": "en",
@@ -515,797 +918,6 @@
    "lang": "fr",
    "time": "2026-11-28T20:21:47+00:00",
    "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/c-est-une-double-peine-les-sinistres-du-nord-face-au-froid-apres-les-inondations_8305098.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Student-led protests turn violent in Albania",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T19:54:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUVYV1R0QkhUMVRib2J0SXpKaDZ4SW9ZMjFQRnNZdGhGcUpCT2lxMkpBTkFpM1N6eEJHQ1FUVDJwRDBnb3doLTBycEFwOWRzekhMYzZ1VmJXMnBQNkRpaDBQRzdZX3RGV21yNzNxdVB3SGxxN1o3VTJfb1BuNjdTWGNqTWZHTHRoeWRPXzNRekhWdWhMai1z?oc=5"
-  },
-  {
-   "title": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T19:53:11+00:00",
-   "link": "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T19:50:09+00:00",
-   "link": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Benyamin Nétanyahou propose à Gadi Eisenkot d’être le premier à occuper le poste de Premier ministre en cas d’accord sur un cabinet dirigé par alternance",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T19:24:49+00:00",
-   "link": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T19:17:10+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss"
-  },
-  {
-   "title": "Kiev, 'colpita unità di élite russa a Berdyansk, 30 morti e 70 feriti'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T19:16:29+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/kiev-colpita-unita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_b498477f-6280-4da0-bb5b-5bbec2f4950c.html"
-  },
-  {
-   "title": "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T19:09:02+00:00",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "The Changing Face of America",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T19:04:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb0ZGbHpuMUE0bmFGT3JfbTNySmQtWUh1VFoxQ3pqY0p3UE9YOWs0bWdNb2dnVmppWGU3Ti1obmhLWE9aQlluam9XVkpxeTdhTU9GaVNRdlpyNUJiV29IOEd6NzNNM2tnZlJqMENIdUxNeEtwZjRZYlJCaE1qVTN5RTBPY2d3V0dpcVNiZjUxd0xCYzgxSERrVQ?oc=5"
-  },
-  {
-   "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T18:48:52+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
-  },
-  {
-   "title": "Eisenkot, 'se Likud è pronto all'unità, invito Netanyahu a negoziati stasera stessa'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T18:46:31+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/eisenkot-se-likud-e-pronto-allunita-invito-netanyahu-a-negoziati-stasera-stessa_bea01a94-2af9-49a6-a23c-92a64b04992a.html"
-  },
-  {
-   "title": "Fragrance: Perfumes and Colognes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T18:40:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xc2lxTEk1OW9JcDJLYlJTMF9tckJDd0FpdkpFY2IwdkJPZ1RGUnhRWFEzOFViYXY3cVg1MWlkelQzTDlyZTF6OEtNNUFSRGdjNXo0TWh2aUdmWl9yakZWb1AxaWxUbmJoWm05WmVLMUY?oc=5"
-  },
-  {
-   "title": "How Ghanaian designer Kwame Adusei is shaping luxury fashion",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T18:38:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3BQNm1fRGJiaVIyemE3Z3FsdzZ6Z1d1QnJLemU5cnljNDMtRk1xMDBqc0IxS3lNOW1lSTUzRFE5bjZGdGNTMFczenp0Nnc3a3JmeGk2S29GclJuczdSdWNfOFJuUjZRaXY2RUhRMGJGb2NXdDhpZ3dHSHV2RndVZTlaS3BoMzN6aVh2SlN4b0NnZ0V4ZjgxSW5Ncw?oc=5"
-  },
-  {
-   "title": "Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T18:35:11+00:00",
-   "link": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T18:27:22+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss"
-  },
-  {
-   "title": "Terremoto di magnitudo 5.0 sulla costa, vicino a Los Angeles",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T18:16:28+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/terremoto-di-magnitudo-5.0-sulla-costa-vicino-a-los-angeles_04ca6d64-cc55-48f0-a388-269f7bcdb060.html"
-  },
-  {
-   "title": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T18:07:16+00:00",
-   "link": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T18:06:10+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
-  },
-  {
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-28T18:01:05+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Black Friday weatherproofing deals",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T18:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVi1INU9IX2hEMVVMOHV2UmNpc3R6VjdDRmZ0R0ZwVy1QWVJQVnhpckVIc0pFTmFBdWdkdzlkUEVtVmNSaEd5UUQwOHNlMGtEbW9RMDVXQU5CR1I3STVtRmZtYTF4NzZTUUgwUU5YTFJHWUNZQXlIV2taRFkyeEhhNmVneGdSdFFTTkp4TkFnZ1I?oc=5"
-  },
-  {
-   "title": "You can still score the best holiday gifts on sale with these 15 Black Friday deals",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:56:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb0JKTzdTV0pwN2tVcklMTURrTWtCakJYbW5hd2RDcjFNX3lVUm5fRTZsX0tWQmEzbG5QT0hFd2p6YlRubDNmS0lXXzFHZ0F3eTN2YlVEVmkxcGRPTlh1TUFjNEZmUTBMR1pEbkpGeHhoemcxQmJXWjJyTUhXNnRNMDh3?oc=5"
-  },
-  {
-   "title": "Running out of options, Israel’s Netanyahu offers power sharing deal to main rival Eisenkot",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:55:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QbXZlRDQ5YUU3RFQ0QXVSZzVxeGNlcXZTMVZiT3FqV01qcVBHelp1aE9RU1VZcGIzd0l2V1NraHBhTGpQbmx3T084Zk1LeDdEbDBSRWtQRUJRaWhFRXJORS1wY29OZEl5eXlIYktmcnVUX1R4Zjh5Y19WeDE?oc=5"
-  },
-  {
-   "title": "En Allemagne, un parti de gauche radicale approuve une collaboration ponctuelle avec l'extrême droite",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T17:50:12+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Katy Perry e Justin Trudeau, suite da 105.000 dollari sull'Orient Express",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T17:48:53+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/katy-perry-e-justin-trudeau-suite-da-105.000-dollari-sullorient-express_4f90c360-ce73-4765-b888-0ee18cb1dd3f.html"
-  },
-  {
-   "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:47:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5"
-  },
-  {
-   "title": "Strong earthquake strikes off the coast near Los Angeles",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:47:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01YXA3WGkxZEQtVFdFUnc4dUlGczhua0E4VUU4RThHZUVYTXY2NnR6M1NrUW0tYkJMVDBPU292V3FMc3o4RUF2SkVCTWRKNHEwVFZLS1RaSi0xOEVtVlBSbnpFWk5IUFFUeDRF?oc=5"
-  },
-  {
-   "title": "I found the best under-$50 deals to shop post-Black Friday",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:47:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWZSdGlRTVNpMGZOZnZxT2tKZFZITVg3YTd0ZVctQ1JEOTFIekNsc1E4S1ROMTl5NHBFODZzenh1d0xabjh1VWhLRlZlUTF2Z2Fzc1QwaFl4VHp6akRpT3VpUndXV3NmWVpWNFJfcUdGQlg1dTFVaGIwQzdqWDVxekdVMEJNcXc?oc=5"
-  },
-  {
-   "title": "Black Friday is over, but these luggage and travel deals are still live",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:45:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYU8tRUQzWHl4MkRkd3BaRjdNVlZWR0YzdzRsY3luN2Z6ZEJNR3lpRWVwRWFqbnNCaTdlUTdlT2ZzWm1FM1JnelhCQUlqUkpBZnVSdVF2WDJUYUlNX1NZZzdRZkhhamxMUkJDNUNkZ2V3a1hacnNBM1dmckdSMjdtdWVmRTdWWVM1MV9JZDZ5cw?oc=5"
-  },
-  {
-   "title": "Dozens reported killed in series of Myanmar air attacks",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T17:29:28+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
-  },
-  {
-   "title": "Uncommon Goods’ Black Friday sale is still filled with unique, personalizable gifts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:26:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUlvVDdOV3k3V1J6WkNxMUZra3pMbG1RdHUtai0yU0Z3TnZaVVYwYlZGNEt3OVJyWDhXelRhZ21SUGZmcTh2S0FQWDRTUTlvS1pBRUVBR3NlQmRDdHd1Zi1uT1docklubTVuRE8tWFl5eS1IcUNSdmhrWlUyd0VkMHZzSHd5WGVSdnZEaWV3?oc=5"
-  },
-  {
-   "title": "Black Friday is still going strong. Don’t miss these 21 deals on gifts and home decor from Etsy",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:26:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUgzeUZsTFBFNWlFR1dubFQ3RVNmV1VhOGxxUFNvczJ0bFc1MkRGMklwYTFGbHNUWkJZYlVBcmRVUWI3NGZTQU9uczkzaGNXUUxPZmZJWndkYzZoTDNFZ0hQcUVYMUUwQkxfMmRpdzAtRi1JblY3dWdCaEMzLUZNWA?oc=5"
-  },
-  {
-   "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T17:25:52+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_471c402f-9494-4d12-9bcd-6fcf6c69d53c.html"
-  },
-  {
-   "title": "Trovato cadavere di una giovane in strada a Roma",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T17:22:09+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/trovato-cadavere-di-una-giovane-in-strada-a-roma_0a7b2dd1-ddce-4a82-8fd7-8e82c32b07ae.html"
-  },
-  {
-   "title": "I test every pair of AirPods. Here are the best Black Friday AirPods deals still live",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:17:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRERFWHVPc1NnSUltVUZoZERjNzlwdEMxOC1ZVmlpLUN4dGFRUW9jcVg2SzFfbzZRNUV2NWUyRU5YME9YbnhpLVRkT05BTHE5UXNORnVJUFJLQ2IzM3RCT2J4dmZlenRqRGo1QUc3S3hCQWdHUE9BdFgxenNiYUNJNXh6cS0xWWxRR1c4dFV3?oc=5"
-  },
-  {
-   "title": "You still have the weekend to shop our 32 top Cyber Week furniture deals",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:09:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcEVrZHJwRGdyWWRubmJENkxnSnhiOUtCWnJUQnRmN2kwRmROUVJiNjlWelNRWDJqaHU4NzhtRnkyMXdIOWhPSEd4M083X1c2UkRBVU5TUk5KMVcxUnVndGVwQWpEUFlTNDFOd0E0MjFsU2FBdjhaNzdQdVlQZ3BSRGhWcHE4NnZa?oc=5"
-  },
-  {
-   "title": "Cinq personnes mises en examen pour \"meurtre en bande organisée\" après la mort d'un jeune homme non loin des Champs-Elysées lors du sacre européen du PSG",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T17:04:32+00:00",
-   "link": "https://www.franceinfo.fr/societe/justice/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-jeune-homme-aux-abords-des-champs-elysees_8304834.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "JD Vance faces an uncomfortable new reality ahead of 2028",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:00:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3NzenkweDQ3NjFGMS1PbFA0cTlFcGJNZ3FQcFFhYjlsVmFGUFduczNKQkMtQ0lLOXJkakZLMC1YSDQ3RlV1a05vNlh1Y0VIcVlUMTNpX1ZzM25fMXVnVzlycllMRWlvTnIxNUNqNmhNdXBIWDV2cFRqUm80Zy1BVEpWVF9NTVFW?oc=5"
-  },
-  {
-   "title": "MAGA faces its biggest test yet",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T17:00:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjBtdGRXM1JkdnBlQ0IzZG5keGdTc0piQjl3S2RyTVVNVjZyZ1FWS0JVOFlSdk9fYjRRTHhIQzFTVW43T25GMF81NW1OZ1hWZEJNUzBQVU9iQXdSaWVaRVh2N3VVdDdVNVoyTFpZYkI2SEFKRkZod0ZWUm1hZ2NCQ0dIYjI3WlBmWmpLNDVn?oc=5"
-  },
-  {
-   "title": "I test the top TVs. These are the 8 best Black Friday The Frame TV deals still live",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T16:54:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDRVYTJPTC03SWxkZ0w3aHZ6S2hvcmgweGI2cFdCalFnV1Y1NS1tdk5rcGk2S09oNndGWi14M3hwczdxd1dyb1hycU5hWkRxX1JBQ0Vzd0hoSDc1M3JnSy1lWE8tMFdOMmJMWkhkS2s2bThLUTB4Q0RVT1dGWGJ6eGQ5aFE4czgwTl90MW1xSEtvUllTbGJN?oc=5"
-  },
-  {
-   "title": "Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T16:53:58+00:00",
-   "link": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-28T16:53:20+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T16:51:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmUGg2S2g4Z0pVLXNlSERYNWhYcVhzaVdUNmo3aUlIM0RpRGVzZXhjZm5FWDFEeTdxUm9Vb3pJMW5wY0loNTM5dEJ6QmpVMWVQZUZVYjM1MlVvNE5VMUFaZTA2alF2dnNBM0RZZExJejdqZw?oc=5"
-  },
-  {
-   "title": "‘So worth it’: Attendees watch postponed parade take flight",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T16:50:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2xUeHFTdC1sNWlUOTBxVGxUSV9pazRtVXJ1ODc0OEQ2RlBqanFjMURxTXNsMno2RzFGbmlXT3EyVXRfbjNxNEcydkwxR1dtckNZeER0VndwZTFrUVNBeDBzWVVGZl9PTEJ6WEwwS3IwbXNOZzNXN0Z3R2htZlczcDM4VmJmQQ?oc=5"
-  },
-  {
-   "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T16:43:01+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss"
-  },
-  {
-   "title": "Netanyahu, 'accetto che Eisenkot sia primo premier in governo di unità a rotazione'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T16:42:09+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_9b5a1919-3143-48eb-a8f6-bfcbd3480ae1.html"
-  },
-  {
-   "title": "Une information judiciaire ouverte pour assassinat après la mort d'un homme de 28 ans à Saint-Vivien-de-Médoc, en Gironde, un suspect interpellé",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T16:41:04+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/une-information-judiciaire-ouverte-pour-assassinat-apres-la-mort-d-un-homme-de-28-ans-a-saint-vivien-de-medoc-en-gironde-un-suspect-interpelle_8304861.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Fend off El Niño with these cold weather deals up to 56% off",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T16:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjNaUm9KSUhDcUJZLUgwdE9BeEpTRnlzRm54UlA5RExFUHp0Yk9HbFZ4X0NkSmhFcmJjMlN5QjRyVFpvdFZjcEtvMnNBTWUwTDdRZXBkMVUwWDhLSDhoWXBBbWY1VFY1M2hmTGRPUi1JRFNCc2szTUo1RzktQzJLUWRydEc5LVNscGlveGlGOUUzRGNrTkZ1Uw?oc=5"
-  },
-  {
-   "title": "Rising prices hit Iranians as US pressure tightens",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T16:25:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2F2WXV2NGdvMnZiUGhIQXZ5ZzZYNFV1NThuUUlKcWVQSVl3bHQ0a3ZvcGtxZmdQcG1fQXBmMUVZZW9JRDE0WTN4ZTk3b0ZDODZfMDVCWTJHSTBQYXVZQXV4QU55LXdIMFNpSWdCSlNUellaVjNpMGJQemMyMlNlR3doNzQwN1VrYkhSZk9EY1RxbzdLTFRZNnQ5N2V3Zw?oc=5"
-  },
-  {
-   "title": "- CNN",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T16:24:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1ctUC1semM5U1ZnbUw4Vmx1eTd0bjFOMmFkdjZpU2hTMF9WSFhBMXJDUVpPVTJleEN1Z0ZpcWxDczJjRmtVa2JkcUgyY3FnN3BwMV9YWGZjYWtMdlR1WGp4RHN5Tl9aLUxvdEpQY3lZQ0E2ZXF1OXduMWlUYm9mb3c0MDZuaG94bDRoREJacFpFdw?oc=5"
-  },
-  {
-   "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-28T16:18:58+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Des centaines de personnes rassemblées à Biarritz contre la tenue d'un banquet du très controversé \"Canon français\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T16:03:16+00:00",
-   "link": "https://www.franceinfo.fr/societe/racisme/des-centaines-de-personnes-rassemblees-a-biarritz-contre-la-tenue-d-un-banquet-du-tres-controverse-canon-francais_8304570.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Présidentielle 2027 : Marine Le Pen s'apprête à lancer le mouvement jeune de sa campagne",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T16:00:45+00:00",
-   "link": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Un homme mis en examen et placé en détention provisoire en Corse après la découverte d'un important arsenal d'explosifs",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T15:59:55+00:00",
-   "link": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/propriano/cache-d-armes-de-propriano-toussaint-mocchi-mis-en-examen-et-incarcere-3457490.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T15:59:08+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
-  },
-  {
-   "title": "In pictures: Thanksgiving week in America",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:49:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ON3FMZVRPalFyc0ZoQ1JkaEZ0eEFPY1RPTUxWUlhxc3lqTTQ4ZVpONzJVQW5KYWh0Mkk2cGR0SWhVRDVNcXA1clQ0QkdNMHdnZGpxZ2t4c1k1VzF6bVJEcUs5b2Q?oc=5"
-  },
-  {
-   "title": "Le Sénat vote en faveur d'une contribution journalière de cinq euros pour les détenus",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T15:47:54+00:00",
-   "link": "https://www.franceinfo.fr/societe/prisons/le-senat-vote-en-faveur-d-une-contribution-journaliere-de-cinq-euros-pour-les-detenus_8304762.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Mo Salah’s red bus blunder leaves players amused",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T15:47:31+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss"
-  },
-  {
-   "title": "USC marching band benched for UCLA game after vandalism prank",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:44:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11RFg3bEh0Vi1ZdnNPY0NxSF9aeDYtVXlaUEFYWVNOY2RhNjRmcTZ6b0hmbWVsbUplTkViOUYtU1ZhRHhaOWljTDJaQ2xKUTJiU1VwekFPMTRMY2dlOXV2a0Y0TkJWZWpidGh0bkJSR01vLTBreWRyTQ?oc=5"
-  },
-  {
-   "title": "I’m stocking up on fashion basics from Gap. Here are the best still-live Black Friday deals",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:34:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81UDVtekdFUjIySTdzTldHN2t6YzhOVTRnVVZWcWpXVUlZUlNvYUY0SXpKOVYwTThNZkhuRTA4REtnN2hJQlpMdkwyMFVfNE42Qi1PcmFmbXJObm5PWmJfdzV0MW5BUURuTTc5b3lEZzREZEpXV1M1X19WZkdtRmc?oc=5"
-  },
-  {
-   "title": "US environmental agency says no rise in contamination after Iowa detonation",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T15:22:35+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss"
-  },
-  {
-   "title": "Black Friday deals are still cooking. We found the best deals on kitchen appliances",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:19:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTjJPSnlpaDh4VXgtSS0zQ0wtWnB4am4xZl9GMWwwdkhXRFJJbGF6QUlla2JGNUh2TDl2b1lOR0NZZkk5QWdMZmp2OGY2RzlVTjRXMGVQYmJOQjJWTEk1SFoxc3hrWjJkcTBydjhXNnFBN2tqODFCTTFycXR3djZDd2w3bm9kdw?oc=5"
-  },
-  {
-   "title": "Best Buy’s Black Friday deals aren’t done yet — and on more than just TVs",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:13:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYURlVWQzakU1MHg4YmpuNUxKTXJHNzNnVG9BUzI3WmZSSXhvUHpfSmFmX25oV3FEMENUNGRwUVVMV3VLZGdiOUF2VFhDV1lMZnJwNXVPQ0hUN1UtZ0R3V1dFOC1pQS12MWRzVGtYWTFlVHpBU1VfM2ZJWWxWZmVEcWs3d2lJaW8?oc=5"
-  },
-  {
-   "title": "The weekend is underway, and so are the deals. Shop these 22 beauty picks for the 40-plus crowd",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:05:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNckl4U21CZm1WckxuWHJ1SWtRZ200SkRtdjZaUkQwWWptT3dua1ozVHFXYVcyZ04wV05VT1BsZkR2NGdDZ2llcHFJWVp0ZHlOMDQzMm9uSUQya0lGbHZhMUY2UGN0cHVEREp3N3JNTGlaWXptOHRndktReHJGRTZaOU9tODEtcS1ONkNfNmdtTQ?oc=5"
-  },
-  {
-   "title": "The best jewelry deals still live from Mejuri, Catbird and more",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:03:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0hHZVZSX1MyNzREVzB0TGVWUTFlbEtaM1BQblMzR1pPRW9fN0JkWTMwdmhCb2JoNk1vQlVrUHVxNWtlS1Bkb3FkNEVoWVFNUHF6U1RlX0Z4aTFlWFd4Y2c5MmJ6OHVQZTNlUFJLQU5GZUZVbVg0UWkzeEtDTGVoeXhDbi1RUQ?oc=5"
-  },
-  {
-   "title": "25 of the most romantic holiday gifts you can give this season",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:02:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wMEJJeG1zSF82QUdvejN3VG9CTGRsbUFqT21GR0xaOE1MM0NrdEw3dGNvSk1fSndzbVd1SVl3MzZieGgyUC1HTlhOMGU2b3pSd0ZSS041UDNHeTRYQ3lCb2dQTGpHX1B6RXZ6OEZR?oc=5"
-  },
-  {
-   "title": "The best products we’ve tested this year are still on sale for Black Friday",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T15:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmszdlpBRk45NnR3TkdGTXlRVEZzSlRFeGRmZWNfNzJVR290ZjN1ZldSQk93ZG9WMUJiNE1ORVdweVNfM0Y4TFA1M2I1ZDRaWW8tQm02a3JFY09BZ2V6UXBDdGctdC10M19LTDJsT2NuU2dLei02bktLd1c5UWF2bWNOTnk?oc=5"
-  },
-  {
-   "title": "Violence erupts at anti-government protests in Albania",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T14:57:51+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss"
-  },
-  {
-   "title": "\"Je ne comprenais pas ce qu'était la Syrie\" : le fils d'Emilie König raconte au tribunal l'absence de sa mère partie rejoindre l'Etat Islamique",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T14:51:54+00:00",
-   "link": "https://france3-regions.franceinfo.fr/bretagne/morbihan/lorient/je-ne-comprenais-pas-ce-qu-etait-la-syrie-a-la-barre-le-fils-d-emilie-konig-raconte-l-absence-de-sa-mere-partie-rejoindre-l-etat-islamique-3457532.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Albania police, protesters clash as thousands rally against the government",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T14:50:01+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss"
-  },
-  {
-   "title": "Plus de 500 000 cartouches de protoxyde d'azote saisies dans un entrepôt en Seine-Saint-Denis",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T14:45:28+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/police/plus-de-500-000-cartouches-de-protoxyde-d-azote-saisies-dans-un-entrepot-en-seine-saint-denis_8304681.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T14:44:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeUxHRWdGMnJBM0JfVUpzOUpLbXRySGR6TUN0LVpMLWRBOUpLZlhQZ09yNEVtNDJ5bWpoeG9fUTh6dVk5cjJNTjYtUm14eGpPNkRxeGtBZTZNTGo0WE5FZ0xzQ3JuSXVsb19fWkMwck5KQ3ZWeXVTSHhER2FDRzJ6S0gwSDctTzQ3X0UyWGQ1TXpib3c?oc=5"
-  },
-  {
-   "title": "Enarque, pianiste, stratège... Qui est Ambroise de Rancourt, soupçonné d’être le principal destinataire des fuites au profit du Rassemblement national ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T14:34:56+00:00",
-   "link": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "The Pakistani ‘green flag’ winning hearts across borders",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T14:33:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTdjWHpEY1BaSEJGWjctNDZKTkFVOFhsLVVvRFgwaEpob3dSVzJkdWxzX2RtTnhFZEs2aGxIM1JQOEZjMUkzaFE0NElzbnJPRVJrOW5iemcxNFA4c2lBVVJtcmsyd0gwTmFsT0kzVWxHTFdoVVlBM3BpandoMFUzUXVDbEphUlpQcGUxSkd0bmF4TzRkdzVZRkY2aVdFcWFUVnZRMQ?oc=5"
-  },
-  {
-   "title": "These 37 Black Friday headphone and earbud deals on editor favorites are still live",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T14:28:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3ZDQTdXT3J0SFFCWFBvYlY0bjRRanFrYkhvY25HZDdQZHlqd0NSeTJvaklMblJZdm9FOTlNYzRfUUJkVVNqcFhBVkk0NHJ3aEdKNEZfcE1XSHdQZGNOU3ZabF9zVDBUdF9OY3FJUk16WUxBRE1wVXhCc0JGVVhTX0dQYmlaN3hqM3VkV3UtQTFEdw?oc=5"
-  },
-  {
-   "title": "Caso Diaco-Ravagnani, anche il Garante per la Privacy accende un faro",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T14:15:27+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/caso-diaco-ravagnani-anche-il-garante-per-la-privacy-accende-un-faro_5dee5333-3634-4242-97e8-d460143b1087.html"
-  },
-  {
-   "title": "Salon du livre de Montreuil : \"Avec le théâtre jeunesse, les enfants sont davantage impliqués dans la lecture\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T14:11:48+00:00",
-   "link": "https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-de-montreuil-avec-le-theatre-jeunesse-les-enfants-sont-davantage-impliques-dans-la-lecture_8304390.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-28T14:10:01+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Gap jeans, Lands’ End sweaters and more clothing is still on sale for Black Friday",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T14:07:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYmZuUEVHVTNPVzVJUmw0WndBSXR4eW10OHUtOW5TN29VdWtQRl83UHZVbjZzWmhjYjc3SXRtWVEtVXRlcFBhVHl2OUFZQi1JV0otbXBoT0RMZHN1b2pXOTUtRHdGc3Y3eXc4dlhJY3hwcVFnWDJwaXpjTERzWDVfamItak5XLW8?oc=5"
-  },
-  {
-   "title": "Keep dry air at bay this winter with these humidifier Black Friday deals up to 52% off",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T14:07:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2lmTU5JZGt3NE9wU1l2N0YyYURlcFVaVG9lZWJDN3d2eWpDUnRVU0dlZGU5SExybDZhYU5vSXF2Y2xnQTBBUEV4QkwwQUFCTU4zcC0xd2N6Y1AwbWVfQTR4XzRPem5FVEQ3TWdIWkZnZ2NZOWdLWTdiYWtHamtHcTg4a1V3UlA2OXc?oc=5"
-  },
-  {
-   "title": "\"Macbett\" de Ionesco au théâtre Juliette Récamier : le roi, le général et la sorcière ou les ambitions contrariées",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T14:05:19+00:00",
-   "link": "https://www.franceinfo.fr/culture/spectacles/theatre/macbett-de-ionesco-au-theatre-juliette-recamier-le-roi-le-general-et-la-sorciere-ou-les-ambitions-contrariees_8301612.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Editors’ favorite Small Business Saturday deals",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T14:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk5oZE5IUDV2d2dINTRkbUJCVXFLY2hSMWtoWVF5R2FGM3BRTHR5Sk1scnNqWnJYOHZJUWJPMGdvbzRvam5lR0M3cW8zYml5djNCVWljWHNpMkJydWhiN0ZRMXhWbjIzQ29MbzhONF9BY2JtMFQxSE5mZUNtLTJ5Q2VzWVh3d1B4NzFFSGdWSWhJX2pEUG1LajBZZnJSTjA?oc=5"
-  },
-  {
-   "title": "Le numéro 2 de la Banque centrale européenne écarte un scénario à la grecque pour la dette française",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T13:53:39+00:00",
-   "link": "https://www.franceinfo.fr/economie/crise/le-numero-2-de-la-banque-centrale-europeenne-ecarte-un-scenario-a-la-grecque-pour-la-dette-francaise_8304585.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Sleep better in the new year. Here are the 31 best Black Friday mattress deals still live",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T13:47:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOblJXU0JyX0E0cGgtanN1bWF1TmN0NU41WFhwRWcxN2E3TDl6ZFdhU1h0NjJadFB5YVNqSjE3S1JVQklWQ3RobkRheHRoWWtjSVlzUmZvUE5jVFQ4aVJhTUR1cEFKV09uNWZXXzRJNHdFcnhqdXUxZjMwTEhtejJQLVNXRWhqaDg?oc=5"
-  },
-  {
-   "title": "\"Ces choses sont fragiles\" : le Planning familial célèbre ses 70 ans sur fond de menaces du Rassemblement national",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T13:46:35+00:00",
-   "link": "https://www.franceinfo.fr/societe/droits-des-femmes/ces-choses-sont-fragiles-le-planning-familial-celebre-ses-70-ans-sur-fond-de-menaces-du-rassemblement-national_8304648.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "I’m shopping these 33 beauty Black Friday deals still going on at Sephora, Ulta and more",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T13:44:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzNRNXNaZkliRzVxMmxYWW90NjBoRGJhREZUSzRnbHljSHducWt1VDdhVEFWT05uR1BWV240WURKTS04ZnZtNWZ4NDVVS1FPTkZaYlIwSFpEX09xR01HR3Jua1o1ak5GTkxPekdxYm1NVVBzaUk3c25YZ2lyTmJOdUJyMUw?oc=5"
-  },
-  {
-   "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T13:42:53+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
-  },
-  {
-   "title": "Lupi (Nm), sostegno a Kiev ma contrari a una escalation nel Mediterraneo",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T13:40:17+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/lupi-nm-sostegno-a-kiev-ma-contrari-a-una-escalation-nel-mediterraneo_6af2ff0c-4322-47cb-829c-e08cc574d044.html"
-  },
-  {
-   "title": "Tajani, contro il sovraffollamento delle carceri aumentare gli sconti di pena",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T13:40:00+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/tajani-contro-il-sovraffollamento-delle-carceri-aumentare-gli-sconti-di-pena_2ee583f9-239d-4d98-9668-0c0825219a34.html"
-  },
-  {
-   "title": "Preliminary tests show no lead in water bodies near Iowa detonation",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T13:37:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObk95dlFpQUhjT2FQS1BoVVhwelJOaVkwVGFiUnhNQWVrLWhnMUQ5bDhoOTczdkVabXo5Y3VCTDJ3M0hSTV9uRzRMTHdvNEwzZjBTUnN4RWoyeXNUcHBVbU9tWjB6TnVkUDdwZWpsb01UUW45QV9sQjhMNXl2d3c5ZGpvQXZZaENEa3RuZy1mWUZXUHR1Y0ZETER1THNqMXUyM05UQw?oc=5"
-  },
-  {
-   "title": "Putin unveils new nuclear submarine",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T13:32:51+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss"
-  },
-  {
-   "title": "The best shoe deals aren’t over. Score up to 55% off Ugg, New Balance and more",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T13:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjhVekpJU0xzY0hnYkQwbjlpYTd6OHpCSHN3TmtraXpTYzU0MTM0QWt1Z2RVcjIxdERocFdjYTREUTd0QllvWnBXYUQ2eWtCMDJQZzB3VVZVcDR6Q0NPR2N1ckk2ckdoN2VBSEF2LW5uTWJsdGRidTdwZnBGMXEzVy1n?oc=5"
-  },
-  {
-   "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T13:24:24+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss"
-  },
-  {
-   "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T13:12:56+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss"
-  },
-  {
-   "title": "Raid su un matrimonio in Myanmar, 21 i morti, anche cinque bambini",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T13:08:28+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/raid-su-un-matrimonio-in-myanmar-21-i-morti-anche-cinque-bambini_87121757-0c8b-49ab-a4b2-e8084bcfa241.html"
-  },
-  {
-   "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T12:56:53+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
-  },
-  {
-   "title": "Schlein, inaccettabile intimidazione di La Russa, piantatela con attacchi ai giudici",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T12:54:12+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/schlein-inaccettabile-intimidazione-di-la-russa-piantatela-con-attacchi-ai-giudici_3fbe02b7-a3bc-4a0d-bcdb-ab578c568c6b.html"
-  },
-  {
-   "title": "Plus de 700 armes et pièces d'armes découvertes chez un particulier dans l'Oise",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T12:53:23+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/plus-de-700-armes-et-pieces-d-armes-decouvertes-dans-l-oise-chez-un-particulier-mis-en-examen-et-place-en-detention-provisoire_8304666.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Laptops cost too much, so I found 33 great Black Friday deals on them that are still live",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T12:52:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcThabkx1aGxrT0c3ZFhjOHJMb1JDMnAwNGpnd29RTnFFUndTZmZib1dDY1Z1TGRxNTJhRVI1WndCWFVFOTQzUHY5WWhGSDBhd29BOUFELWFlbDZydnpKQTVhRW9nVTRYQkF6aEpZVnI3akMxUmRYX3c2VEd6a3JTbFZEaFNvbHg5RVBNaXpQbEE?oc=5"
-  },
-  {
-   "title": "A Taipei il candidato sindaco critico verso Pechino ammette la propria sconfitta",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T12:43:17+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/a-taipei-il-candidato-sindaco-critico-verso-pechino-ammette-la-propria-sconfitta_15e0df26-836d-4f94-a557-9d5070d818c8.html"
-  },
-  {
-   "title": "Media, 'leader di Ra'am riconoscerà Hamas come organizzazione terroristica'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T12:41:44+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/media-leader-di-raam-riconoscera-hamas-come-organizzazione-terroristica_83b918cc-31d8-423f-b133-9fb945c0022d.html"
-  },
-  {
-   "title": "I’ve built hundreds of Lego sets. These are the 37 Black Friday deals actually worth shopping",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T12:37:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkRueUlQSk9pU3huUFY4UC13N1FHQmlQZ2RjSkRtQmVlMXdzYVNpZDJiRWNMbUhmcWM1ejVoRjBGTnZRaUhRN2wxcUNVbEhPbG1WYWQyWnFyYTNwbTRLVTRlQnBVS0RQZDVzY1V5UWhHLXMwME93OUlHWjRNLTZTNEFR?oc=5"
-  },
-  {
-   "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T12:36:19+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss"
-  },
-  {
-   "title": "\"Un mois de novembre plutôt remarquable\" : le froid arrive en avance sur l'Hexagone",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T12:34:05+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-mois-de-novembre-plutot-remarquable-le-froid-arrive-en-avance-sur-l-hexagone_8304639.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"On est cinq personnages à être rajeunis\" : Audrey Fleurot justifie le recours à l'IA dans la série \"La Comtesse de Monte-Cristo\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T12:28:17+00:00",
-   "link": "https://www.franceinfo.fr/culture/series/on-est-cinq-personnages-a-etre-rajeunis-audrey-fleurot-justifie-le-recours-a-l-ia-dans-la-serie-la-comtesse-de-monte-cristo_8304525.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Nordstrom still has hundreds of Black Friday discounts. These are the 28 best deals worth shopping",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T12:28:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlpNNWRWRzVtdGU0UDUtMkppNXN1VmVURkVCRkVzOHBaNDNpTXB4YUpoLXpVdzYtcFJvMUI5WERBYlNfZFI5VU5yd3hkajVObElvbWxxdkNKdEZTSDVRQkdVVGtMcmc3ek9EaXNSQi1USlJ1X09pRzFsVFRSZ1VXaU1TWkFUN0k?oc=5"
-  },
-  {
-   "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T12:26:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LcGxmZDQweW9WeEpNb21ESzdrdC0tckJTdTFGWkNSZ3dkcm4wNnFqSkZtRTN5S3N1ZHN6alF2TDVMenpFeVRNUnhUcndOaUVZeVNGNWtzLXlBdF9XandYYlZlQkNNY0pmNzktYlVSRXJweU9manRF?oc=5"
-  },
-  {
-   "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T12:21:52+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss"
-  },
-  {
-   "title": "Run, don’t walk: Hoka’s Black Friday sale is extended. Shop shoes for up to 42% off",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T12:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWG1SV3ZXNFdfRlFzcUtWX1VORGp1cnl1OWhEdXJlS2NKTURIYmJOQTh0U1Jqdm45RDhPWll2TDZqTmhESlIxRXB4WGNnVVZRQzQ2QVU3MzJXcVhxS05MTWhqaGZydW9NWk1vaDNYZGJ0RkFyclE3amRQMlp4dkR4R3FB?oc=5"
-  },
-  {
-   "title": "Black Friday is still live at Walmart. These are the best deals to buy",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T12:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3JMc1pvaTVVRnJ1V1YwUUh5ZXRPcjZjdE5JSXd4aXBjUHNzMHB6OG4xQlhyNjRmeHlwRXJ5UTVleFNPcnhOTHVVc3lVVFlpTkQ3ZXVIUmdBb1VJSXdjOUxxSXlnRkhxRzYtTmczLXhkYXVDYnlLdGk4QUJrZjdhb0hFVjFuQQ?oc=5"
-  },
-  {
-   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-28T11:35:34+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T11:30:07+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss"
-  },
-  {
-   "title": "Israel unity government talks stall: What happens now?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T11:29:21+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss"
-  },
-  {
-   "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T11:27:34+00:00",
-   "link": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss"
-  },
-  {
-   "title": "Seggi chiusi per le amministrative a Taiwan, al via lo spoglio",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T11:20:56+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/seggi-chiusi-per-le-amministrative-a-taiwan-al-via-lo-spoglio_6bfd10ee-7d5a-482f-a8cd-3c0a219b7641.html"
   }
  ]
 }
