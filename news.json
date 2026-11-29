@@ -1,33 +1,33 @@
 {
- "updated": "2026-11-29T12:11:04+00:00",
+ "updated": "2026-11-29T20:35:41+00:00",
  "items": [
   {
-   "title": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 47 ans après son décès",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-29T12:04:48+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]"
+   "title": "Netanyahu meets with Eisenkot",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T20:31:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVplbGhsMjJJYTJyQjJtR2lPVU9KZG9uSEcyeVJYMS1HZmx2bWFHWDhjWlJLSzJlV1hWcFUwbFpIRWJQOEhqeWZyRU9OSXdJeWJuUk9EaVlzalBIb3dTZFBfM0NBUmE1RmI0bC05eTctNkpFUkZKeUlsLWFxVHFfX3lCYXI0ZWpKYmxPX3RxSDRfN1ZXNEpWZDRtTWtTYkgzRzlZZ0M0TVA?oc=5"
   },
   {
-   "title": "Reconstruction: How America rewrote the end of slavery",
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-11-29T11:26:00+00:00",
-   "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss"
+   "time": "2026-11-29T20:17:47+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
   },
   {
-   "title": "Orgoglio e Pregiudizio, arriva la serie Netflix con Emma Corrin e Jack Lowden",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-29T10:58:46+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/orgoglio-e-pregiudizio-arriva-la-serie-netflix-con-emma-corrin-e-jack-lowden_4bdf63a8-6b16-4ab0-9e8a-6851944f9774.html"
+   "title": "Présidentielle 2027 : \"Je veux retrouver la France que j'ai connue\", déclare le candidat Teddy Riner",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T20:02:23+00:00",
+   "link": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "Israeli leadership rivals hold talks to break election deadlock",
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-11-29T09:15:55+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+   "time": "2026-11-29T17:36:28+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "breaking": null,
@@ -45,66 +45,64 @@
    "channelId": "UC1mX9vuLOYf8fhaXS_KcDRg"
   }
  },
- "errors": [
-  "CNN: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "alerted": [],
  "phone": [
   {
-   "title": "Reconstruction: How America rewrote the end of slavery",
-   "source": "Al Jazeera",
+   "title": "Netanyahu meets with Eisenkot",
+   "source": "CNN",
    "lang": "en",
-   "time": "2026-11-29T11:26:00+00:00",
-   "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss"
+   "time": "2026-11-29T20:31:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVplbGhsMjJJYTJyQjJtR2lPVU9KZG9uSEcyeVJYMS1HZmx2bWFHWDhjWlJLSzJlV1hWcFUwbFpIRWJQOEhqeWZyRU9OSXdJeWJuUk9EaVlzalBIb3dTZFBfM0NBUmE1RmI0bC05eTctNkpFUkZKeUlsLWFxVHFfX3lCYXI0ZWpKYmxPX3RxSDRfN1ZXNEpWZDRtTWtTYkgzRzlZZ0M0TVA?oc=5"
   },
   {
-   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-11-29T10:50:38+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
+   "time": "2026-11-29T20:17:47+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
   },
   {
-   "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-11-29T10:38:29+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss"
+   "time": "2026-11-29T20:16:24+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
   },
   {
-   "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-   "source": "Al Jazeera",
+   "title": "I found the best under-$50 deals to shop post-Black Friday",
+   "source": "CNN",
    "lang": "en",
-   "time": "2026-11-29T10:35:29+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss"
+   "time": "2026-11-29T20:04:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWZSdGlRTVNpMGZOZnZxT2tKZFZITVg3YTd0ZVctQ1JEOTFIekNsc1E4S1ROMTl5NHBFODZzenh1d0xabjh1VWhLRlZlUTF2Z2Fzc1QwaFl4VHp6akRpT3VpUndXV3NmWVpWNFJfcUdGQlg1dTFVaGIwQzdqWDVxekdVMEJNcXc?oc=5"
   },
   {
-   "title": "Israeli leadership rivals hold talks to break election deadlock",
+   "title": "I’m an outdoors editor. Here’s what to buy at REI’s Cyber Monday sale",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T19:16:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02YlBzNURnWDY0MU1LbFlUZmQwTnJOMUNNQjBFcm43SFhPd3pMeC1iY1hKb1FCdF9LeUxwbjZQdWVHUXBuQWh1a1ZxQ21BMVRrV3k4S0dJTC1yV0lTUTFyVkQxWHoyaU1vZWs3YnVUdS1LTkFZZmdXUklvM0tTSnM?oc=5"
+  },
+  {
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-11-29T09:15:55+00:00",
+   "time": "2026-11-29T17:36:28+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T14:47:03+00:00",
    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Why Spain's election is so important",
+   "title": "Switzerland votes to ease strict arms export rules",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-11-29T08:41:47+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Spaniards vote in general election with PM Sanchez in tight race",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-29T08:04:28+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Google halts 'illegal construction' of Belgian AI data centre",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-29T02:28:05+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+   "time": "2026-11-29T14:09:46+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -158,70 +156,71 @@
   }
  ],
  "overnight": {
-  "since": "2026-11-28T22:00+04:00",
+  "since": "2026-11-29T22:00+04:00",
   "items": [
    {
-    "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+    "title": "Voter survey puts Spain’s conservatives, far right within reach of majority",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-    "time": "2026-11-28T20:57:51+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+    "time": "2026-11-29T18:27:24+00:00",
     "sources": [
      "Al Jazeera",
-     "BBC News"
+     "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "En Israël, Benyamin Nétanyahou rencontre Gadi Eisenkot dimanche pour négocier en vue de former un gouvernement",
+    "title": "Netanyahu meets with Eisenkot",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVplbGhsMjJJYTJyQjJtR2lPVU9KZG9uSEcyeVJYMS1HZmx2bWFHWDhjWlJLSzJlV1hWcFUwbFpIRWJQOEhqeWZyRU9OSXdJeWJuUk9EaVlzalBIb3dTZFBfM0NBUmE1RmI0bC05eTctNkpFUkZKeUlsLWFxVHFfX3lCYXI0ZWpKYmxPX3RxSDRfN1ZXNEpWZDRtTWtTYkgzRzlZZ0M0TVA?oc=5",
+    "time": "2026-11-29T19:32:45+00:00",
+    "sources": [
+     "Al Jazeera",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Présidentielle 2027 : \"Je veux retrouver la France que j'ai connue\", déclare le candidat Teddy Riner",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-11-29T06:09:06+00:00",
+    "link": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-11-29T20:00:33+00:00",
     "sources": [
      "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
-    "source": "Al Jazeera",
+    "title": "I’m an outdoors editor. Here’s what to buy at REI’s Cyber Monday sale",
+    "source": "CNN",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-    "time": "2026-11-29T04:50:30+00:00",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02YlBzNURnWDY0MU1LbFlUZmQwTnJOMUNNQjBFcm43SFhPd3pMeC1iY1hKb1FCdF9LeUxwbjZQdWVHUXBuQWh1a1ZxQ21BMVRrV3k4S0dJTC1yV0lTUTFyVkQxWHoyaU1vZWs3YnVUdS1LTkFZZmdXUklvM0tTSnM?oc=5",
+    "time": "2026-11-29T19:00:00+00:00",
     "sources": [
-     "Al Jazeera"
+     "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 47 ans après son décès",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-11-29T12:04:48+00:00",
-    "sources": [
-     "franceinfo"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Reconstruction: How America rewrote the end of slavery",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-    "time": "2026-11-29T11:26:00+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Orgoglio e Pregiudizio, arriva la serie Netflix con Emma Corrin e Jack Lowden",
+    "title": "In Spagna affluenza finale oltre il 78%, la più alta in 40 anni",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/orgoglio-e-pregiudizio-arriva-la-serie-netflix-con-emma-corrin-e-jack-lowden_4bdf63a8-6b16-4ab0-9e8a-6851944f9774.html",
-    "time": "2026-11-29T10:58:46+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_051aa4f0-2907-4e5b-ae58-211175c02c77.html",
+    "time": "2026-11-29T20:31:22+00:00",
+    "sources": [
+     "ANSA"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Scontri tra tifosi in A1, autostrada chiusa e poi riaperta nel Fiorentino",
+    "source": "ANSA",
+    "lang": "it",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/scontri-tra-tifosi-in-a1-autostrada-chiusa-e-poi-riaperta-nel-fiorentino_7e2f60c2-db4f-4b9a-8252-46b917a9f0c4.html",
+    "time": "2026-11-29T20:22:25+00:00",
     "sources": [
      "ANSA"
     ],
@@ -230,72 +229,73 @@
   ]
  },
  "overnightEn": {
-  "since": "2026-11-28T22:00+04:00",
+  "since": "2026-11-29T22:00+04:00",
   "items": [
    {
-    "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+    "title": "Voter survey puts Spain’s conservatives, far right within reach of majority",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-    "time": "2026-11-28T20:57:51+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+    "time": "2026-11-29T18:27:24+00:00",
     "sources": [
      "Al Jazeera",
-     "BBC News"
+     "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+    "title": "Netanyahu meets with Eisenkot",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVplbGhsMjJJYTJyQjJtR2lPVU9KZG9uSEcyeVJYMS1HZmx2bWFHWDhjWlJLSzJlV1hWcFUwbFpIRWJQOEhqeWZyRU9OSXdJeWJuUk9EaVlzalBIb3dTZFBfM0NBUmE1RmI0bC05eTctNkpFUkZKeUlsLWFxVHFfX3lCYXI0ZWpKYmxPX3RxSDRfN1ZXNEpWZDRtTWtTYkgzRzlZZ0M0TVA?oc=5",
+    "time": "2026-11-29T19:32:45+00:00",
+    "sources": [
+     "Al Jazeera",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "I’m an outdoors editor. Here’s what to buy at REI’s Cyber Monday sale",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02YlBzNURnWDY0MU1LbFlUZmQwTnJOMUNNQjBFcm43SFhPd3pMeC1iY1hKb1FCdF9LeUxwbjZQdWVHUXBuQWh1a1ZxQ21BMVRrV3k4S0dJTC1yV0lTUTFyVkQxWHoyaU1vZWs3YnVUdS1LTkFZZmdXUklvM0tTSnM?oc=5",
+    "time": "2026-11-29T19:00:00+00:00",
+    "sources": [
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-    "time": "2026-11-29T04:50:30+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+    "time": "2026-11-29T20:17:47+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Reconstruction: How America rewrote the end of slavery",
+    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-    "time": "2026-11-29T11:26:00+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+    "time": "2026-11-29T20:16:24+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-    "source": "Al Jazeera",
+    "title": "I found the best under-$50 deals to shop post-Black Friday",
+    "source": "CNN",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-    "time": "2026-11-29T10:50:38+00:00",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWZSdGlRTVNpMGZOZnZxT2tKZFZITVg3YTd0ZVctQ1JEOTFIekNsc1E4S1ROMTl5NHBFODZzenh1d0xabjh1VWhLRlZlUTF2Z2Fzc1QwaFl4VHp6akRpT3VpUndXV3NmWVpWNFJfcUdGQlg1dTFVaGIwQzdqWDVxekdVMEJNcXc?oc=5",
+    "time": "2026-11-29T20:04:00+00:00",
     "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-    "time": "2026-11-29T10:38:29+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
-    "time": "2026-11-29T10:35:29+00:00",
-    "sources": [
-     "Al Jazeera"
+     "CNN"
     ],
     "breaking": false
    }
@@ -303,6 +303,650 @@
  },
  "breakingLog": [],
  "history": [
+  {
+   "title": "In Spagna affluenza finale oltre il 78%, la più alta in 40 anni",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T20:31:22+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_051aa4f0-2907-4e5b-ae58-211175c02c77.html"
+  },
+  {
+   "title": "Netanyahu meets with Eisenkot",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T20:31:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVplbGhsMjJJYTJyQjJtR2lPVU9KZG9uSEcyeVJYMS1HZmx2bWFHWDhjWlJLSzJlV1hWcFUwbFpIRWJQOEhqeWZyRU9OSXdJeWJuUk9EaVlzalBIb3dTZFBfM0NBUmE1RmI0bC05eTctNkpFUkZKeUlsLWFxVHFfX3lCYXI0ZWpKYmxPX3RxSDRfN1ZXNEpWZDRtTWtTYkgzRzlZZ0M0TVA?oc=5"
+  },
+  {
+   "title": "Scontri tra tifosi in A1, autostrada chiusa e poi riaperta nel Fiorentino",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T20:22:25+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/scontri-tra-tifosi-in-a1-autostrada-chiusa-e-poi-riaperta-nel-fiorentino_7e2f60c2-db4f-4b9a-8252-46b917a9f0c4.html"
+  },
+  {
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T20:17:47+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
+  },
+  {
+   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T20:16:24+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
+  },
+  {
+   "title": "I found the best under-$50 deals to shop post-Black Friday",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T20:04:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWZSdGlRTVNpMGZOZnZxT2tKZFZITVg3YTd0ZVctQ1JEOTFIekNsc1E4S1ROMTl5NHBFODZzenh1d0xabjh1VWhLRlZlUTF2Z2Fzc1QwaFl4VHp6akRpT3VpUndXV3NmWVpWNFJfcUdGQlg1dTFVaGIwQzdqWDVxekdVMEJNcXc?oc=5"
+  },
+  {
+   "title": "Axios, Israele autorizza il dispiegamento della Forza di stabilizzazione a Gaza",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T20:03:02+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/axios-israele-autorizza-il-dispiegamento-della-forza-di-stabilizzazione-a-gaza_6f791858-a79c-4a95-8af9-76f572a91a40.html"
+  },
+  {
+   "title": "Présidentielle 2027 : \"Je veux retrouver la France que j'ai connue\", déclare le candidat Teddy Riner",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T20:02:23+00:00",
+   "link": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Sci: Rast vince slalom Killington, beffata Shiffrin e azzurra Della Mea 13/a",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T20:01:06+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/sci-rast-vince-slalom-killington-beffata-shiffrin-e-azzurra-della-mea_0f73ec7e-c1c3-4a01-b9e7-08ab5b742c39.html"
+  },
+  {
+   "title": "Présidentielle 2027 : \"Je savais que ce n'était pas le même tatami\" : Teddy Riner revient sur ses débuts en politique et sa campagne",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T20:00:33+00:00",
+   "link": "https://www.franceinfo.fr/elections/video-presidentielle-2027-je-savais-que-ce-n-etait-pas-le-meme-tatami-teddy-riner-revient-sur-les-debuts-de-sa-campagne_8306133.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Is AIPAC losing power in the US?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T20:00:00+00:00",
+   "link": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss"
+  },
+  {
+   "title": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T19:59:44+00:00",
+   "link": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Segretario Pp, 'spoglio al cardiopalma, molti seggi si decideranno sul filo di lana'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T19:58:56+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/segretario-pp-spoglio-al-cardiopalma-molti-seggi-si-decideranno-sul-filo-di-lana_5749e253-dfee-4d6f-a692-6d30d2fcf314.html"
+  },
+  {
+   "title": "\"Spoutnik-S\" : ce projet russe d'arme nucléaire spatiale qui inquiète l'Occident",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T19:55:03+00:00",
+   "link": "https://www.franceinfo.fr/monde/spoutnik-s-ce-projet-russe-d-arme-nucleaire-spatiale-qui-inquiete-l-occident_8306130.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Anp si dice aperta a tenere elezioni nel primo semestre del 2027",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T19:52:54+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/anp-si-dice-aperta-a-tenere-elezioni-nel-primo-semestre-del-2027_038a1fd0-bd93-4bf8-8569-c2b58e41bd87.html"
+  },
+  {
+   "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T19:34:45+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss"
+  },
+  {
+   "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T19:34:45+00:00",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss"
+  },
+  {
+   "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T19:32:45+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss"
+  },
+  {
+   "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T19:30:23+00:00",
+   "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss"
+  },
+  {
+   "title": "Over 1,000 migrants rescued off Greek coast",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T19:25:44+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+  },
+  {
+   "title": "Voter survey puts Spain’s conservatives, far right within reach of majority",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T19:20:37+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
+  },
+  {
+   "title": "I’m an outdoors editor. Here’s what to buy at REI’s Cyber Monday sale",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T19:16:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02YlBzNURnWDY0MU1LbFlUZmQwTnJOMUNNQjBFcm43SFhPd3pMeC1iY1hKb1FCdF9LeUxwbjZQdWVHUXBuQWh1a1ZxQ21BMVRrV3k4S0dJTC1yV0lTUTFyVkQxWHoyaU1vZWs3YnVUdS1LTkFZZmdXUklvM0tTSnM?oc=5"
+  },
+  {
+   "title": "Saudi-led coalition urges Houthis to return to negotiations",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T19:14:13+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss"
+  },
+  {
+   "title": "Intention poll Spagna, per Tve Popolari-Vox verso la maggioranza assoluta",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T19:13:54+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/intention-poll-spagna-per-tve-popolari-vox-verso-la-maggioranza-assoluta_6fab53c5-bb5b-4977-9c9e-5408a4f5b8f2.html"
+  },
+  {
+   "title": "Svezia, Kristersson incassa i sostegni per un governo di minoranza",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T19:09:06+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/svezia-kristersson-incassa-i-sostegni-per-un-governo-di-minoranza_bba495d3-2a5a-42de-98c4-aa70ffbfb00d.html"
+  },
+  {
+   "title": "Conservatives win Spain’s election but would need far right to govern, polls show",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T19:06:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ldW50aGFZQVBJZ3JaQnZqQmFJSWdlajNlakN5bkIwQWxJMVdLUm5SbWVRTm4tWHhpRk9ZOW01MlZYak1mOGZlSk5QVFlLTko5ZGxHUmt0WHlRYjBDRzNteXUwV1N5NFNxbW16QmhrZWxjY0N4VjNOc0Y2TUthZw?oc=5"
+  },
+  {
+   "title": "SpaceX attacca il Wp, 'la storia che l'Iran ha usato Starlink è falsa'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-11-29T19:06:01+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/spacex-attacca-il-wp-la-storia-che-liran-ha-usato-starlink-e-falsa_b510a875-b45e-4eae-bc66-76a098498d92.html"
+  },
+  {
+   "title": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T19:04:52+00:00",
+   "link": "https://www.franceinfo.fr/elections/presidentielle-2027-des-enquetes-j-en-ai-vu-un-certain-nombre-tomber-dans-les-poubelles-affirme-marine-le-pen-en-pleine-affaire-des-fuites-au-profit-du-rn_8306103.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Air purifiers are on sale for Cyber Monday. We only recommend a few",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T19:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjZFek9NN1pMYzZ5b29TWFcxd1NsallpYnpWUmRjUm5wRk8xSEExcllXVWJFaHl2SlYwajZyV0lkLS1scTVJT0RPanpVTnBEUEphTDZkakRaYzE2dkY5eEF5ZlhCUFJLdzFlLVhnUzJZVGJuSVJabkZTeFJEelR5dlV5OTVZaEFFUTNaMQ?oc=5"
+  },
+  {
+   "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T18:59:24+00:00",
+   "link": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Powerful storm set to bring flooding rain threat to Los Angeles and San Diego this week",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T18:36:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGxBNjEwUGR4bUVNVDZtYTVWRWpBUERoSVZDM3lNcHhwaVc2eGR3LW5OQ2wwVk5qUVAxNHdIaG12Nkx2LXRPUkR4bVVQLWcxNW1LOHZYQnljdHF0Q0NhQTZsTGt5QnJkT2k1WWVVVkQ0dFR6SzVTMHlXbkVYLWRaWlM1R2h2b0Jt?oc=5"
+  },
+  {
+   "title": "Spain election results live: Votes counted as polls indicate close result",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T18:27:24+00:00",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss"
+  },
+  {
+   "title": "Le Sénat approuve la partie \"recettes\" du budget 2027, avant une semaine de négociations politiques pour trouver un compromis",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T18:06:38+00:00",
+   "link": "https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Take up to 55% off on Dyson Airstrait, vacuums and more this early Cyber Monday",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:55:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGVDc040QkFqeThGVkcyMXBLdC0xSWNEYV9hcG1rdzdEUzJfMWtmQkFxSHJpUVNTUU9Ta0NPcnlJa214UnRCeXNhUFBnUmxpSFo5Z05oYnRwWnlEZ3M5eEl6VWZ5dE5iVk9CT1lpRXZiNkxEaGNVNWF2Q3RjT0FFbGdSdw?oc=5"
+  },
+  {
+   "title": "Incoming House intel chair says Nvidia investigation should focus on Alice Huang",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:49:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnE4a0Z2MEdBaDl5VW5ocDVSbjhHWU9JYk1wNXBLVFN1N3VvYVAyUk9EUXFmVlBrUmRRT3d0SHhSMlFfQ3dKM0FocnNTZHc3bE1RXzZoU0JXMl9BSHhKeTNyTUY0NDNRdFM5LWlhOWpjTF9yT1FjMUZ6WlNjZl8xTENXWEZJUzhiVnp3bEJQcTBqY0wyQkpLVVNScS0?oc=5"
+  },
+  {
+   "title": "Congressional Showdown: Jensen Huang's Congressional Hearings",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:45:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMk9ENTYyTHk2SEExVExKVVFEU1U2WEJldkNYZnRJTnR6Ml80M2RxQTNmRGM2cjl4ZVd0d3NqNlEzRnVSOHozdElIRUd2SWV5Vk9kUXl3SzVyVFprVzlvRnc5WVNnQll4RjdJSVlyQVlISmZfUzNNSzBkVGhEN21yYlItRjBvUXpPTFA2QnFTU2RUQ0cyZjE0dk5GYktfNjRuaVc2bkVocWpHMTk1U2RINFFJcTQ5Qjg?oc=5"
+  },
+  {
+   "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:39:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aYXlfRklpMU5rRUs2Vlh5ZWpCb1UyVDNCTXMtQ3FIN05zU2kzbUFoTk80SDAySjFtbUp0S0puYUlHWmRwdzh6aTYwYV85WTF1LWM0aDZMc1ZvbkFhblBndE1ldTFOQUNtSXp2alA3QXQ4bTJsajgwd093?oc=5"
+  },
+  {
+   "title": "Le président salvadorien Nayib Bukele met de nouveau en garde les gangs haïtiens et leur demande de déposer les armes",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T17:38:42+00:00",
+   "link": "https://www.franceinfo.fr/monde/ameriques/le-president-salvadorien-nayib-bukele-met-de-nouveau-en-garde-les-gangs-haitiens-et-leur-demande-de-deposer-les-armes_8306046.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "'Significant gaps' remain after talks on Israeli unity government conclude with no breakthrough",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:36:38+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNX0Mtand4bVdacjBCZVoyRURqZFl5Y3ZEN3p5bWJMTjV2ZkJBSFJyRDhhUWFXQTZYSDdyYUN2d2FzNGswWXhRd0VQRGdNVDlVbjVEM2dtdTFLRWxOSGJwbFIycngwbmNEeFY0bFN1SXBYaHVkT3V3VkdkU3VvUmZGOWVxRTFXYnhVdGFxVVFQQllxQmhNcWVIUXAyQlNoaHZmWUxhOE05b2hoWFpHN2p5b1Y3SWJhMXpxdDBmS2NyRHlIeDU0ZDJSS3ZoVm1ZVlVvWldEVWVTRDYyYWJoUUE4S2pDSzJ2M3ZfcjN6dzlwWVRraU1WTTRFZQ?oc=5"
+  },
+  {
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T17:36:28+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T17:35:01+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss"
+  },
+  {
+   "title": "Myanmar air raids kill at least 70 civilians, including children",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T17:32:53+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
+  },
+  {
+   "title": "These 31 early Cyber Monday deals will help you sleep better in the new year",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:26:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFJYTU1RQUVuYVhBa1FVOFlndXplWVdESWdCUW03dm1GbDkxampSWlM1cGdzVVY5S04yOU8wLTZXZWN1UFE4Sm5PczZIT0JEbHRfcmFiSmVoOV91NUk3YXFOR3dQX1FZdnlLSWljZnh4QTh3akl6dlVhSjV1eWlWdWpQMy1adkE?oc=5"
+  },
+  {
+   "title": "Capitol Hill Drama: Nvidia's CEO and the Bipartisan Scrutiny",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:23:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmdRMW9waS0yQ1FTV2xyRnlYTUNhclRvdGdvMmM5dGpIUFJoVGJTajhhQW9QQU9VeVZHcnpxTTNpSkgyZXBKZm1RNkY4VmRFYmdyaUVfeXhGa1VITWdlV25NTk9HVWZ2eTN2M1QtTUtxUXhSSS1valpsUEtRU2VXdkUyOFppZG9UMkZTX1BCUkdRSFhSTXNNclpLUXE?oc=5"
+  },
+  {
+   "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T17:20:51+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss"
+  },
+  {
+   "title": "Why did Nvidia chips turn up in China? The discourse begins.",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:20:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ214TXNoR0EySmFWbVhuUEdmbVcxNzhGeTFTMl81djRoZW1wZlpyUUJ5Z2lsay1KbnVsOUY5bGFVVTVYa1Ryb0xPdjlwbXBzYkk2Qi1ZZkY5RnlZMklVdzVYTU1JNVJ4aXRJU01zVlZVYWZ2dXVoTGdFN0I0Nm14cUo1ZWZFVlQxUW4tOENqdDJKTUJiOFVWNVJkbHRqc1BzZ3JJaHFuRkpTVEtx?oc=5"
+  },
+  {
+   "title": "Thanksgiving travelers head home by air and road on one of the year’s busiest travel days",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:15:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSWmtpRnlYWFpaczZRX0w0eFQxaTRWYm52QjZEcXc1bFQ4bVIxMlpfU1lqSS1NdVFuaFRweDFIbzgxMXpHNUVJaEdyUExpUFY1c3VTTjBQd2lzdTIt?oc=5"
+  },
+  {
+   "title": "Ring in the holidays with a clean home. Here are the best early Cyber Monday vacuum deals",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:15:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbll0NTd4S3lMOHNsc19EUzJEYUE3RXZuRG80QTJBalV2SGdSWV9samV1SlA3MWNpc3JTb2pDbjdzQXBXTElWd3hXVWpwM2x1MDY2WmVYTmFjNTZKLXkyeW5nOEE3QnJoeDdfNWVOZmhBSlU5Rm9KQlRTLVBvMnlXUkNFNm8?oc=5"
+  },
+  {
+   "title": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:12:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVEJlOEFURDlvR1h2NmNwejRoLXlZWkx4LVItOWhKUEdvWHRzV1JOM0haejRVSHdNYV9UNmItOU52N2QtZWlDYl82NVdNZF9NZUFfRkE4eW1ZVjNwTnloa1FRRFB3YktjMnluMWo5anh5OW1YVzlIOTNNaVNNc09hWWxBVXVJMHhpU2l4a3VEZkM?oc=5"
+  },
+  {
+   "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T17:10:25+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss"
+  },
+  {
+   "title": "Keep dry air at bay this winter. Here are the 9 best humidifier Cyber Monday deals",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T17:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcS16dmRYYVdyay1XVUc0MkJ1ZDBMazBLZHpRcmhlUXpBR3JlNDU1UENHbGZxVTFnb2dfVkJvVVNLWndDZm53YkFsTnpFcEZfU1B4aXU5RklUS2p4WW93dlpMLWZCR05lNldlNUVHNXV4RDJRd0g3Q1NrNFp6X0JxbjYxQm9TaGZBakE?oc=5"
+  },
+  {
+   "title": "The Midterms and History, Shrinking Populations, the Problem of Loneliness",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:52:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVENJVVJYQzJIaDQxcGxLbzFRSEVyZHhnMGFHcjl4SEtRbEhDTTAtUXZQeTdBN0E4emxLVDdnelJsa3lUMlZ2WERMbnhqeEJ3SG52anF2VjZJX0U1azdDUEtKc0FPVXdnWlQ3QzZ0SjlpanNUVU52RzVvUzVLRTFFdFVWa0o5bXRHQkZobk1USXBfSlk5LU5VUnJWc0xFaVJM?oc=5"
+  },
+  {
+   "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:52:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2cwVjZzMFJyMXNHMUNmQU5QbjlnVF91Sm5FWGhtYmFfUm9jT1RxZnBocHhMVVZlcjZ2OGZxbFJHaGdZS0NtNFFNUmtEcGR5bHMyckFaS0NxU0puQ3lXcVpuR0d5YURCdTdzNE9BX2RwUHN4S2tRSjc1enRsNEJoY2hzaGxxZ2s2bFNnVHRmOA?oc=5"
+  },
+  {
+   "title": "What voters in Madrid say they want from Spain’s election",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T16:51:23+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss"
+  },
+  {
+   "title": "From automation to autonomy: Putting trust at the heart of industrial AI",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:46:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5"
+  },
+  {
+   "title": "La justice israélienne va demander la peine de mort contre le meurtrier palestinien présumé d'un colon, une première",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T16:46:07+00:00",
+   "link": "https://www.franceinfo.fr/monde/israel/la-justice-israelienne-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_8305911.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why the families of Mexico’s disappeared search its prisons for answers",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T16:45:48+00:00",
+   "link": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss"
+  },
+  {
+   "title": "I rely on AirPods every day. These 22 early Cyber Monday AirPods deals are worth it",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:45:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVh6MXB1VDdsZUlvRXY2STdYNkxUN2p0YzFFbUhNbUtFZUo5RGZwQ0xyanV3QXR4NzE5aWQ2UGlYVFNJbUlkTVJnbTc4YUVvVEZQcm8zUmstMjFJZnBKaWFITHFoZEZNXzVtNU5TdjNINjlOajBzV2NianBBUFFWNUY1OUJZdWRrb0xoZHJB?oc=5"
+  },
+  {
+   "title": "On GPS: A break from the Reagan-era Republican party?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:37:14+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXJXd1h5VVlSRnFuNy05NjRqN3htT2RSa3ZfRVhWN2xqNmdMb3p5WXFTbVV5NFRxTWRlTGhjOHZGcGJYQkFvLXdqeFJ2T0hrRHE4UFZJTEowX1RTcVNDM0luOXpNRXJERGhfV2ROSU56dXFyZVpIQkkyeGdOQ05WWDlOZVY0RFhsd2JFR013UDE5SGRhU3RF?oc=5"
+  },
+  {
+   "title": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGRoVmo1YXB2cFI0dGhReEE4d3Y1dlpGMGMxd016bVJOYmxmaVB4TzBzSk56X2E1ZDRta2ZlSHhKcnIwVTdkLThJWEFJMTVEZkZxSno4WVBXMnVCNHRpT3huRVpPWnRMR2NuWFFWbFR4V2VYa01JZU9jVjRneHpXMG5mdlB4QjJfU0NueEVZT0hpQQ?oc=5"
+  },
+  {
+   "title": "The best jewelry deals on Mejuri, Catbird and other editor-loved brands",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:27:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGpVN0ZXZG9DNW1vUU1iblRoalBkMGxwN2hEUjdQUmxfUWtQdmF0Wk5zWGFueW02aWx5cEEwNU5kb1k1MVpqNDZJVGlhbDFBWVZYSkN5TldpM29OZGVPV2syZWdGSWRQNGN5ajVxTXVoMzRmYWlFYVlFZHhtbFFvT3J2UlhLUQ?oc=5"
+  },
+  {
+   "title": "Hassett on President Trump's involvement in Nvidia: 'If he thinks somebody's a good leader, I'm sure he's going to say it.'",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:26:38+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9laTloc0hfMk01QV9vaG1xV0FuaGg2MlkzNE02X29tSVNhcVUxclllcWRGejE4QWxCTnU3WnNEU2RGcVVOQUZtM3NxSnVkc0wyeG9KR19vRWRlZDdjcklGaTZGaGljQzdhQW43cVU3MkttN3E3U2NR?oc=5"
+  },
+  {
+   "title": "The voice behind this song has died at 85",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:15:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXJCU2t5VUhDYkEzdGV4a3hyUGJxMnJqU2dTTFJGR3kxTnZJNVFGQVVwV29raWtzTi1jME9wOF9zS1dXSlVHR2tiRGx5eWIyVTNEYks3THJQMFJfaXVvanZqTzhmNmdmNU5uLVR6Um5pOXpNRjFFZzFpNUpET2pZMC1MTG1tcV94X3BN?oc=5"
+  },
+  {
+   "title": "Canadian FM: We’re entering this new world in a position of strength",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T16:04:53+00:00",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss"
+  },
+  {
+   "title": "Grab cashmere sweaters, winter coats and more clothing deals ahead of Cyber Monday",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T16:02:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTUxabHQtdU5QaUlfYUxQMWJDVTI0dVA2VnYtbmxVaW5IdHVGS2RnUHVSaFY3eE9yS0x5bld1ZlNYQXJScjN2TGZScUZyN25Sdmk0SnhVdWVVb2pkM2dPSk5henNlQXhYd1pNVjM3eXZ2Mjl0WWlpNGpLNnFZR0ZvbWtRSkJYeTg?oc=5"
+  },
+  {
+   "title": "Israeli settlers assault Spanish journalist as troops stand by",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T15:58:52+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss"
+  },
+  {
+   "title": "Quince’s bestselling styles are on sale for Cyber Monday. Here’s what’s to buy",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T15:57:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMG41YU1tdFRUZ0VndzJPX0Rwc3NIQnR1VkRZYkQzV21qSlNvUW1IendhYVRuVDhNT1VaS0dGendzT3NBREZ4ZW1jNlVFZ1dZMGFxSmVrbGVUSXdDNG55d3RTSjZrRURDM2hnYmxZTWNvT2FkOEZhcjUtX3hZT2h2dl9YNA?oc=5"
+  },
+  {
+   "title": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts lors d'une manifestation féministe",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T15:53:14+00:00",
+   "link": "https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Polls open for Spain’s Prime Minister elections",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T15:51:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRzlIcGdrdXdZcG5QMkdkRTF3c2tJNGFLbl9pd3ROWEhYYllEbDdrZFV6Ul9QX0Vyd2E0NE4wRWF4UXpXYzlpOWE1ZHFrTTk2U2NEM1hDbkRDYnFfWEYzcFF2SWwwZWN5NVE2blpmN1VLSTdaZWtVcnIzcXpzVG9YYUJueTFCdw?oc=5"
+  },
+  {
+   "title": "Why is India’s main opposition party protesting against Meta?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T15:45:59+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss"
+  },
+  {
+   "title": "I test beauty products for a living. Here are the best Cyber Monday beauty deals I’m shopping",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T15:41:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2NwVFZYdHRaNlBnUE9VSkl3X1NTZW9EYmZEU2ZrZGxuRzlsRUZCSVRBZkNvakxtTU9qZTYyeWkzNjJlSms1bWRRZnkxNHBfbGRtMnktcVpEWkdUR042aldvNTBnU0NNWXF4cXN4QmwtNFhZZ1pUOEpMaDE5Uk1sQ2ttVGE?oc=5"
+  },
+  {
+   "title": "You don’t have to wait until Cyber Monday to shop these furniture sales",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T15:33:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnRPb3ZKREhTWEVXSEZMR0hrZzlMNUt2am1oRE9KbVpLUXBoTTdPM1RUQWVNMXdwRHl3QnVXMnJRdktxX1JIdkE1WU9lZUx5OWxsbDd6OTZ0ZnBnYVJXd2RGUFdlUmFhWWp4bUhUQ0FZcm8yN2ZuYWhkUFR2ZlFTNFhwMGpCcUhU?oc=5"
+  },
+  {
+   "title": "\"On est sur la piste des tueurs\", estime Didier Seban, l'avocat de la famille de Robert Boulin, alors qu'une nouvelle autopsie a été réalisée",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T15:31:56+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/on-est-sur-la-piste-des-tueurs-estime-didier-seban-l-avocat-de-la-famille-de-robert-boulin-alors-qu-une-nouvelle-autopsie-a-ete-realisee_8305878.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Argentina loses bid to stop Falkland oil drilling",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-11-29T15:30:13+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss"
+  },
+  {
+   "title": "Jim Himes to SpaceX: ‘What the hell happened’ in Ukraine?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T15:27:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxNlVLUThkc1F2OVFyeUt0ZndKZkJiYUUwRmwxbXpndEMzMHBJWnJzYzg4c2hEZk8xZW5ldVI5Qm5qMThFaTNJWnVpdExlNHQ2bGFFakhtaFIwbktWa3lad1h3eklvWEhheGQtY1NNWGpVWVBLNEl2Yw?oc=5"
+  },
+  {
+   "title": "Run, don’t walk: Hoka’s early Cyber Monday sale is here. Shop shoes for up to 42% off",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T15:15:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0Y3ckZhM1pzMnYwTHJmSS04cWFBRG9NTzV4V0U0VWpGNi10bG42c3Z6UWE0ZnhzUHZfUWoxMWdYai1wX01BNlBoVGRUa29yUWRyWUQ2ZWxzMDZ6aDBtMk5UVVpKd21oTmNxVU51X3NsZW9xcXd0cXhQSm9qZFBGdQ?oc=5"
+  },
+  {
+   "title": "Hassett pressed on Trump’s push to reinstate Huang",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T15:08:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tdGtDT085SGRTVzRDU29UWEZ0VENzWm5URzg0ZXQxOHlnQmZTemR0M1NwaktxQlRUcS1BR2s4b3RqSzYzRzFBZDBkNU9nbktXMVZDQVNEclJJbzIyb185WndFRHFXMVI4d2FUbjBfZmtVdnlGVXBldg?oc=5"
+  },
+  {
+   "title": "Incoming House Intel Chair on Jensen Huang scandal: ‘We do not have all the facts’",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T15:07:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOTQxX1BkWTZZVnpJaTF0T0Y3NEZJVUk3NlZvVkw2cU96ejB4Yk9iT3I4SHNrdEpnSENZZFZTcWtsbmNLb1FoZ0tNei03M0hBalJTWHE2QXVDSlBSZ0Rpa3l1UE1NV3ZXRjlmNjhxWWlrVGFzQ0NoYkNSM19qSnNEMmtLZw?oc=5"
+  },
+  {
+   "title": "Le navire-citerne naufragé en Méditerranée est toujours en cours de remorquage et devrait arriver mercredi à Carthagène",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T14:59:30+00:00",
+   "link": "https://www.franceinfo.fr/environnement/pollution/le-navire-citerne-naufrage-en-mediterranee-est-toujours-en-cours-de-remorquage-et-devrait-arriver-mercredi-a-carthagene_8305818.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T14:48:54+00:00",
+   "link": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T14:47:03+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The 45 best early Cyber Monday travel deals you can shop right now",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T14:41:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT2NRc2c1MDJTTmd4eS1XQkd6ajBOUmk3R1hGRnlXZHRlRGxuT09zVXRBX2R0aXFpbDEteDQ5SXk2Y19lOWJseWoyRHpiUE5pU1FhVXJPQlF0VlctZks2b2FidjJnb3V6ODZDN0xBV1FfRWRDbm5xUjZXX0hrZXhBV2t4MEdEOWRPYWFkUXRwRQ?oc=5"
+  },
+  {
+   "title": "Missed Black Friday? I found 20 Cyber Monday deals on holiday gifts for everyone on your list",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T14:32:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVZoU0ZsNWNiSWcyTGtIMlFuTmdsS05jQnZzRlZvU01HUDhxT0tJeVdobXhrT0JiNXRaZFEtVFczQnlITHpqQ1I1QWZEei0wOVdPRmxrNXc4RmxweHRyNllyRlJGdWQ1cUQtTXFpNnE2aXdJMXluUURYLTFaNnNmOVhn?oc=5"
+  },
+  {
+   "title": "Switzerland votes to ease strict arms export rules",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T14:09:46+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Iowa Democrat who flipped Trump district opposes shutting down government over Iran war",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T14:09:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdDVtQ25VNFFNOXJabzItdlRyRlE3Y1ZmWGVjS2EzWEE1U1BIQXhTTkpHTDlMZVRZcTNMZW0yT1F1ZGRjcnU3anpWa20tWWVSbE9fejlhM09vb1dZQnhOUTFkSGF2c1VxZEdwSFpJd3ZDOExwbDVJMHBrbFlncmpoa2h6Nms1N0dHSVlUTmVrR2h0OHBuekR0bS1wSnRsUDQ2ZGtqem96VGhHZm1XWFhUSnhHT2RwcEJaOFFpMk02bG5XczRzaVgzdDFR?oc=5"
+  },
+  {
+   "title": "Nordstrom Rack’s Cyber Monday sale is live. Save up to 75% on fall fashions and more",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T14:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmpUMjRMN0pJdW9PY05mRDdQTExFVkkxMVpselNaazRhV0pEaUxxMExKdUNIbXFjQ0ZmSDFjczU5ampZR0stbHoxcXNjUk5GeU53Qkh3VE5BOFFxcWMycXdqbmo5THhGRmoyTHdadDRWb1ZxTHdNRW4tVC1SeUtGLThtV05uNks2aEdjbnE3WQ?oc=5"
+  },
+  {
+   "title": "Assemble 38 of my favorite Lego sets while they’re up to 50% off for Cyber Monday",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T13:45:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLXphQkhpQWN0QWMzdXdjYUxYeGZkeF9SNkQxZnFucUlrcWZmWGh4S3V2eExTd1VCSGdOWk9rQ2pwWGxIVG00UEhWWWZITGJDRDM2eUJ3MG9kZC1yLTV1bnNUYVZQUndyY1pOTm1Ma1ZnVkhCR09PSmktS2c3dWxGSmNB?oc=5"
+  },
+  {
+   "title": "I test workout gear for a living. These are the Lululemon early Cyber Monday deals to buy",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T13:32:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW0xclFkM0tmSkV1ZFRRczM0RFNxbmlwWU0zLTlPLUVITk1rVmUzb2hwc3dJaFN6cHRaUjZEYzJ3cEhMZjZHR2FIMDBZdTBqWnFuV2hIdkUtbjlvOXNicUV5amhTSE5VbmJsZ0RyaEptSGdadEVfMHNkX2dwXzRwUkFad29MSjVm?oc=5"
+  },
+  {
+   "title": "I found 22 Cyber Monday deals on home decor and gifts from small businesses on Etsy",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T13:14:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclVVeW1ad1ZSTEQxSXV4cWtUODM3aU1QR3VXVlBGMy1TN2ZpYUFzZTV2Q0FCZWVSMGdDMXV6U2RNa2xULTQ5SlM1ZEpIMm9DYmlSeXAwZnR4QmVtNHpTcGtOTGxqS2d2cGluT1YwLU9FTVdGQ1RURURHUmpHTU45UA?oc=5"
+  },
+  {
+   "title": "Nordstrom’s Cyber Monday sale is ready to shop. These are the 32 best deals we’ve found",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T13:14:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXYtc3NTdmRncmphU1BjUl9YbGF4bnlTY0xjRE9mWnh4bW11X01kSjYtNVBtbktHRlB6aWREdngzbU11NnhQNG9PRlp6R09HZExPTFU5aE95b0JUY2w4d2oway0tN1dGdVY4NDJGanpsUl9Yc18zNlVYbzZXMFlaTGlYSXZpbVE?oc=5"
+  },
+  {
+   "title": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs \"profondes divergences\" lors de négociations en vue de former un gouvernement",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-11-29T13:01:06+00:00",
+   "link": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Best Buy Cyber Monday deals are already live. Here’s the tech we recommend",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T12:48:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcG41OVA4ekIyUjBEVlgyWGgyMG5TN1JUblF3bkUzWkpEdndaU1BjSUY3RWxmRjVNek9xTDBFdkhiOGxYTkJ2TzhpZXFqamlySG85ekI1WW92ME1LRjJFMy1WM1ZUdjIxS2s1OFo0MWotaG5DT0ttbVRWYlBPazNRTjUyWGZ1bTQ?oc=5"
+  },
   {
    "title": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 47 ans après son décès",
    "source": "franceinfo",
@@ -337,6 +981,20 @@
    "lang": "fr",
    "time": "2026-11-29T11:21:06+00:00",
    "link": "https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-ont-ete-condamnes-a-la-perpetuite-en-irak-dont-quentin-le-brun_8305548.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "The 2028 Democratic draft campaigns are here — and they’re gunning for a few candidates",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T11:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU25pSEx5RGZvcGs0XzBBMTcyaENSVy1sQ0xiWEY2RV94cHhYdjJYajR2RlpqWlJWVHFEYTFHZ05WcEdSTWNUV3NnQmpPcXZGbWxDa2ViaUpfUFVWdHRmbGdlUmpYYTJ4bTZmTWRIQTVXdkl2UVZnQjFtTHh6NDdZRXEwaTRzZVIzdmc?oc=5"
+  },
+  {
+   "title": "A pastor had to leave religion to find God",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T11:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VREhkOXBKS1BLeHZlVDZNdVdQeFBBZW56TVNybGo3aG5SQlNiNzJoYzJpczRIc2IzNWFFSzlMMnlhSTBvWGEyQmx5V1Nha3R6SGRwSFRVdDhuM1piNzFtUTJVWjRxcHA4d2NQR0xCZzJJamJu?oc=5"
   },
   {
    "title": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\"",
@@ -374,6 +1032,13 @@
    "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
   },
   {
+   "title": "The Beach Boys co-founder Mike Love dies aged 85",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T10:50:34+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "En Israël, Benyamin Nétanyahou rencontre Gadi Eisenkot dimanche pour négocier en vue de former un gouvernement",
    "source": "franceinfo",
    "lang": "fr",
@@ -409,6 +1074,13 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss"
   },
   {
+   "title": "The voice behind this song has died at 84",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T10:31:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWczbVdid3QycEo4MXYxb0xraTJkb0M2Z1REX0JsQ2xyQ3VMbU5hSjhiSmZXTlRuYkxRVjJGcTFDSTREWDVKTElqNkhtd0dPOUNYQ2xrNW12VDdIeWVRRHdWRUlYNG94ZkM2X2Y3dG5jMHRrYl8zSFcyWURnUzhWTW83OXdidEFacTJCWlVZZUFjbnowRVQ0Y0ZBZm5UeUh1OHA4QVpB?oc=5"
+  },
+  {
    "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
    "source": "Al Jazeera",
    "lang": "en",
@@ -421,6 +1093,13 @@
    "lang": "fr",
    "time": "2026-11-29T10:28:44+00:00",
    "link": "https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Aftershocks rattle Los Angeles area after magnitude 5.0 earthquake",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T10:21:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVYycm5VLTlhSjlkSk5Ib1hjUlZhWlZ0S2dHeDk3QjBUdjkxS3V6SUpibW5tWm9ZWHVaU3ZmZ0NnNlJtbndLV2NGYWpUMlJfbUxZZ25kQjFxV1hmTHJfR1kxWmdGZ2pLNExNZUQxcXF3RnhVMXFUbnJOSVNPR2Jidk9TTFpMbE1Qa0MzV3lR?oc=5"
   },
   {
    "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
@@ -451,11 +1130,25 @@
    "link": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "Will AI kill the stop-motion star? This director says it’s up to you",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T10:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTA4RlBuYUlPNEJkQUNsREZtb1BjUjdVZ05NWW1VNndodUNkU2Qwb09fZWY5dy16bENjSmNRZmRNS1VISjNCek1DdDBETW9SVTZRU2NycUp0bEhNM0JvOXl4bXJpMm95V1Vqa1gxNlJZcHpERkN3T2dpNjdMQjZsZjV5QUxSb1poM3locE1fSWVjUllV?oc=5"
+  },
+  {
    "title": "Présidentielle 2027 : Marine Le Pen attendue dimanche matin à la foire des Hérolles dans la Vienne",
    "source": "franceinfo",
    "lang": "fr",
    "time": "2026-11-29T09:52:41+00:00",
    "link": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "CNN Transcripts for November 29, 2026",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T09:41:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EQVd6SkpQYkZnOG5OOS1aZnljeUJiSUJTMl9GSk4wS281akZma2RQUmtGQTdhaWJKbGNvWVAwOXZPUmVZSUxEYlB0NWlPOXlRemFoVVpB?oc=5"
   },
   {
    "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
@@ -486,6 +1179,13 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss"
   },
   {
+   "title": "A Trans Teen Fought Her State’s Policies. Her Parents Are Left to Continue It.",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T09:34:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV01NZlBZcEFLbEVvb2dCT1dFYURkczlFTVZDUmlNUE1zaW5FcnRNQ04yWUViSF9idGJZX0FxRHJxR2V0OXhrbXlXaF91V2NnMmN6ZjlqZjNfZENBSFN4M1VscUY5VlVmMWF0cHFGd3p0dFZubnBkaGVHMzBGU1pmbEtmNjFUbXF6UzlfVXBtSjZWTkk?oc=5"
+  },
+  {
    "title": "Autour de ses saisissantes broderies, Sandrine Torredemer invite six artistes à sa table \"Esmorzar\" installée à la Slow Galerie Luxembourg",
    "source": "franceinfo",
    "lang": "fr",
@@ -505,6 +1205,13 @@
    "lang": "en",
    "time": "2026-11-29T09:05:49+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+  },
+  {
+   "title": "What it’s like to be told AI wrote your story",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T09:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMW44WEF6azM4UzdZU0NrX1ZDQ2VWazJ6NTAtOFlEWGt1VkMycnBOaEExYU5aeHUwcjVsRkI4c1lHSjBlNEpqUGczLU5DTkJKS1pnUFd0Qjc4ajRUVUpQNHdQSTBvLXpQenRpMURVdlhadlhuOFZiY0dqSTZTeUYxWHNfdXlFU2tqZ19hV01rbGFXVUk?oc=5"
   },
   {
    "title": "Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l'âge de 85 ans",
@@ -533,13 +1240,6 @@
    "lang": "en",
    "time": "2026-11-29T08:04:28+00:00",
    "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-29T08:04:10+00:00",
-   "link": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Spain votes in snap election dominated by housing and immigration issues",
@@ -591,13 +1291,6 @@
    "link": "https://www.franceinfo.fr/internet/nvidia/recit-nvidia-sans-jensen-huang-c-est-comme-les-bulls-sans-michael-jordan-comment-une-crise-de-gouvernance-dans-le-secteur-de-l-ia-a-fait-trembler-les-marches_8302998.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen lundi",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-29T05:59:14+00:00",
-   "link": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html#xtor=RSS-3-[lestitres]"
-  },
-  {
    "title": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
    "source": "franceinfo",
    "lang": "fr",
@@ -619,11 +1312,32 @@
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_94e8c809-9a75-4413-b5bd-8a4e5341dc7b.html"
   },
   {
+   "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-11-29T05:44:25+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Swiss vote on easing arms export rules amid debate over neutrality",
    "source": "Al Jazeera",
    "lang": "en",
    "time": "2026-11-29T05:44:12+00:00",
    "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
+  },
+  {
+   "title": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T05:15:58+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NFBrRnpaUjdWNUVSazZWV1Blb1RNNHFJMzNfaHhQNmROMnVhNVJMTjRMQUhqMms2eTFyTEJvTXpaSm90WUdiRHJmVDdHUVFTck5zeXRPLUpOS0RodkYwNXVwampfYVJJY0hPMHVRc2d4dDRJZkxfZGF6bUR0X28?oc=5"
+  },
+  {
+   "title": "How North Korea built the world’s best army of hackers",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T05:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3lqdExURlJjZHV4aFhFQUlsYUMtQ0UxSEVUdWp2OTZyVTZ3UVYwQzNMOHBxVTdScEFQc3cxSVJGR1h5ZXc4bzRJY1F2QUN6c05jVDgtSFBCcUVzYjhQRW54S0ljU1JsdWdydFNLUk43T0Fmb3pYSjR1OVlwVjBLNEI5eHRYRkpid2ttdHVR?oc=5"
   },
   {
    "title": "Spain votes as far right eyes first government role in half a century",
@@ -633,291 +1347,18 @@
    "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
   },
   {
+   "title": "Auburn beats No. 6 Alabama and potentially knocks the Crimson Tide out of the CFP",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-11-29T04:47:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5YUtrUFhMYXpCWXR0LWUzSDQtQkdnUVJQU1pmX1lfaHF3M0x2bWVIQzA2Z1NReThhOXJPNDBBSUtUMW1MTndPZ2RfTDVPTHBMLTNobGlfQXp0Z2RyU3Z6RVpSSGhQQjh0Zzd5QXAwblJFN3ly?oc=5"
+  },
+  {
    "title": "Eight European countries call on Palestinian Authority to hold elections",
    "source": "Al Jazeera",
    "lang": "en",
    "time": "2026-11-29T04:40:10+00:00",
    "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss"
-  },
-  {
-   "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T04:14:06+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss"
-  },
-  {
-   "title": "Nissan importerà per la prima volta plug-in hybrid cinesi in Giappone",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-29T04:03:05+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/nissan-importera-per-la-prima-volta-plug-in-hybrid-cinesi-in-giappone_d0c613ad-367c-46d0-9d9f-a58fb734ff5e.html"
-  },
-  {
-   "title": "Netanyahu proposes rotational govt as he fights for survival",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T03:07:13+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss"
-  },
-  {
-   "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T03:03:48+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss"
-  },
-  {
-   "title": "Google halts 'illegal construction' of Belgian AI data centre",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-29T02:28:05+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-29T02:17:31+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T01:53:50+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss"
-  },
-  {
-   "title": "Police officer set on fire during Albania protests",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T01:47:57+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss"
-  },
-  {
-   "title": "Men in Vienna rally against violence towards women",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T01:08:17+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss"
-  },
-  {
-   "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-29T00:58:01+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T00:25:48+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
-  },
-  {
-   "title": "Watch: Flight aborts landing at LAX due to earthquake",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-29T00:15:37+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-29T00:01:11+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-29T00:00:47+00:00",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
-  },
-  {
-   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T23:57:47+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss"
-  },
-  {
-   "title": "Miraculous rescue of boy from borehole in Indonesia",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T23:53:41+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss"
-  },
-  {
-   "title": "Videos capture 5.0 earthquake across Los Angeles area",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T23:41:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUm5ySFIySUhpemtTWUlJT2dfTmswaGFtWEpPakE2X3czcTFwQzdzcUtoNXloNWpsSEFHeFB2MjMwdlpDRWUxVzZLY3BMdnRUYlM1d3c0N1BrQl8zYTBlN0dZRDN0MG54R19haTQ2RXdnMnFJMGUwWUNYSXNDLTZ4WWItVnVLSDh6N2pMVkJpeUlvNmR3QmxjcTM1Rk1XeFlFMVJj?oc=5"
-  },
-  {
-   "title": "Neo-Nazi organisation marches through Sweden’s capital",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T23:37:11+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss"
-  },
-  {
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-28T23:14:55+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Spanish voters reflect on their choices ahead of elections",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T23:04:17+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTRseW8wY25DMk9aNWhoT01zTWJrMmdGREtRUEZrcFEtSkJGb005c2VSSFZGUjZEemZxUElmeTRVeWt4Rm1RNWw3STdZRDZLMnN2aGRqcHZLcUd2a1BwNm9IWURNQi1TazlFSXAzZGZVeFd1OG5NM3l6MDdDYjBCbkt2dG5GSVRhV19hQw?oc=5"
-  },
-  {
-   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T22:52:21+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
-  },
-  {
-   "title": "Mariano Rivera joins holiday shoppers in New Jersey",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T22:23:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdTJqQ3pBTnFHSzRwTm45TkVTTk90amRmMm11eXRucUJidGNJVE5Tejk2ZTVKeUZZQ3VLdVJXRmo4ZF81dUFILW1SenlXSzRwcW43aWM1Y3dyVEVZMW1NaEZrcmg2STZYcEJHWXh6NWxJUXVIdzBfSXlqMHVBX2FRU0llQjJ0dHRr?oc=5"
-  },
-  {
-   "title": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T22:12:37+00:00",
-   "link": "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "La Russa, sincera e affettuosa vicinanza al ministro Roccella",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T22:09:39+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/la-russa-sincera-e-affettuosa-vicinanza-al-ministro-roccella_42cfe6c0-919b-4b7f-b158-abf89bcd7a3e.html"
-  },
-  {
-   "title": "Meloni, si vergogni chi ha superato limite decenza, vicina a Roccella",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-11-28T22:05:45+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/meloni-si-vergogni-chi-ha-superato-limite-decenza-vicina-a-roccella_624abe99-568a-4868-9721-00a43fdf0857.html"
-  },
-  {
-   "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T22:01:23+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss"
-  },
-  {
-   "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T22:00:22+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss"
-  },
-  {
-   "title": "You can still save up to 55% on a new vacuum in time for post-holiday cleanup",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T21:55:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWgtWkNVQXZUV1o0YkFFWWp2Z3d2T1dtZWJsSndRWUlnV0xtZUEwZWdiUWNhRmdtY2NRVGFhN3pUM2xEZWtxZmRicEtWcDljXzZxMVZWRmY5RUhCSk45aGRCZ2lJampRZW1xeUxpR0lJUmFnS1F4YzdLZXc0WVNJYlpfQzM?oc=5"
-  },
-  {
-   "title": "The AirTag is still our go-to Bluetooth tracker, and it’s 38% off on Black Friday",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T21:55:42+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjRvclgwWjh0a1BEVTBRdkdJdnh4OGdTLXk4QzdKa3ZHQkt6dVdETUV5LXI3U1VUOG5KQVprZGJYM0NxRE81VldVMEVMNDJtTldJVk5wTENEVXNqOXZFdEJuR2F2MUlNaVBlVDRBZ01saGlfb1lFeERNUDA4Uno4MkZDempSc1BFRnBNeg?oc=5"
-  },
-  {
-   "title": "Manifestations : quelque 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T21:50:47+00:00",
-   "link": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T21:34:07+00:00",
-   "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss"
-  },
-  {
-   "title": "I worked at two jewelry stores. These are my favorite gifts that sparkle",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T21:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IYVpnWXo5NDBGX2lsQzBOdFh6c0w4ZDNraWxQdjZJWHZRcy1Fb0FPelZtTUIxM3Vja0xyQ21WOWZraE1JdndreDItMkhvbmdkZUFKWEFKY1dNQUYydGJZSGZrSmpEWHM5dUg3Qw?oc=5"
-  },
-  {
-   "title": "‘Results from the EPA are encouraging’ after Iowa detonation, professor says",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T21:22:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnZQTkZ6cDZmWmpTOWxyZkpRT3BJMFlQSm5LTEZDVnlkMUdDUlBHcFM5cC1HWWJENVlMakNEUjE2MmZFNm84Vzk2R3NfUGVCV2FhQnVYbThScmpBMnlHN01MbnI0TWg1NDBIdWpEanlPZDVmdW1RenV5SkRhYVNOcTB4c202cVk1WTMyamlnbmlrYUFXSEtEamZVMTl5d0k?oc=5"
-  },
-  {
-   "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-11-28T20:57:51+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Will Spain vote in the right wing for the first time in 50 years?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T20:47:34+00:00",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
-  },
-  {
-   "title": "Afghan school rocked by deadly blast",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-11-28T20:41:24+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss"
-  },
-  {
-   "title": "Anatomy of the special forces raid to capture a Sinaloa kingpin",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T20:34:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUFk5VkNkZU5RWFM1N2dtVDFzNlQ4Y3NYSWR4WkpvZnRzM0RtQUV1cmRwM1pjMVFZU3VFU2lwWElyeV9CZzhKc3pDcGlxREZ0RXRBTlR6LUVGcDBFS1FUSG9aY0hSWGo3XzRnS2ZDLUhEWENuMlo4dW9CYWRVRV9yYnNWcl96ZDRNdkg5bDFwTlVQQlpnWU5CMDlpMVJmUGx5bW9OYU1tXzlvbjZ5dVJIajFyeHlzX19jUkE?oc=5"
-  },
-  {
-   "title": "CNN’s Sara Sidner describes scenes in LA airport during earthquake",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-11-28T20:29:47+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5"
-  },
-  {
-   "title": "\"Ils étaient à 200 mètres environ\" : à Chamonix, deux cambrioleurs arrêtés à cause de leurs empreintes dans la neige",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T20:22:42+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/ils-etaient-a-200-metres-environ-a-chamonix-deux-cambrioleurs-arretes-a-cause-de-leurs-empreintes-dans-la-neige_8305089.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"C’est une double peine\" : les sinistrés du Nord face au froid après les inondations",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-11-28T20:21:47+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/c-est-une-double-peine-les-sinistres-du-nord-face-au-froid-apres-les-inondations_8305098.html#xtor=RSS-3-[lestitres]"
   }
  ]
 }
