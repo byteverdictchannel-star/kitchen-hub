@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-08T11:19:31+00:00",
+ "updated": "2026-12-08T22:28:12+00:00",
  "items": [
   {
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-08T11:17:32+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Enquête rouverte, plainte des parents... Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
+   "title": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
    "source": "franceinfo",
    "lang": "fr",
-   "time": "2026-12-08T11:08:07+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]"
+   "time": "2026-12-08T22:05:34+00:00",
+   "link": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "‘It’s like a hellscape’: Residents sue xAI over data center",
+   "title": "DOJ Indicts Three Over Smuggled Nvidia Chips",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-08T11:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ba1QzTnh2U2pKcU1GNWtsaC1adjFodkVXRjd4V1M2eFN0UHl1ZldNQVZZNEN0U2dyU2QyajRLM1VINFBGRklLNWZnQV80aGh3N1VnTzZrNHJSUFlCRzZieHR0WWxOZUVVMUpUamlmb0lLaEpKOVlrRU5Xbl8?oc=5"
+   "time": "2026-12-08T22:03:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk1SVDc3RXRFQjhiZUxXWXdKb0dxa09aTDlsOGVxaVMzRjRPaDRuRUJQQVVwNE1LVHRuRkZ0V2RZa2ZoSFJTUFE1cV9aYVNySDNqbFdhMmdvOENTTFZNMUJmdFg3YzBIbXBjSE4tVE40MG1YVjhRZDRDZ0dLcDVUOGZLSGNEdnc4V25xSVhjcTdOcUk?oc=5"
   },
   {
-   "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T21:42:10+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-08T10:35:51+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss"
+   "time": "2026-12-08T21:27:41+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
   }
  ],
  "breaking": null,
@@ -49,60 +49,60 @@
  "alerted": [],
  "phone": [
   {
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-08T11:17:32+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-08T11:15:54+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-08T11:15:45+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "‘It’s like a hellscape’: Residents sue xAI over data center",
+   "title": "DOJ Indicts Three Over Smuggled Nvidia Chips",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-08T11:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ba1QzTnh2U2pKcU1GNWtsaC1adjFodkVXRjd4V1M2eFN0UHl1ZldNQVZZNEN0U2dyU2QyajRLM1VINFBGRklLNWZnQV80aGh3N1VnTzZrNHJSUFlCRzZieHR0WWxOZUVVMUpUamlmb0lLaEpKOVlrRU5Xbl8?oc=5"
+   "time": "2026-12-08T22:03:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk1SVDc3RXRFQjhiZUxXWXdKb0dxa09aTDlsOGVxaVMzRjRPaDRuRUJQQVVwNE1LVHRuRkZ0V2RZa2ZoSFJTUFE1cV9aYVNySDNqbFdhMmdvOENTTFZNMUJmdFg3YzBIbXBjSE4tVE40MG1YVjhRZDRDZ0dLcDVUOGZLSGNEdnc4V25xSVhjcTdOcUk?oc=5"
   },
   {
-   "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
+   "title": "Latest News from CNN Politics",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T21:59:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9sV0FwU0FDUWNSTlBZaE9oaUlyUzR3a1hQNjZERDlOV3Nsb2ZWUTlPUVR2ZWFhdDkzRVVvaERNaGxWWmpvamN4LXhOcFlLdVNOUHpLVzdCb29kUVppRmFqanlQbVJibV9paWc5ZEZINndtTVFZVV9haThJb3NsRWNEdG9sTnJkQW9RcXJqN1BhUG44ekFJci1ZSVg?oc=5"
+  },
+  {
+   "title": "Schumer reacts to AOC’s Senate bid to replace him",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T21:54:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmdJTHRTeVRzRUZ2cjFkVUsyamo1WWRYVlVOMUd5VkxmSjg0Z1o0RDdYbEpiVWNzQ3Ruckk5MmdJanJDck5DRnVhNm1zUlFfcVVBZnI3eVMySWxiN0Z2SWNnMTdxWlZZeDYtSXNTY1hudEZsVjdqdkFZWDVYUkF4ZE5VSHZURTFYTm1xS05CdHhkeThNRXl6MXN2YzJ1cW9lS1RjZWQtQXhVQQ?oc=5"
+  },
+  {
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T21:42:10+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-08T10:35:51+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss"
+   "time": "2026-12-08T21:27:41+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
   },
   {
-   "title": "Supreme Court to consider legality of last-minute voter purges in case with 2028 impacts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T10:00:16+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0RYNWtNdFd1YUNNSVBESEdRdkxJMjAxWHJ1clBkZzA3X3RhX3ZhRFJpRFFOdUY5SGhsOVpqNWphOVhIUDVlaGdVUzNuSWk0THE0YkU5alhERU1tVG9Obm9PQmpVV1FHcGVaLThKTmFxNWVoYVp4cjNoLVp0djh6TzFxaDJwcnJVMDlzUm9kOThfRTJpSVE?oc=5"
-  },
-  {
-   "title": "AOC and the big dominoes in the 2028 presidential race",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T10:00:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFuWV9hbFRleTFrNFAtUS00UGQ0MlVia3ZYZTVXMlFvQzdnVkYtZFp5NjhETENGMVAyVjdGWGNpa1BvNUtxeWg0aS1PQUo3U01laktYLWR0MkVpaHRoSDJNaG9wXy15ZjNMTWtFLU5WQUhNeXV2aUNmck5UNTdIMVJNVQ?oc=5"
-  },
-  {
-   "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+   "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-08T09:43:52+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss"
+   "time": "2026-12-08T21:09:23+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss"
+  },
+  {
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T19:31:06+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T19:15:56+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -156,74 +156,71 @@
   }
  ],
  "overnight": {
-  "since": "2026-12-07T22:00+04:00",
+  "since": "2026-12-08T22:00+04:00",
   "items": [
    {
-    "title": "Trump defends using TikTok settlement funds to fund his personal memorials",
+    "title": "Frank Miller, comics visionary behind ‘The Dark Knight Returns’ and ‘300,’ dies",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU0xyd09jQkNjOVlvZW5YdlNxOHdubks1dWNLXzBBQXBMZWVVNWpJeFZJcDZqN0lUQzQ4VjBkaG0tc0FsVkNQaE5sT1RpREx3T2hub1ZLWU1hdGJ0ZnBSOHFkbU5NaWdYRjVUT3dFLVVlNnFJNDVoRDdvX0lLTGV6TUszbWpmWFpxNzVDN3h5cDF4bWFxS241MU5oWHViOXRuYVNaNmNtWXQtVXVCQks0UDVn?oc=5",
-    "time": "2026-12-07T19:21:13+00:00",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RMW1aU0VyS0JVMmwyVU9rZjZGenZhQ0V5cFV3aDF1bXNoZ19Xemo3ZEJKNDJoRTJrOG1ZTGZ3Nm1fREVFUjQ2cloyUXgxXzlLczhIcTd0dFRkOVZBcVFwdVVvZF9KSEtRSnB5bzllcDRYWUIwbWc?oc=5",
+    "time": "2026-12-08T19:15:56+00:00",
     "sources": [
-     "Al Jazeera",
      "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-    "source": "Al Jazeera",
+    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "source": "BBC News",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-    "time": "2026-12-07T20:49:37+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-08T18:20:45+00:00",
     "sources": [
      "Al Jazeera",
-     "BBC News",
-     "CNN"
+     "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "Trump demands ‘retribution’ over fatal subway attack",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
-    "time": "2026-12-07T21:24:00+00:00",
-    "sources": [
-     "Al Jazeera",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Enquête rouverte, plainte des parents... Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
+    "title": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-07T20:00:04+00:00",
+    "link": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-08T21:14:37+00:00",
     "sources": [
      "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "\"On est en train de mettre des pansements sur des plaies béantes\", réagit l'Unef après les annonces du gouvernement",
+    "title": "DOJ Indicts Three Over Smuggled Nvidia Chips",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk1SVDc3RXRFQjhiZUxXWXdKb0dxa09aTDlsOGVxaVMzRjRPaDRuRUJQQVVwNE1LVHRuRkZ0V2RZa2ZoSFJTUFE1cV9aYVNySDNqbFdhMmdvOENTTFZNMUJmdFg3YzBIbXBjSE4tVE40MG1YVjhRZDRDZ0dLcDVUOGZLSGNEdnc4V25xSVhjcTdOcUk?oc=5",
+    "time": "2026-12-08T22:03:18+00:00",
+    "sources": [
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "La société américaine Anthropic bride son IA face aux craintes pour le chiffrement sur internet",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/video-on-est-en-train-de-mettre-des-pansements-sur-des-plaies-beantes-reagit-l-unef-apres-les-annonces-du-gouvernement_8319495.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-07T22:53:58+00:00",
+    "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-societe-americaine-anthropic-bride-son-ia-face-aux-craintes-pour-le-chiffrement-sur-internet_8320803.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-08T21:41:09+00:00",
     "sources": [
      "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "Alla Scala incasso record di Otello, oltre 2,9 milioni",
+    "title": "Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/alla-scala-incasso-record-di-otello-oltre-29-milioni_b461cf3d-da55-4a06-8c32-4775b81113b1.html",
-    "time": "2026-12-07T20:38:11+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_eb3843ec-176f-41bb-b418-2161e3abd5d1.html",
+    "time": "2026-12-08T20:30:40+00:00",
     "sources": [
      "ANSA"
     ],
@@ -232,78 +229,73 @@
   ]
  },
  "overnightEn": {
-  "since": "2026-12-07T22:00+04:00",
+  "since": "2026-12-08T22:00+04:00",
   "items": [
    {
-    "title": "Trump defends using TikTok settlement funds to fund his personal memorials",
+    "title": "Frank Miller, comics visionary behind ‘The Dark Knight Returns’ and ‘300,’ dies",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU0xyd09jQkNjOVlvZW5YdlNxOHdubks1dWNLXzBBQXBMZWVVNWpJeFZJcDZqN0lUQzQ4VjBkaG0tc0FsVkNQaE5sT1RpREx3T2hub1ZLWU1hdGJ0ZnBSOHFkbU5NaWdYRjVUT3dFLVVlNnFJNDVoRDdvX0lLTGV6TUszbWpmWFpxNzVDN3h5cDF4bWFxS241MU5oWHViOXRuYVNaNmNtWXQtVXVCQks0UDVn?oc=5",
-    "time": "2026-12-07T19:21:13+00:00",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RMW1aU0VyS0JVMmwyVU9rZjZGenZhQ0V5cFV3aDF1bXNoZ19Xemo3ZEJKNDJoRTJrOG1ZTGZ3Nm1fREVFUjQ2cloyUXgxXzlLczhIcTd0dFRkOVZBcVFwdVVvZF9KSEtRSnB5bzllcDRYWUIwbWc?oc=5",
+    "time": "2026-12-08T19:15:56+00:00",
     "sources": [
-     "Al Jazeera",
      "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-    "time": "2026-12-07T20:49:37+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Trump demands ‘retribution’ over fatal subway attack",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
-    "time": "2026-12-07T21:24:00+00:00",
-    "sources": [
-     "Al Jazeera",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
     "source": "BBC News",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-07T19:34:34+00:00",
-    "sources": [
-     "BBC News",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "New York subway teens face murder over Chinese immigrant death",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
-    "time": "2026-12-08T00:10:43+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-08T18:20:45+00:00",
     "sources": [
      "Al Jazeera",
+     "BBC News"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "DOJ Indicts Three Over Smuggled Nvidia Chips",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk1SVDc3RXRFQjhiZUxXWXdKb0dxa09aTDlsOGVxaVMzRjRPaDRuRUJQQVVwNE1LVHRuRkZ0V2RZa2ZoSFJTUFE1cV9aYVNySDNqbFdhMmdvOENTTFZNMUJmdFg3YzBIbXBjSE4tVE40MG1YVjhRZDRDZ0dLcDVUOGZLSGNEdnc4V25xSVhjcTdOcUk?oc=5",
+    "time": "2026-12-08T22:03:18+00:00",
+    "sources": [
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
-    "source": "Al Jazeera",
+    "title": "Latest News from CNN Politics",
+    "source": "CNN",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
-    "time": "2026-12-08T04:43:57+00:00",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9sV0FwU0FDUWNSTlBZaE9oaUlyUzR3a1hQNjZERDlOV3Nsb2ZWUTlPUVR2ZWFhdDkzRVVvaERNaGxWWmpvamN4LXhOcFlLdVNOUHpLVzdCb29kUVppRmFqanlQbVJibV9paWc5ZEZINndtTVFZVV9haThJb3NsRWNEdG9sTnJkQW9RcXJqN1BhUG44ekFJci1ZSVg?oc=5",
+    "time": "2026-12-08T21:59:31+00:00",
     "sources": [
-     "Al Jazeera"
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Schumer reacts to AOC’s Senate bid to replace him",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmdJTHRTeVRzRUZ2cjFkVUsyamo1WWRYVlVOMUd5VkxmSjg0Z1o0RDdYbEpiVWNzQ3Ruckk5MmdJanJDck5DRnVhNm1zUlFfcVVBZnI3eVMySWxiN0Z2SWNnMTdxWlZZeDYtSXNTY1hudEZsVjdqdkFZWDVYUkF4ZE5VSHZURTFYTm1xS05CdHhkeThNRXl6MXN2YzJ1cW9lS1RjZWQtQXhVQQ?oc=5",
+    "time": "2026-12-08T21:54:00+00:00",
+    "sources": [
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "What we know about New York subway killing of chef Liang Jie Cai",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-08T21:42:10+00:00",
+    "sources": [
+     "BBC News"
     ],
     "breaking": false
    }
@@ -312,11 +304,774 @@
  "breakingLog": [],
  "history": [
   {
+   "title": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T22:05:34+00:00",
+   "link": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "DOJ Indicts Three Over Smuggled Nvidia Chips",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T22:03:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk1SVDc3RXRFQjhiZUxXWXdKb0dxa09aTDlsOGVxaVMzRjRPaDRuRUJQQVVwNE1LVHRuRkZ0V2RZa2ZoSFJTUFE1cV9aYVNySDNqbFdhMmdvOENTTFZNMUJmdFg3YzBIbXBjSE4tVE40MG1YVjhRZDRDZ0dLcDVUOGZLSGNEdnc4V25xSVhjcTdOcUk?oc=5"
+  },
+  {
+   "title": "Latest News from CNN Politics",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T21:59:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZE9sV0FwU0FDUWNSTlBZaE9oaUlyUzR3a1hQNjZERDlOV3Nsb2ZWUTlPUVR2ZWFhdDkzRVVvaERNaGxWWmpvamN4LXhOcFlLdVNOUHpLVzdCb29kUVppRmFqanlQbVJibV9paWc5ZEZINndtTVFZVV9haThJb3NsRWNEdG9sTnJkQW9RcXJqN1BhUG44ekFJci1ZSVg?oc=5"
+  },
+  {
+   "title": "Schumer reacts to AOC’s Senate bid to replace him",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T21:54:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmdJTHRTeVRzRUZ2cjFkVUsyamo1WWRYVlVOMUd5VkxmSjg0Z1o0RDdYbEpiVWNzQ3Ruckk5MmdJanJDck5DRnVhNm1zUlFfcVVBZnI3eVMySWxiN0Z2SWNnMTdxWlZZeDYtSXNTY1hudEZsVjdqdkFZWDVYUkF4ZE5VSHZURTFYTm1xS05CdHhkeThNRXl6MXN2YzJ1cW9lS1RjZWQtQXhVQQ?oc=5"
+  },
+  {
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T21:42:10+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "La société américaine Anthropic bride son IA face aux craintes pour le chiffrement sur internet",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T21:41:09+00:00",
+   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-societe-americaine-anthropic-bride-son-ia-face-aux-craintes-pour-le-chiffrement-sur-internet_8320803.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"La machine redémarre et me prend le crâne\" : enquête sur les accidents du travail mortels chez Paprec, le géant du recyclage",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T21:33:45+00:00",
+   "link": "https://www.franceinfo.fr/enquetes-franceinfo/la-machine-redemarre-et-me-prend-le-crane-enquete-sur-les-accidents-du-travail-mortels-chez-paprec-le-geant-du-recyclage_8320755.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T21:27:41+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
+  },
+  {
+   "title": "Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T21:17:13+00:00",
+   "link": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "‘The exciting lane is wide open’: How AOC’s decision not to run for president has scrambled the 2028 field",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T21:16:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDU5bTExTFRlSnBDVEhUZHI4V3RVempmUEM3X0VELW02UVVkYzdlT1JIRVpXYVRVZFhGOGFDQWtJRnNBS09KaEc5VEYwU0hSUUNJaWlCZzJsTkF0ZjVMZlh1ZEsxRHN2WXdxMnZ4T2hmS1FSVnFtcjFjcGNjeUR6dHJHUFZVcXZaemc?oc=5"
+  },
+  {
+   "title": "Sébastien Lecornu déclenche le 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale, les groupes de gauche ont déposé deux motions de censure",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T21:14:37+00:00",
+   "link": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T21:09:23+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss"
+  },
+  {
+   "title": "Trump tries to use Ukraine as shutdown bargaining chip",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T21:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTFBTdHB1RkhwTXM4UE5lb2RvNFQxenFuczh2ZlhTUV8xdUpwcVUxZ1gtcHg0VDVKT3NSbldvaHpHZm45a0RlVllUTlpjN3R0VG8zNk5VMVdJWXdSQ1ZGR0RTNW5xeW1rWVh0Vmd4MVNmYUdDLU9pSHBVVi1DSGN0OGp4alY4aWhFTnE1RlNBVnV5eThrZWVNbkpOb0VCWmdYYTBpOHpTNA?oc=5"
+  },
+  {
+   "title": "French government faces no-confidence vote over budget provision",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T21:03:36+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss"
+  },
+  {
+   "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T20:33:18+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss"
+  },
+  {
+   "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T20:32:03+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
+  },
+  {
+   "title": "Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T20:30:40+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_eb3843ec-176f-41bb-b418-2161e3abd5d1.html"
+  },
+  {
+   "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T20:29:18+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
+  },
+  {
+   "title": "Jewish student disrupts AfD vote in German state parliament",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T20:20:39+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss"
+  },
+  {
+   "title": "Frank Miller, comics visionary behind ‘The Dark Knight Returns’ and ‘300,’ dies",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T20:01:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RMW1aU0VyS0JVMmwyVU9rZjZGenZhQ0V5cFV3aDF1bXNoZ19Xemo3ZEJKNDJoRTJrOG1ZTGZ3Nm1fREVFUjQ2cloyUXgxXzlLczhIcTd0dFRkOVZBcVFwdVVvZF9KSEtRSnB5bzllcDRYWUIwbWc?oc=5"
+  },
+  {
+   "title": "Deux jeunes hommes kidnappés à Angoulême et torturés dans un bois, près de Bordeaux, sur fond de trafic de cocaïne",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T20:00:42+00:00",
+   "link": "https://www.franceinfo.fr/societe/drogue/deux-jeunes-hommes-kidnappes-a-angouleme-et-tortures-dans-un-bois-pres-de-bordeaux-sur-fond-de-trafic-de-cocaine_8320716.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T19:51:10+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss"
+  },
+  {
+   "title": "Incendie dans une résidence pour seniors : un mort et 85 personnes évacuées, les pompiers ont pris en charge 5 résidents et 7 policiers intoxiqués par les fumées",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T19:40:32+00:00",
+   "link": "https://france3-regions.franceinfo.fr/occitanie/pyrenees-orientales/perpignan/incendie-dans-une-residence-pour-seniors-un-mort-et-85-personnes-evacuees-les-pompiers-ont-pris-en-charge-5-residents-et-7-policiers-intoxiques-par-les-fumees-3463202.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "National Security Correspondent responds to Bessent's announcement of new sanctions on countries that do business with Iran",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T19:39:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObnlPd0owdVpRcUhPalNzRnF1Y3Jid0ptdHpRdmo2TWt1Si1XVHZsc2VyZklaT183X0lMU2JOVFlBb3Z3Ry1hTFNhVlhKLTQ1NlFLMlZhSGw3TjluYlFEZU8wbEFZUHRZdUw1enVvV3lsTG85dUQybU1BSUotTUZOdzVDamJlYlpwOXppcl9DMlZraFlKaXZyWTFHOFhVZUkzQll2QXVyODJxNnVRVzR5STdmdkFWSEhacVVOaVFSTUgwWFhFQy0wb1BtRjF0aFIwN1RtQ3EwcjRNOG1LWmlSUQ?oc=5"
+  },
+  {
+   "title": "What are Trump’s third-country deportations, and are they legal?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T19:39:18+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss"
+  },
+  {
+   "title": "\"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T19:31:35+00:00",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-c-est-degueulasse-d-en-faire-tomber-un-ou-deux-au-hasard-rassemblement-a-marseille-contre-des-exclusions-de-lyceens-decidees-en-conseil-de-discipline_8320611.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T19:31:06+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"On avait dit 'plus jamais ça' et maintenant, ils sont là\" : en Allemagne, l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T19:30:54+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Trump’s combative communications director plans to depart the White House",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T19:30:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzU2ZWJ0b3B0ZnA4N2Y3VVNiRlR5ZW5uXzF1d2s5Z0hlWUNmaXoxa3FNaXM0NkJFdlVPVzBwUmNrMElIOWdWZDF5MVBSSlVXZ1VkbmJubUliSTExVFhIa2Jwa0Nxa3hmZmJLaTdNc1hNMk43bFZxSy0tUHhEdXlEbw?oc=5"
+  },
+  {
+   "title": "Gadi Eisenkot annonce qu'il créera une commission d'enquête sur le 7-Octobre dès sa prise de fonction comme Premier ministre d'Israël",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T19:20:29+00:00",
+   "link": "https://www.franceinfo.fr/monde/israel/des-sa-prise-de-fonction-comme-premier-ministre-israelien-gadi-eisenkot-creera-une-commission-d-enquete-sur-le-7-octobre_8320650.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "US Navy says 14 sailors died by suicide since Iran war’s start",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T19:17:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnpYWjFBakpmT1JxcG1zbkZNWExwSjZDOWU3Sm9DYTlCNUpIdWMwRFloQXo3QTdScmplOG9wcS1CVDIyZVpWV1ljSG1EeERrWTExX2V4bmlfN19rbFd5MjAyZGFFWkc2M2JUZGxscU5JNEZrb1lwcU1jYS04S2g4dGFvdzk5MjhDa0RoczhpVQ?oc=5"
+  },
+  {
+   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T19:15:56+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Syrians celebrate two years since ouster of Assad dynasty",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T19:08:48+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
+  },
+  {
+   "title": "US surveillance agency pledges to work with AI firms against foreign actors",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T19:06:37+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss"
+  },
+  {
+   "title": "\"Les rennes ont signalé une surcharge\" : un maire de Savoie prend un arrêté municipal pour \"rappeler à l'ordre\" le père Noël",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T19:06:36+00:00",
+   "link": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/savoie/les-rennes-ont-signale-une-surcharge-un-maire-de-savoie-prend-un-arrete-municipal-pour-rappeler-a-l-ordre-le-pere-noel-3463154.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T19:05:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5"
+  },
+  {
+   "title": "We found 31 gifts for your father-in-law, even if he insists he doesn’t want anything",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T19:04:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yYXBJcnk1ajRwSlpCSFBlMGRremhuamFwWjU5VEI5SlVFZmRMR2c2RFJBck5tcnl2VDhNYXBhbWJwTGQxRGVlNE5sYlY5V0ZrTW9PX2dRUGJzYXo4dzFuOHh0OFo4bFRrX3pRZ2dFNlpLQ0U?oc=5"
+  },
+  {
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T18:58:15+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ted Cruz on Huang hearing: ‘It really was a shame’",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T18:52:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUEowbmV3NGpvVmRQMUw5eWhPaTJKNkx0MGFkOEVMYnUyYzRYVTVueDBZcDBubXlZby1kQzV5OFhmdVBXdVRvM081VG9uVDJnajhPZDJmdmtWMXBXUmVSMUVPc201NFVwbE1panBuSkJ4U01qMHd0Mi1wdTFCSkRYWnZSVTdZbzlQbTl0RWhQdmxlN3FrTUQyaU4wU0xONGYwWEdHWEVCbDQ?oc=5"
+  },
+  {
+   "title": "Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T18:50:22+00:00",
+   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "US is leaving migrants it sends to third countries in limbo, Senate Democrats say",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T18:42:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS01lSzM1WS1HTFZkdTNWMTdaeXRFQ3JWQ0RnTk9LVGVWM25TaE5UUDRvMDZIMVdnRkNndzR1cFRtUFBlcVR0dlQtemZwZzFqT3NXVlJySkdKQkdXU1NGUG0zMUw0bFE0b0NJdllEajFwdk5yMTRnd2Z4cU5VS3RCYlNpZDdER0ZETzc0TlZlbndObWVncFhN?oc=5"
+  },
+  {
+   "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T18:41:49+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss"
+  },
+  {
+   "title": "La7 si riserva di tutelare i propri diritti, Enrico Mentana è ancora dipendente",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T18:41:23+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/la7-si-riserva-di-tutelare-i-propri-diritti-enrico-mentana-e-ancora-dipendente_e5d5032e-d00b-428e-8ab8-339b1ba94a33.html"
+  },
+  {
+   "title": "FdI, 'per sbloccare il condono stop ai vincoli successivi al 2003'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T18:40:47+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/fdi-per-sbloccare-il-condono-stop-ai-vincoli-successivi-al-2003_5141aa32-192f-4cff-b69a-c730e31c81ab.html"
+  },
+  {
+   "title": "GOP leaders on collision course with government shutdown looming",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T18:32:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZT081MW1naFc3YXdScXVrbjB1RmlIZEcwSkdmOXAtWWk3Vnk3VmVoT19JRU9ONmVZVHEtSTExTW5kWUN4U0ZjVW9qVFBWdlRWSllVZnEtSW9uaV9FNWQ4VTBZZ2dZbXlGZm8tQ0ZtN1FxWVpZdTNVRmQxT2h4bXc?oc=5"
+  },
+  {
+   "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T18:21:33+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+  },
+  {
+   "title": "Bozza condono, arriva l'autocertificazione della sanatoria",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T18:20:54+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/bozza-condono-arriva-lautocertificazione-della-sanatoria_ea3bdced-22ae-438d-832c-7f709e1bd698.html"
+  },
+  {
+   "title": "US government accuses executive of diverting Nvidia AI chips to China",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T18:20:45+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+  },
+  {
+   "title": "Pakistan’s desert communities face a deepening climate crisis",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T18:09:05+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss"
+  },
+  {
+   "title": "Ce que l'on sait de la mort de Margaux Tinel, dont le petit ami gendarme a été remis en liberté à l'issue de sa garde à vue",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T18:04:44+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-margaux-tinel-dont-le-petit-ami-gendarme-a-ete-remis-en-liberte-a-l-issue-de-sa-garde-a-vue_8319942.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Près de quatre ans après l'assassinat d'un homme handicapé jeté d'un pont en Dordogne, une troisième personne condamnée à six ans de prison",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T18:00:01+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/justice-proces/pres-de-quatre-ans-apres-l-assassinat-d-un-homme-handicape-jete-d-un-pont-en-dordogne-une-troisieme-personne-condamnee-a-six-ans-de-prison_8320587.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Eisenkot, accordo con ultraortodossi porterà a una legge che rafforza l'Idf",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T17:47:49+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/eisenkot-accordo-con-ultraortodossi-portera-a-una-legge-che-rafforza-lidf_86862464-fffd-476d-a6cd-e360357f8860.html"
+  },
+  {
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T17:47:05+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"Je suis sous le choc\" : la victoire d'Ulrich Siegmund, candidat Afd, est un coup de massue pour certains Allemands",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T17:46:35+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/allemagne/je-suis-sous-le-choc-la-victoire-d-ulrich-siegmund-candidat-afd-est-un-coup-de-massue-pour-certains-allemands_8320578.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T17:43:48+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-on-vous-explique-la-polemique-visant-le-depute-lfi-raphael-arnault-apres-la-revelation-de-messages-qui-relancent-les-appels-a-sa-demission_8320266.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T17:41:26+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss"
+  },
+  {
+   "title": "Another far-right taboo in Europe has just been broken. It won’t be the last.",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T17:38:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczJySl8wdzdvbFBkbkt0YlJPZHF1MnVnOG9EeV9WeU5XbjItcGF3T0FHMDlvZWRlQ1oyd1Nxa081cjNMMU95V1A1TFpsaGVRWENJb0xMaGp1NlVmZ3ZGdEhHSlJQMU9sZ05pY2FDcjYtSkl5MUFDQlpEVXJuZC1DNnVn?oc=5"
+  },
+  {
+   "title": "Video: Belgian murderer escapes prison by swapping places with daughter",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T17:36:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmxza3lzWGVjYXRtLXdNOEpfdkdSY1NlV25kRG9tbVZiQ0VXMHFDX1BOUURfR0dGOFVweVd5dU1GQ3pveW95eWZWbEE0TkR5bUdRaEVqR2ZhcE1fNzJKMmhoQmtoMVIxMHJrYUpPWl9wbE9zOTlQcVpTUWI2ejQtM0JaSUN6aFltRFFuZWZNZ01QWmhFVU9TNm9qZ0lCZGg0RWVLTGZVTWt4ck5xbWc?oc=5"
+  },
+  {
+   "title": "È morto a 69 anni Frank Miller, disegnatore Usa che rivoluzionò Batman e Daredevil",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T17:30:56+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/e-morto-a-69-anni-frank-miller-disegnatore-usa-che-rivoluziono-batman-e-daredevil_3fa9b186-7923-4a7e-b24d-95c4a7c28b70.html"
+  },
+  {
+   "title": "Fazzolari, il decreto per l'invio degli aiuti all'Ucraina sarà rinnovato",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T17:28:48+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_f7c57ee1-70ff-48ca-a21f-5c131e81ee42.html"
+  },
+  {
+   "title": "Trump’s recent election flub was one of his less concerning verbal gaffes",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T17:26:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56Tkl3cExKd2xnUzdRcWZtSEVfVmN0WENRam5aZmliSEU3TDlRTmFWVEJHbVFhV2RfVW5pSHV6WlZZQnR4WURMQTZGZ1Z2dlVxcXhZOEU1VUpiSlQzZHVGQnFRRjJNR3FlZ21idTd3MUM2MkJGSjVIWU9pa28?oc=5"
+  },
+  {
+   "title": "'Non solo Alice Huang, diversi manager di Megaspeed in contatto con agenzia 007 Cina'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T17:23:56+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/non-solo-alice-huang-diversi-manager-di-megaspeed-in-contatto-con-agenzia_a17e3af3-8a3f-4260-b160-560b9559a65b.html"
+  },
+  {
+   "title": "Série \"Harry Potter\" sur HBO Max : que révèle la première bande-annonce de \"L'Ecole des sorciers\" ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T17:22:46+00:00",
+   "link": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "La Francia tenta di sedare la protesta degli studenti con un piano da 500 mln di euro",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T17:22:25+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/la-francia-tenta-di-sedare-la-protesta-degli-studenti-con-un-piano-da-500-mln_6b5070f2-2a4b-4b02-a5f1-5988e9fdd8ff.html"
+  },
+  {
+   "title": "Sopravvissuta a Olocausto Knobloch, 'fare di più, la minaccia è alle nostre porte'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-08T17:19:50+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/sopravvissuta-a-olocausto-knobloch-fare-di-piu-la-minaccia-e-alle-nostre-porte_97e7eba0-309f-4da0-88b4-52eab085bb88.html"
+  },
+  {
+   "title": "AOC announces Senate bid, forgoing campaign for president",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T17:18:57+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss"
+  },
+  {
+   "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T17:18:43+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"Je suis à 1 000% sûr de mon choix\" : Denis Villeneuve se dit \"très excité\" après la désignation de l'acteur Robert Pattinson comme prochain James Bond",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T17:06:53+00:00",
+   "link": "https://www.franceinfo.fr/culture/cinema/james-bond/je-suis-a-1-000-sur-de-mon-choix-denis-villeneuve-se-dit-tres-excite-apres-la-designation-de-l-acteur-robert-pattinson-comme-prochain-james-bond_8320479.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "China and Russia pledge closer security ties at Beijing talks",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T17:06:10+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss"
+  },
+  {
+   "title": "\"On a l'impression de voir le ciel avec des yeux superpuissants\" : que montrent les premières images du nouveau télescope spatial de la Nasa ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T17:00:03+00:00",
+   "link": "https://www.franceinfo.fr/sciences/astronomie/on-a-l-impression-de-voir-le-ciel-avec-des-yeux-superpuissants-que-montrent-les-premieres-images-du-nouveau-telescope-spatial-de-la-nasa_8319798.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Far right takes power in German state for first time since World War Two",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T16:56:50+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T16:53:12+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss"
+  },
+  {
+   "title": "L'auteur de bandes dessinées américain Frank Miller, notamment connu pour \"Batman : The Dark Knight\" et \"Sin City\", est mort à l'âge de 69 ans",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T16:51:27+00:00",
+   "link": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "AOC Sets Her Sights on the Senate",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T16:48:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOHlRNTJEbWxxd1E1eXVpdkNFdlVueGQ2M1A4N196NlRkUnl5X2xKX0wwSVVLT0ZsazJEWUNnRlZFeUstRHpUclhETDVDeXNUci1pbGpUV3JuQVRXYTJidXBvblBoMm0zbVRBWFZRc1Qtb3RXcEYxUUpMU3BGZmNNMFRyQ002N2JXempoYURBNzhnYWc?oc=5"
+  },
+  {
+   "title": "Comment la régulation des appels au Samu a-t-elle évolué ces dernières années ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T16:45:15+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/comment-la-regulation-des-appels-au-samu-a-t-elle-evolue-ces-dernieres-annees_8320446.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T16:42:33+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Executive ‘worked on behalf of Megaspeed’ to funnel servers with Nvidia chips to China, indictment says",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T16:41:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcW1fLXhvMGx5SUNjdGVleVczdlo3RkFxM2VVTHdjcE1iRVJXaExBVlRMcGVxMU9tQ3lJUHI3ZE5lcThHX0o3R2Rqc0NUVU5LTXdCN05TZ0o2LTJ5Snk5TjFFZ1RCb1BBRHJhZ3JsZXpPMk5aYzhia3hNbkVEWWJoOGU2aVpNZy1vYW9z?oc=5"
+  },
+  {
+   "title": "Executive ‘worked on behalf’ of Megaspeed to funnel servers with Nvidia chips to China, indictment says",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T16:39:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHlRMWZqNXF0Z19sUktuRjgzLXRxeXNDT1ZFd0Exa1R3MFYwNHVtTnQ5cms4TlU0V1RhYTlOeVlRb3VveDNDUDlMbkxPQndscmhYU0cwSllmUlhRWHVCak1idHhHWUN2bkRpS1ZPQlIxMFpIWkYybklURUVCbjZPVGxOZENTUQ?oc=5"
+  },
+  {
+   "title": "Japan’s prime minister defends hair and makeup campaign expenses",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T16:34:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmtzNGQ4MmprTEdvSGtiU1dQcWhBaFMtb1RuTFRWMnpOeUNfUG01cnJVeGFYTjlyeXJQeGdibkw2YVpqQXhia19jZWlHbjQzdUVtamplbUp4UGFsS2RqNnY5NmMwQ2VIaHpzYkNEbC1mUEhKWnZtNnhjTTZ3dXhycDAxWVVzdHptMDMtVEhycWlZdWxwVlQ2bw?oc=5"
+  },
+  {
+   "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T16:31:53+00:00",
+   "link": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss"
+  },
+  {
+   "title": "Inside one family’s fight against the US’s third-country deportations",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T16:27:52+00:00",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss"
+  },
+  {
+   "title": "Ruby Franke describes committing ‘war-like crimes’ against her children at parole hearing",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T16:26:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEpXTGFzckc2cmZmV2RSVGtxUDQ2bjh2TV8wNnB6QWxkM0EyMDhIS0lENHJTZEZXbXRSSWkxb2JFbGtnWlBsY1dfWWxCZy1GekR4NzJfYW5ZX2hWN01tTDJua2ZNSmpWRWQ1OG5FY093OXVDSEE5YVRUaDdjNldOanhCUmVHa3oxdTg2ZXlXX21mSlZaZFNMcjAzX0dHekY2Z0JNU3k2dEdYdS1xemxaREdfTmJ1Y3NtaHBLZ3Zfd2JxVjk1WEktQUNuZ1RfTk9maEpZRkRn?oc=5"
+  },
+  {
+   "title": "‘Drowning in debt’: Two British sisters see little hope after university",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T16:12:51+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss"
+  },
+  {
+   "title": "France’s Macron announces major nuclear energy expansion",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-08T16:08:45+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss"
+  },
+  {
+   "title": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T15:32:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPR1J5VzF0RGo0bGlyR3dZNDhibUd6X1oydENLRUdCTzJLZ1oyRWRsU1l3VlNyWlBzMU56T0NfTjJwMGJvWC1rU2FhX0JGSTdEUUVyZE55YVQ4MGkyb1FoUFNMbk1PN1BDVE8ycTRjZnY2WmJRNENqWlB0U1NmMldrSFBES0thaG1Qa1ZqOFU2eTFTUHpTQnFUVnF5ZHRjX01pUGk3SlZfek8wWVJLY1Z5dVZWT0NJM0d0M29oREhZSE5VNUF2WHZqS01iM2VEckJ2S013cGlBZmJlOTJyZGlPUFBpUVRCQmhQNkY1eDFYWl9ERDA?oc=5"
+  },
+  {
+   "title": "Thanks to birds, airliners may soon be flying close behind other aircraft",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T15:20:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDc5eWs1NW9OcTZCUE5pbHMxaGtXdmpqczNuZS0wUWVQYjY5anJHa3JmMGR3UjYyUXFKbS16NFBGa3dpdXNrOXBYaU5wRTd5RWlIUzk1MzhQeWZPX05YazBFVkxkUDFUY0pXekVOZ3hXc01wLVdTN1RLUkZMX2xBZXd6NEFvZw?oc=5"
+  },
+  {
+   "title": "\"C'est beaucoup d'émotion\", se félicite le maire de Creys-Mépieu, en Isère, qui va accueillir une nouvelle paire de réacteurs nucléaires EPR2",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T15:20:12+00:00",
+   "link": "https://www.franceinfo.fr/environnement/energie/nucleaire/c-est-beaucoup-d-emotion-se-felicite-le-maire-de-creys-mepieu-en-isere-qui-va-accueillir-une-nouvelle-paire-de-reacteurs-nucleaires-epr2_8320263.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T15:16:32+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The Odds: Mississippi’s Message",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T14:47:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPekV5SXVEVEVodmhDckgtcVZWN3pSUVBCWFhwZ2xYeVNhRVNPT0RtUmRxWkRxVUo3VEdsRXpwbFVzdW5WYUotb3dENGpBc2J0bHJrbHRVOVlBR1VsYWdLXzFHQU9TSjZkeHVKbzlFMTVia2RTT211UjdwMXROZEF3aVVQMWdwbXZMZHlMNVNXbw?oc=5"
+  },
+  {
+   "title": "Data Center ‘Hellscape’",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T14:42:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1TFZIT1RwVFduOXhzRld0WDlZbTFiRnoyVHlnUDUzQVlkTkltdXBPcmhIS19fQk1VMHdzSUcyYnIxRldsd09jVFFEaVRmTGVmMGc?oc=5"
+  },
+  {
+   "title": "AOC announces 2028 Senate run",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T14:21:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjhSUXZBUXV3WnJ1UDZ0MjhVczJPblNfVnRBZEdkUkNHUkwxZzJsOEYwSVU3NlJ3WFJQOTJFcEJwS2YzU3R6Yjh3Uld5ZjF1X2R4UlNQU0dtVkNyUFZOWThhOVhvOXV6SVZ1Q1Z5TXRvR1VsbC1pc1dTVmh4VXRaVg?oc=5"
+  },
+  {
+   "title": "Trump Offers Mamdani Help After Deadly NYC Subway Attack",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T14:17:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm01bWMwckEzekVSa21WVy1fN0huNmMzTU9OQnZrZTFMbmF2U0N5TERlellvUmNhTmhhdF9qWEJycUdVNzJmNmlWVVFPV0o0WWdiYnV3TTBZenZpZ001V1YxaTNLcGxyNVk4blVEZWdNdGhnMlhKQlJ3dXZJeWdxRmZqR09idjlUUlRlRno4OW9zbzkzTEIyWTgtM2xfTW5jMXdn?oc=5"
+  },
+  {
+   "title": "Girl who protected others during Southport knife attack receives highest UK civilian award for bravery",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T14:10:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xbTZNamJraGdwcEJYS1ViRDZMNlNCLVdwbW9IMHdpS25PMThJa2pOT0N5WWJ3SC1jS2F0cWtWWjNFdjg1cm45azN4ZktBRUJ4bGxtdThLX0JOcEZBdzRUY1Q3bkI5R3VtUDhoeVozaGhxekNybkE1YUNkSnVBZw?oc=5"
+  },
+  {
+   "title": "Alexandria Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T13:55:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkxEQ0xFOFU3SDYwWm1yV3VsRnlVc3pzX2FrdzZYMWpOdGJudkdnOFRPa2RrQmViakVQWmdIMjdZNXc2MGN2ZEpSeEJac1ZCZmEwVGxveHhlSk9FYWcxdXg5MUxIM210NUJqRWpGLUVHMzVrQUoyQV9Mc0J5dmxGM1F1UmdfZjU1?oc=5"
+  },
+  {
+   "title": "‘An existential crisis’: AI upended math and the effects could be far-reaching",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T13:52:24+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XYkRSc3ZZSUdmUllXa3BpTnZsSThqRnF1QnJNc0ZmbWtJaG9PM3BLc3RyT09iaGNxclcwWHNQbldmTmJzRzVEVV9Ocnh3UEhHMFp5dG9EOC0taE13b3JLVmw2WElQTENn?oc=5"
+  },
+  {
+   "title": "Analysis: Trump’s Ukraine threat to Congress has practical flaws. But it’s the messaging that will do the most damage",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T13:46:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0FiYmpMMEZoU3hRa2lycDdiM3pvdXdhdkhLQVFXdFZKeDlqUE1PaXlUSUlzOUtMYzV1MTFsTUdZelVXd3pVLWozMmRGQmFMQm1TdkpTNi1hRUY5NGxkV1NGeEpZQWczYnd1c21yZGZoVHJJeTcyb2VMTDlQellVZUEtUQ?oc=5"
+  },
+  {
+   "title": "Two teens charged with murder in deadly assault of Brooklyn chef on NYC subway",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T13:33:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVV9jTHAtbFZabFFwbEE0clUxUFh5SmpqWFlIRllwZEhRVG9OS2FwX2R0NF93bVBmOG5jQmY5TWNMa0dWTDJySTlPcUV0cnNWOW5pQU8zNUhkVl9ra2hmOFppU0ROWk0yUWdZa0FUYUtiOWpTZDZRYjNHVGJVS2F1dEVrSU9nRkREYjlPbEd6djRqZWFNN2U3SzZHZ2o?oc=5"
+  },
+  {
+   "title": "Microsoft calls for urgent action to legally restrict AI before a ‘crisis’",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T13:24:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlOG14aVlmMmt0WENXNmV4SlNzamV2SXhmQlJUN1hGY1RtWVh5S0V4dXBwRkpPeXhNTkRjOGUyS2l6QTBVWGFZcm5XbFJuMVRYZlRiV2Q1alVNQkJiWjlpbXJn?oc=5"
+  },
+  {
+   "title": "Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T13:17:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSTFxWk41UGRjUzZYdGtGYVM5Wm5ZWENVZFd1WmlicHlSTUdpZFFQXzl0TmJtQ3l2MTdWSEx5TktCZUNTWWdxTndQN29Eb1lhOUhYYjBWMWZZM0k0Sjh0MVFiYnBITHRGRUdPQzhxNGczZ1BuVGNEdVpTZXRZck5TclpBVHJTcm52SGc?oc=5"
+  },
+  {
+   "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T12:34:08+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Famille traditionnelle, programmes scolaires, audiovisuel public… Que compte faire le futur gouvernement d'extrême droite en Saxe-Anhalt ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-08T12:32:39+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/allemagne/famille-traditionnelle-programmes-scolaires-audiovisuel-public-quel-programme-pour-le-futur-gouvernement-d-extreme-droite-en-saxe-anhalt_8318043.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "President Calls For Retribution in Fatal Subway Attack",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T12:23:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWUt2ajNWWnFyaGhTOHh5Nk5Ya1VkanhfU0czUU8xcTh1UEl2cTZ0WFExMVBaaWktYUJwVU9zcUxrbmlUYTRabXNMYVVEVm1ia1pFWmx6c3pQanNkUFhIM2I4dGlhOEUwTFVBVnBFLXZtRkI3QVBNOXVHQkUyeXdsVXJabGFQR2hIU3llOGdNYmxuNEE?oc=5"
+  },
+  {
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-08T12:18:11+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "How cashmere went from department store luxury to a $45 big-box staple",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T12:00:16+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMZm82Q1lySUVFWmFNOGVfYWhQZ0o4STluY2lBWFYtMjhVWDRnZUJoVTZNbkF6Mkl6STh6eTZOTFRrRnhoN3pPOGl4YXNCUExFVnZDQ3hLOEt2RUFoakh2cm5iTmtDbmxMRFNna2t0SW5VenNLTUtXQw?oc=5"
+  },
+  {
+   "title": "Different accounts emerge from the San Antonio ICE shooting. Here’s what we know",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T12:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uZkZKODhlSkRqY2E0alB5S2xCZWdxMDFVa2NfWWY3MXAtRU83VmdKVmRWbFBjdnUzbUI3T2NiaF9nMTEwRFFYMFNsQ3RMVVFYeUMxTDA3QUI2Yk1INERpVWRpVGNOdC1zZFJFZUVqWXd5VmdIbEhkQ25ELWlrSVk?oc=5"
+  },
+  {
+   "title": "Earth protects us from planet-warming pollution. El Niño is getting in the way",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T12:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSM1lNYzZnWEVxcjhoUWdQMEdxeFVDaHR2Yno1WE5yWlZpbWdZWjNXb3ZSVkRZd0szREgwdXIwNTViTE5icF9SN2xBaFBtaEk4N1JWeDhxdlREcEJ3ZkQ0bWVaeWZ2SlFFaDN2Z2xUcG5sLUpYRzlSUmRrZ2hmVTg?oc=5"
+  },
+  {
+   "title": "AfD: Far-right politician elected to lead German state for first time since World War II",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T11:36:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaHlfalVhMGVWNmd3aTFJTTJESFFRNThsUXBtcjJIYjFnc0NvOVZZYnN2bXpweWd4WnEwcEpNUWR4cXJyQ19mU2RuYjV5ejg0MlJuZzRDTWFCYl9mekc5MDUzWUJReW45WXl1bDhBdTc2Y2JURW1IWE9iY1ZqUGY2aUtTTE5TaTJVMkE?oc=5"
+  },
+  {
+   "title": "Far-right politician elected to lead German state for first time since World War II",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T11:36:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1ZEY0xQdjg1amdiZlpIXzNFRlJmT1laajh4Rkxxa3RRNmlSdUJadVFlSDFHWno0SmU3cDgxaTF4eEZMbWFGYl9CM2pXeUpyZmV6WmlaX0NzWGZOOHJ3YjJoYTBWM1ZqQ1FoWmVGWWU3NXNQWVRSQlRiMUVLc1FMMGRSRmFQNXJr?oc=5"
+  },
+  {
    "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-08T11:17:32+00:00",
+   "time": "2026-12-08T11:35:44+00:00",
    "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "China demands justice after fatal attack on NYC chef",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T11:27:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHFIX05tS0hnY3FCUm4zbUZKYVI1amxpUGFERFJ5Z3FRUGNwZG5LWmRBcFB3cm9wSjBHdkVTM29yQlc1M2RyNlI4UlhpOGQ2UXdmeEtqUFhnRm1EN1pjUlVsWXJQMkhEVTJWOHNpc3pvTVJJcVo5bXotdnlKa1o3aXE4a2pxZHFRVGVJTjNSRWdTWExjMUhzVk8tVEM4eXhldHJN?oc=5"
   },
   {
    "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
@@ -340,11 +1095,32 @@
    "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "Trump nominee seeking 15-year term has history of questionable tweets",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T11:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSVdCVE5iMEQ5VmI1cE1BUGRwUjI3RHNKU2JsRmZza24xTEdURHNLcHBuR2NfMTFjN0pad05GeHpLYTVkVHRlNnp2T3BVU2VQLTJsT0Vkem00Z0x4TE5KQl9sRnpkUGItMUtzMEt3NU5KclBoZjhOVnlHMTJyWjNRUG1wcGY?oc=5"
+  },
+  {
+   "title": "How Declan Rice became a modern-day Arsenal legend",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T11:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM0NCYkUzQ3ZFTkx3TGUtSGpzQnAweGwyRDZZWXNLMWg3MUVIMFlvdkVjeFVES0dQWmVWVkwxVlAwdTVaTjV2VDVMVGdwQ1BaYzFBamJNVWs2YnduTmI3cGlYU2RPd0F3WGlGVXhMVE9VSjRPM0kxb1Rabmo3ZjVYN28zYUdKaW9sM2pEekplVQ?oc=5"
+  },
+  {
+   "title": "After eating a cheesesteak, Missouri man dies of rare meat allergy triggered by tick bites",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T11:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNelhuN2ZyMGY5VzdFWFh3dk9fZy1xb19hSGpBLWhtdlphaG5BM29mWWFYU0huZ3VUT0VfQi1KOERTYmUxTW95QmN2NnE2cE1yM3h1RDJ6T3ZoMmRsZl84cnRhRDI3MWVyRmQ1ZU5PSUpiTXczdWVFeHI4WXBKYWN6UjZ3?oc=5"
+  },
+  {
    "title": "‘It’s like a hellscape’: Residents sue xAI over data center",
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-08T11:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ba1QzTnh2U2pKcU1GNWtsaC1adjFodkVXRjd4V1M2eFN0UHl1ZldNQVZZNEN0U2dyU2QyajRLM1VINFBGRklLNWZnQV80aGh3N1VnTzZrNHJSUFlCRzZieHR0WWxOZUVVMUpUamlmb0lLaEpKOVlrRU5Xbl8?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UWWI3ZW9nOWFmVHNiYlZsQldLT2JXLW56d3pwa1Y2WkZqYWJfdmhaQXJTRFI3UHpmeGNTdzRvZDJ6V0h4UjQ3M0JxdllqcWVidlE2VUJmZkp3MWJubENSS2ZQb1RrOEZSU0RXSVlxSWhIQTlzNldxclVxRQ?oc=5"
   },
   {
    "title": "Mort du petit Emile : de nouveaux prélèvements ADN prévus mardi",
@@ -382,11 +1158,18 @@
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ce-type-de-communication-renforce-notre-marque-en-ukraine-les-brigades-armees-reprennent-les-codes-des-jeux-video-et-des-reseaux-sociaux-pour-recruter_8319519.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "title": "Mamdani unveils how he plans to ‘tax the rich’",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T10:19:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LOVc3elV2UVZmQkl6ZWNfVkZTamhJTU40QTg1d01USGotaGhMbzc0Z1ZIZVVxTUlITEVKdURSOGkzbl93ME00ekx0czRjSWgzNmdVc3VOZGtZZndvX0V6R25yQ1ZCTHZNLU51djZrTVZEamVIWTRTTg?oc=5"
+  },
+  {
+   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-08T10:21:37+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-08T10:17:17+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Nvidia agreed to 'non-public' agreement with China, top lawyer tells Congress",
@@ -417,6 +1200,13 @@
    "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/youtube-instagram-twitch-au-royaume-uni-des-dizaines-de-reseaux-sociaux-seront-interdits-aux-moins-de-16-ans-des-mai-prochain_8319675.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "Supreme Court torn on allowing last-minute purges of suspected noncitizens registered to vote",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T10:00:16+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0RYNWtNdFd1YUNNSVBESEdRdkxJMjAxWHJ1clBkZzA3X3RhX3ZhRFJpRFFOdUY5SGhsOVpqNWphOVhIUDVlaGdVUzNuSWk0THE0YkU5alhERU1tVG9Obm9PQmpVV1FHcGVaLThKTmFxNWVoYVp4cjNoLVp0djh6TzFxaDJwcnJVMDlzUm9kOThfRTJpSVE?oc=5"
+  },
+  {
    "title": "Supreme Court to consider legality of last-minute voter purges in case with 2028 impacts",
    "source": "CNN",
    "lang": "en",
@@ -424,11 +1214,32 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0RYNWtNdFd1YUNNSVBESEdRdkxJMjAxWHJ1clBkZzA3X3RhX3ZhRFJpRFFOdUY5SGhsOVpqNWphOVhIUDVlaGdVUzNuSWk0THE0YkU5alhERU1tVG9Obm9PQmpVV1FHcGVaLThKTmFxNWVoYVp4cjNoLVp0djh6TzFxaDJwcnJVMDlzUm9kOThfRTJpSVE?oc=5"
   },
   {
+   "title": "AOC’s Senate bid has major implications for presidential hopefuls",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T10:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFuWV9hbFRleTFrNFAtUS00UGQ0MlVia3ZYZTVXMlFvQzdnVkYtZFp5NjhETENGMVAyVjdGWGNpa1BvNUtxeWg0aS1PQUo3U01laktYLWR0MkVpaHRoSDJNaG9wXy15ZjNMTWtFLU5WQUhNeXV2aUNmck5UNTdIMVJNVQ?oc=5"
+  },
+  {
+   "title": "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T10:00:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sdDZ3TFJGdmJGTmF1eFNFT3F5b1BnZXRtM19yN001VVR6QjdkQ0F0YktCNm0zRy1Pc0U1dzdXam1nODdJYi1kWVd6dERpek5iUjNtVWY0bUFaVzlfei16QnJPTGtIY3FSdU1RUmgzbUhYeWRSbDdv?oc=5"
+  },
+  {
    "title": "AOC and the big dominoes in the 2028 presidential race",
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-08T10:00:15+00:00",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFuWV9hbFRleTFrNFAtUS00UGQ0MlVia3ZYZTVXMlFvQzdnVkYtZFp5NjhETENGMVAyVjdGWGNpa1BvNUtxeWg0aS1PQUo3U01laktYLWR0MkVpaHRoSDJNaG9wXy15ZjNMTWtFLU5WQUhNeXV2aUNmck5UNTdIMVJNVQ?oc=5"
+  },
+  {
+   "title": "CNN Live Event/Special",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T10:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yUWczSTBRWDM4M29EaUZSRzVmek5Oa3E4QldCdkIxaWdQWXoyOHVPUDZiejBrMjhFZVVNM2FmSjBtaENzVjhfcGhFSWRKVTBVZGRBeF9EaHB3Y083MTgtRldqd05fWFF3SHg0UjI1Yw?oc=5"
   },
   {
    "title": "Qui est Michel Bosio, l'homme qui a giflé Vincent Bolloré à son arrivée au tribunal pour l'ouverture de son procès ?",
@@ -508,6 +1319,13 @@
    "link": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "Who gets to tell the story of Jean-Michel Basquiat?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T09:01:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHA3OFBZUm5DNTZ2aVBFTnNKRFdfeHF4d0cyUTl0Wmd0U3ZJUjR6WXh4c2tYb2xXbFdKbnY3ZXBMdFhKSnNxaXFaMm1WVzNtNUR1ZEtWU2EyVkJUb09JUnNacHQ1cWtmUmY1WVVFXy12VXBpbllvby1aS1lBSWR5NG45OGhpemNYWkl6Nng0MF9vRnprVzlF?oc=5"
+  },
+  {
    "title": "Trump wants to ditch yet another common term. But there’s a problem",
    "source": "CNN",
    "lang": "en",
@@ -527,6 +1345,13 @@
    "lang": "en",
    "time": "2026-12-08T08:53:27+00:00",
    "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Restoring Britain’s rainforests may be a natural flood defense",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-08T08:49:24+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKSHVzVlZULW9xYm5Ha1ZFT25XQkd0SDc2YjJ0NmN5OTJsMDkwWW56SjVSRVN1a2Y5c29Gbk5NblNUU1R4ZTZ5MzV3RUZVVmQ5M1c5cWJxX3FyaUxnYUJrV1Z6c2FDbzFWeW15M2FRcU9NZE1CNkgtRDF0SkZhdw?oc=5"
   },
   {
    "title": "Présidentielle 2027 : pour Edouard Philippe, c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
@@ -648,13 +1473,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss"
   },
   {
-   "title": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T07:40:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iTnhNc0lfLW5QS1JzOWNGbUptQ1p5c1J2N0Q2UTRUUWVhZWw5aGNJeFNudDlUZjF6VEhXRDd0c1B6bkdoVGxyRDhUVVFhRVlQRTRNYk03X29IbXZtWUJYXzYxaUEyQWctOTctWGt1c3J4X3hpQkJ6R2taUTJGeFk?oc=5"
-  },
-  {
    "title": "Lo spread tra Btp e Bund in avvio è in calo a 98 punti base",
    "source": "ANSA",
    "lang": "it",
@@ -744,790 +1562,6 @@
    "lang": "en",
    "time": "2026-12-08T06:35:48+00:00",
    "link": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss"
-  },
-  {
-   "title": "GOP Rep. Mike Turner rejects Ted Cruz’s plea to stop questioning Jensen Huang",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T06:11:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPelViM1NXSXZ4OTMyVnhMZVU0dTZsSGdmVlhUWkhJVWZzaXdLRzlCQ2tfbnRqYm1fWVI1bXhqYjBoYmtvdzdZOVhrRzM5UGd4SVJBZFIyQUgtSWFsWE1sLTVZNkd1dEtQRTRlQXo4N25FV2piSHlOc0h5d1FaTDdXZDhwVlJFOWczRlcyWXE0cWxreF81bnNkZy1pLU1hZlR3ZTRvNFRuVDlWSTdHNWZMQXZZSmticEFsZFhRSWpkbnIzRzA4UFNFMlI1aDRydw?oc=5"
-  },
-  {
-   "title": "Trump demands ‘retribution’ over fatal subway attack",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T06:02:31+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss"
-  },
-  {
-   "title": "Two years after Assad, optimism gives way to realism in Syria",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-08T05:53:15+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "\"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-08T05:50:15+00:00",
-   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Boat catches fire and explodes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T05:43:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUFobnJsUnhwU0pNdnBpSENoOE9xQ1lsc2J6bVhYeDNrQUZ3Ni1VemJfU1NyMWI0LVlIelpaWjNDMzlhWUl0QlpReGZDU2o5ak04eEMtbVNvdTBZY3hZNU9TS2RmaXk0NTE5eEh1UllvX29YSlh3QzRZSk52RkpzeDVNTHJJbG80aVE?oc=5"
-  },
-  {
-   "title": "ICE officer kicked in head as their suspect escapes",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T05:29:57+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss"
-  },
-  {
-   "title": "Andrew Yang on NYC subway attack: ‘My hope is his death is not in vain’",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T05:28:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzhLS1FOcmY4a1VZU2R5QjNLY1lKM3ZZMmY2UERtQmRLR3FEbmtCSW9qbDg5LXByTHo5amRsdW5xajVwc09QczZpWjZsVGY2RTVrdkg3aHh5SWRxUFZ0bFJwemtoLWRRclpZaHZ6QXN5MHEwNTh4emxkVEI4RTYzaDZUdnpOWU5FTFg1Z3VRaDNyYzlzLUE2WHRnNDhHQkFTQTVrR0RUdUNjWlRBNWsxMjF3?oc=5"
-  },
-  {
-   "title": "Donald Trump menace de retirer des troupes d'Europe en cas de paralysie budgétaire aux Etats-Unis",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-08T05:24:18+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-menace-de-retirer-des-troupes-d-europe-en-cas-de-paralysie-budgetaire_8319354.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "He rubbed shoulders with London’s rich and famous. Now he’s accused of plotting attacks for Iran",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T05:01:16+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd0FiQzliejk4ZnhfM3N4MnRWaFNsMlFIZ2UydUJYOFJQYllaOVczNWdoY3NiMGdNUzRvbVhmV2R0UTBualZMdWh2a1dVRHJySjNVRUZCbzFvM1dfbGxUbmJEQmV3VUM0SXpiaE5hQ0dsOFU5TV9XZDdITGJEMEZrRmYzdFVnZkRiSVcyUGxOb3g?oc=5"
-  },
-  {
-   "title": "‘Entitled’ Trump insists he can use TikTok settlement for his personal memorials",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T05:01:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUNaeWh4c21zc2hvdFpMTXdyODdPQmJQLXJtZkpVcDdQYnppQVNqcDl4MmlFOUZJbkdIcEhONjAtZGhnU0NFc0QyMVpPTENnM0t2bHQ4ZlYtamNjNlR5ZlE4VXlaNWwzcjVQQ3BORVZZQUc5SHdIS214REFZbFlQVHJ3RGh6WmZRVjdn?oc=5"
-  },
-  {
-   "title": "La Fondation pour l'enfance alerte sur l'explosion des contenus pédocriminels générés par IA",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-08T05:00:02+00:00",
-   "link": "https://www.franceinfo.fr/societe/pedocriminalite/info-franceinfo-la-fondation-pour-l-enfance-alerte-sur-l-explosion-des-contenus-pedocriminels-generes-par-ia_8318883.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-08T04:57:29+00:00",
-   "link": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "'Pain and anguish': Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T04:52:29+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmxDWjNHRlNTQkFzaTZhN1dKaTcxS2QtMUUzQ29INF9GU0N2WmhwM1MyU3ZxRFBpZFpzSHdHYkYzeXRSZ1duSVVMSlpKVWxIRmpGVm9aSnRuOVBpS21vSi1CZnJ2VUh2Vy1NTGpDOU00RjdCeW1wZlVMSlVkZXB1cmhNd0xRaHVSdWhiZUktZzJLRE5uTjBpNk1hVGNYMWxUcFNUV1kybkxBREp1aGo5dVZMR1NQcFp4RG41c3lMTjRkdVd5SlpuX3E2bTdVdkdGak8tSHJZY1k3cUhxNW54MmU3TUJrem5YWWxXMFM2SXNIZEY2Ykhv?oc=5"
-  },
-  {
-   "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T04:43:57+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss"
-  },
-  {
-   "title": "Alleged fatal attacker could face only 18 months in jail",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T04:43:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzdLSkM4Zmc4R1RxWjNVUmd5aUpoOG5sUF9RWWxBbndrOHhVSjFLVUhLbFZFTXVBWm5IcXZKQU1ZQW5iLXlNQU4tZjBkRUNFYnN6Q3JKOTVBakxBaDgzTzMydGM5eE93MGI5M3pYYTRkQ0Q3ZEhoWG13eEZ4dXlFWU13?oc=5"
-  },
-  {
-   "title": "Australia’s business conditions plummet amid recession fears, survey finds",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T04:32:37+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss"
-  },
-  {
-   "title": "Nvidia lawyer: Huang ‘ultimate policymaker’ for company",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T04:23:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEt0TjJWbTlVS3BoTlY0SHFHWjJid0Vtd0M2X2Q5X2xEWEhYSUo5b0pFSlR4T3I2bnhRbENfVHRfSHRKdWhhOWxhTjgtTnFtMXoyS0lnb1oyR1o1NEtDaXJodWZQdUUtSGJta2MzMGZfOUVjd0s3ZDRiMmRFVldwaWhfb0xhRDZRa1BoNjRlSWxDWnlOdlowMjFNR0FPbElWY1pBUA?oc=5"
-  },
-  {
-   "title": "North Koreans told to use app to donate for warships",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-08T04:19:33+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "New York subway teens face murder over Chinese immigrant death",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T04:08:12+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss"
-  },
-  {
-   "title": "Brazilian scientists discover world’s largest tropical marine forest",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T04:00:16+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
-  },
-  {
-   "title": "Lawyer says mother of chef killed in NYC has not been informed of his death",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T03:52:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGRfMHZra3BRWUVleE41U1BJN3V6SjdUenRqcG01RFY3R3Y3TmxYbTlsVEVHaTJKYjZjVEVnclJ1N0E3V0s1M21ZVFpCREk1d1d6V3RjeWxiTzcyZlIzYWVLUGFYWE1LNzdhWEc3ZlhLOUtGVEZYUlJIakN3SE4yV2hCdFQ1QTd3Wm9j?oc=5"
-  },
-  {
-   "title": "UK to enforce under-16 social media ban from May 2027",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T03:26:32+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
-  },
-  {
-   "title": "Trump calls for ‘retribution’ for NYC chef’s subway death, says he helped Mamdani get visas for the family",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T03:26:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY0R4dFhTckRybUdjX3h4YmZaZV9VQ1h5Ym9EN3ZMVWZJbjkxU1o4QnlqQ09QSGMzQ1lDR281anpKSjFGb0dsT0lLNGg3ck01RllUaUI1WXNURUNGaE5BdzNQbVFlY0s3T0JteHAtWi16aHhZUDNMbHJHVkZjSFJfUl9GWS0wai1tTWE5UnpCc2kzdU9RUGR1S2c5ZVNNVVdoaFc2bUxJQ1I2aHA2TDNWcTlSMmJ3MU1wTWJXa2VTaUs2M0lpNnN2S0VUamxlQkh0RUlWVzVQdDAyQnNfYS1udm1WbndNdXNSNjdBMTZ5Y2ljZw?oc=5"
-  },
-  {
-   "title": "Founder of ‘Pelosi Stock Tracker’ backs trading ban for Congress",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T03:12:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTFplaDd6eGZnRXVBMHMwamRrVnZnVHB2NmMwTHljXzVlVXZpUndNYzZrM1NBMmdDWXkwdkthaUNkZUxKZGtLMmxldzhEVjhEc3VuLTZPZjdGRk1YVnVmLXJuc0ZFYlJtTmFoa3pFYk5vVzhMVTM1dDFUWmJxdzF1UlYtM3pOcjJOUXNUT2xkRDZiakVJOW10YUtlZHNDQkgxcDhuQ0VWVnB3V0VlcWl4YlVmMk1uWWhHQkUtVDUzVjUxZHNiSEJaVkl1NEZ0VVE?oc=5"
-  },
-  {
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T02:52:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5"
-  },
-  {
-   "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-08T02:51:57+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "India’s Modi mocked over staged ‘act of devotion’",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T02:51:36+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss"
-  },
-  {
-   "title": "Kennedy Center Honors moves to Capital One Arena",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T02:41:28+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmFTTjA5MmxfODltaXYxekFrZFpKZk0zUjFES09pclVqdjR3TjMtYmZqdk5Bek5MUFZoaG1Ba044eGVlc1AwSjFqc2k1WF9jRER2OWlmQmtKMW5RQVVrY1hOdkIyU1YzTldYc3VITzhKQkJjTmNJTkpmZENXZ004TmtsX1pWWkQzQk5aNzhTalViUkRxSHR2bXQxVXN2U1ctTFZIZUV4UGo4OXkxN1k2V3RR?oc=5"
-  },
-  {
-   "title": "Australian police arrest citizen accused of spying for China",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T02:29:42+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
-  },
-  {
-   "title": "Indigenous deaths in custody jump to record level in Australia",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-08T02:28:45+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Reports of up to 100 killed in southern Somalia",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T02:14:29+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss"
-  },
-  {
-   "title": "New York Times investigation: Trump waived rules at Texas plant spewing carcinogens",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T02:09:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ndEJMMnI2NDlwdjM3NEUzRDk0aFhaOURIeTVQMV9yc0FtV3lQVXBwWFB1SWFscGFXOTVHanFCU09hc3pqc0tsb0pSV0dlRmdwYzN0ZFFtaVVIM0w1RFQ5R254MXpyZ0NRdjVISzBTdjlSWWpUdmF1bEp3?oc=5"
-  },
-  {
-   "title": "Incoming WH Press Secretary: Trump wants a 'fighter' in briefing room",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T02:01:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTnFKeFc0TkhtdVJLQ1E0ZGFzVFREZGNhOFFjQ3RpbjE2ZDNFQmVqY0owR2lYd0FWdnBiZkRlbWxJelp5dWVtNXdSSHVESEE5UlhKMEl2SGo4eDE0cy1GNDVRS21zN3JNUWlIWg?oc=5"
-  },
-  {
-   "title": "Woman convicted of killing her husband escapes jail after swapping clothes with daughter during prison visit",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T01:56:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEtQQ2lzYjFyY18wQVZEVDJDeEZPS1ZLV1Y3TUlJRVRtdmd0b212SWVaZ1l2WHpHc3BqUFd2cE90cnVoaUd1Q3F4Y0dqZXZMWms4WUVLc2tCcnRBdGlJQUNWNkIxcHJaSTZka2RseVV2WUVGUXdacEdwR2lGc3M1ejdpUHBzdVdH?oc=5"
-  },
-  {
-   "title": "Vance: Jensen Huang Is Not and Has Not Been Under Investigation",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T01:43:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFZXX3NxdHoyWW43dlFqeUl1b0Y0SE9seE9LS3dSN1JSbTNZc0hUd09XQ29ERXRpS2xMQ1k3dUxkMWNXRjNhdzBKY0owcGI0aUxpdnN5dkJXYmYyWk5aaDItVy1CNG5JcG9zLWhhZmlLcVBHa0UzbUZfM2lYSTNVVzhIWUtUUjBHaVJTNi15ZVZrREpvR1ZzMmxTa3J4QWJ5QnJyUGE0TWstdw?oc=5"
-  },
-  {
-   "title": "Utah prosecutors say they won’t retry a man who spent decades on death row",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T01:36:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fQVUyVWw3OERXV3hkdGFIWGRwOU5KOTFOTEwxWGphTVU3MklPYk9oSTVQQS1tWDhVU1dGdzB6ZEtQaUpuMDk5SkhBQ1pzMS14bm1RcjJtX3RPck0wN255YjFUcEQzb2VQaTZz?oc=5"
-  },
-  {
-   "title": "How a hair dryer was key to an alleged Nvidia chip smuggling plot",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T00:46:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjhIOTZNVTBneUFRLUZ4SC04RmNYdDE1QTVUOGZ0cnh0RWxuNkREcTlqRlZXWmQ5cFdBaVFCU0VueTVFb3RXakNaRW1kRnZ5Z2lDNVZMVDhaLTV3WFF1ZlRiRmRqZXpTZUJVTVpkS2JRQjlBQ3YtTWdBOFNrLXhER2ZCTGJxSWVZckR5ZjdoSVpLazlwRlJobl9sR0hUc0ltTzBOQ2dzb19BV1NfQW1R?oc=5"
-  },
-  {
-   "title": "Alabama coach Kalen DeBoer says he will remain with the Tide amid Michigan speculation",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T00:45:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LaUxpelo3cENSUF9qLU1jNzFQdEhDODh6dU5IT2pMaEJ2djdyR3IzTUxJdDZ5MWRZci1kU0FNTFhaYVRqZTNQSDhkS1NINjd5WXprMlYtNzlkY3QtcFRPMUlOR2pYTDAxS3E2S2pidVUtRHliTmhXU0RRSjc?oc=5"
-  },
-  {
-   "title": "5 ways Nvidia’s top lawyer called Jensen Huang’s testimony into question",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T00:38:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFB1dHF3cnB5WFhyT2wtSEJLS0g4cDlXbUk5Wm5FM3dkSU96Mm1CVEF4OEZ5UWdVeU9CRzhCYjRweGJMbEoxTVFDbUhmLTNCa2FkVjRWYUNsMElzT1ZpdkF2cUhvZ3B1MFgzS3BvUEg1RkFhaWg1OE9CN25NQWJrNC1n?oc=5"
-  },
-  {
-   "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T00:26:24+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
-  },
-  {
-   "title": "Two teens in connection to death of Brooklyn immigrant chef face murder charges",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-08T00:10:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEdkX0tvZkV6VkxYUTRxUVJIT2JWTjg4NmdHdm4tTmxZTEJWSTE5WTFYVE1ZcllvSXFPdjcyQWdHN1ZRSTRFcG5WenhQSVg5Y1YzWnllM242a09OeVI1OFV0amFhWjZOWV9rdEpZQ0dDU0hCZVJNLTJkLUEtZjI2bDZSS3RYRVJBVkJGRzhpeFNrUTRkZy1yQTNEN2dIU3ZZ?oc=5"
-  },
-  {
-   "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-08T00:00:00+00:00",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
-  },
-  {
-   "title": "The Situation Room with Wolf Blitzer and Pamela Brown",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T23:50:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeXV1c1ZZQVV0SG9YOTZPSk9yVlozVDlLck5NY0tOWEhvZlc3VTBnSHVkUlBnQzdIVElENVhHWDNRWEd6MV9DVWlUbFJCRG9yby1XbEIwUFRHNEtzaGFRVEtJaFV2TUk5Z0tpUmdLNzVSajJhR2dVeXBWUDNhV0lQSnpRNnRCSWx6U2NCWEhOLXFnVFNJbjg3TzNWcVJNZ0VBRGRycUl5M3RVT2hqakdyd0ZkdjI4ZFNIQ2V2dmprOXJZUEZzSFVINktybmpUMkE?oc=5"
-  },
-  {
-   "title": "Balloon-powered aviation could take space tourism to new heights",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T23:38:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFl2NHM3MU4wQ19Mb19EN3BJN2ppVHpwTGFHeEN6c2FrWjU1alg4RllkdmJDX2NNSHdWY040UU41a1JhQ1Z5b2tPQUx4TEFoXzRYbGpfZlc1SlBGWW9QMVJoY0VxVU9jcXFMQ3JUbWUtOTRfY1FYTnhpUHptQnRNVXBBUUdWekM1OXcyanBFTkE?oc=5"
-  },
-  {
-   "title": "Democrats plan to investigate Trump’s use of $300M TikTok settlement funds for DC projects",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T23:33:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0pxVU9keUxxUmc0ZE9DRElpVFFXRzN1NHdEUjlhV0thYkl6SnB5MTY5eDk3ajI1LXNLV1NJWk9KMEdUQXJiUmdXdi1RcDRfOG0xdWM2eGZuVExvN3gzVWZQMWpablQ1MjNfUTg5X1I2emdpM1VZU0dyUHlES0RBUDlLcU4xdnhiSHlxVXVyc3FsMzItWGNFWjNWMHQ?oc=5"
-  },
-  {
-   "title": "Risks factors for low back pain and how to prevent them",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T23:30:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcVh3RHhUUUI3UFRsUnhzdlpKSHZqQ3FLbHpPTERzQUhYTy12NmxWazYwTFN0TWJvY3JNMTMzeVlyUmE3VHZYTlhvTzJWc1VKUjZIdlpuZkxEWXhoYUpWZmVhVzJSYlI1eFhHb2lWRjhEUUN4WHdjUld1bHRwdnVFbktyWQ?oc=5"
-  },
-  {
-   "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T23:28:56+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss"
-  },
-  {
-   "title": "Vance says he told Huang he wasn’t under investigation prior to CEO reinstatement",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T23:26:02+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZE5Bek9CV1dseXRmTktFOVlKeHd4cnBMaTU5RVRvWlFiam1QeERMRThIVGtPZUM2U0c4VFVEYmJXbXk5VzdJMkFmWWhscVp2MXMxek5ZanM0c0owWk52MlFvbzNxNTJCVXpIMUhxdDFDajRCZDM0WmNyZC1CbW1hNF9IWXR5TFNDdFdIYzk2TzloLTdLRkVVYXpSdDY2U29yQkkw?oc=5"
-  },
-  {
-   "title": "FBI, DOJ investigating Alice Huang and Megaspeed, sources confirm",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T23:16:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFh0bzY1SDVRTDdudFNHRENacXJGR214M0U3QUJYdUtfLWp2bXdJR21zeDZKUjVwbVpmX2FKSFF2VnBXaUxicmlUQTRtNUZKcDByeldkM3F3QW5VclBkOVk0ejFtM0YwNTdNb3Z4OUVEOFhLYzVWQkQwcEE3eWFOSEp2Tnhxcjh2YzFEM2FFZmM4OUZIOElrS3lZd2VDbjhaMFRsdTU0c183ZS1PMXdLdTR3VDlBNDA?oc=5"
-  },
-  {
-   "title": "Trump impressed by David Foster: ‘I can’t even get one Nobel Prize’",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T23:16:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjJXUmZDRmVza3VoTHI3d1EwNl9tY3gtTkpYOXdUV0FqUUZaMGJURWgtVDBFZWdPVy1DV0kyRWZDMEItQndMcUZSc18yWlpReXRSVkxEa0M1Q0xoaW12NGhnMDAwRUV3YTV4WHpXMjh5TFd1MVYzUVdSa2tfM1lfY3BwOFFrRUlIeC1lV2R4MFpoS0E?oc=5"
-  },
-  {
-   "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-07T23:00:49+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Police officer suggests punctuation change to avoid terrorism arrest",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T23:00:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdHlhSHdvSzBpbzNOVDhYN1lCMFhZME9Rc2J5ZWp4WmtTbUxsN1g3dkRWZjh4aUh4NlQzZEhkaGJGU3NmcXF3amZYOEFJOXVLdGtPRlZ0RUM5RXc4Y1ptSnJhZ1htbjd2Ymk4eDc1cjE2aDJFeFpzcWs3RjJZdGh2YXpjVEZ0UWlFaHFXVGpZdzNRTEYyVDlLNmJHZWpKUjdFT0k3c3MyYw?oc=5"
-  },
-  {
-   "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T22:59:50+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
-  },
-  {
-   "title": "Annonces pour les lycéens et étudiants : la Fage appelle à mettre fin à la mobilisation, contrairement à l'Unef et l'Union étudiante",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T22:53:58+00:00",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Le RN \"a toujours condamné la violation de la souveraineté territoriale de l'Ukraine par la Russie\", répond Jordan Bardella à Volodymyr Zelensky",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T22:51:55+00:00",
-   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "La Nasa dévoile les premières images du télescope Roman, chargé de cartographier le cosmos",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T22:47:06+00:00",
-   "link": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Media, 'attacco hacker disattiva sistema pagamento del Dipartimento Stato Usa'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-07T22:41:13+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_259db8a9-7b90-4956-96bf-495128b77172.html"
-  },
-  {
-   "title": "CNN Stream",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T22:40:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTDRYY0wwSmlQazRXUzN1TlFVQnY1NThJSzloU25abVhBMllIWEVxdDlxcWVVT2htMFpTOTE5M3FVQnNkYzVUNEc4ZkhuR2VYSkhKWFN5eUItNjctU2g2VWRxYWlwMWNQVlE?oc=5"
-  },
-  {
-   "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T22:33:06+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss"
-  },
-  {
-   "title": "Vance defends use of TikTok settlement funds for Trump’s DC beautification projects",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T22:25:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2txQzNzQnRvYmdIRFJaOWFXU2QzSFhwOEc4aGNnY3ZUc0kwMGxvNEFaU2ttekJLRVFQbHU1bzJubFZIV3gzQVN5NXRCUXhxQjBkdnNXejhkN0g5WnlkUFlXRklBSXhFWFdWRHV2LVBTRV9IR2Y2RmswaDhhcUkyNzQzMUhGWk5oMXBfWjlHV1U1VGx1UVluMk1rdS1fR0VwMzdPN1VhOG10MG5qX2VySGtaRFh0OE5KQnByYzFoaHZ5QQ?oc=5"
-  },
-  {
-   "title": "\"Le compte n'y est pas\", déclarent les socialistes après leur rencontre à Matignon sur le budget",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T22:22:51+00:00",
-   "link": "https://www.franceinfo.fr/economie/budget/le-compte-n-y-est-pas-declarent-les-socialistes-apres-leur-rencontre-a-matignon-sur-le-budget_8319015.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Senator Murphy says he will leave rehab weeks after stroke",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T22:20:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUjVNN2Z3NnVhYXVvME1YSG0wREpRU0dON3JJX1hVc1dJamZEa0ZYNFRWMzRpdl96a0c0bmtoOTVjZFZIMU1tdjVEZ2FfM0ZlcC1KSk1pLWhaZjhpVEQ4M29JR2JwemZTUjR3dWUxREdlR3RxeHlUNEl4UmdEZEhuRXZUQjFLdWxZS2hWSnBfRV9uLW1rVUJ3Z1hQUFB3eGRuUjdqeHlIdTJmNlBlc09qSmgzbHc?oc=5"
-  },
-  {
-   "title": "Lebanese army fires tear gas at Hezbollah supporters",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T22:06:12+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss"
-  },
-  {
-   "title": "Paul Anka corrects Trump on name of his iconic song",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T22:05:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0U1U0h5MjJZWVpsQUpsTDlIVDJidXdiMW1WWnNOSDRzbjdpVHB2Mkw1YWo3UktFdU93YjJiaFRFNndoSnZUaVk4dmJTY0d4OVpyOFd0OTA0d0lTWl9BRUhWQ1JNRVpzcEljWjFwS1lXNVI2TTJpVXFQYzBIb2ZvYlAxbWtzUHZyc0Iya1Y2X1JIODg5cDh0R0ZtOTFHekF2aWY1OUluM2Z0LTkzd2c?oc=5"
-  },
-  {
-   "title": "Some Muslim women in Quebec say the religious symbols ban is shutting them out of public life",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T22:00:16+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbG11QWRMckItdnVBcE1RYkRDemtZU3ZMREU3ZnR1b0h3cVFFYjVNNWZaaldNVnRuVW1iQWhCMGFFbnFkaXc4aEd2R1o1WEVuM3NPdTVRbWNiNmdyUjduYUhFSVFoZ1hRRTNkMEI2U3RSVVdYN3RZam1sTi1Bbk94a3hGQmFPSG80bVM3UkVWU2NteEU?oc=5"
-  },
-  {
-   "title": "The kid from ‘The Ring’ interrogated Jensen Huang at closed-door interview",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T21:59:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1c0UkRjVmFjWE96ak51WXk1V0tqODFlMVhQb3NjQS1XYzlBOUpnMnV6MXJCNzFZcjhrVVRHODhvT0h3M3JLRXM1dUxoaFczNkdtNWJDdWlVNmpJNzNUOTc3X2ExdzBSQkNLclFUODJyRlQyZkR2RTFub091VkFONWxsM1RHQnc4UUhRTXZMNnRkbzFfNWFxZQ?oc=5"
-  },
-  {
-   "title": "Nvidia investor sues board for damage caused by rehiring Huang",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T21:56:22+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
-  },
-  {
-   "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T21:54:10+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss"
-  },
-  {
-   "title": "Trump touts ‘big victory’ on Kennedy Center renovation",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T21:51:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkxXTlNnYkpUclhvUm1TRk1KMlhnLTBIR0I1NkxuUTNvR0Fmc3hJQU5NczAyOEF5QVgyT1VYYmFFdDFiOUQ1Q1lBbWdWX1JZMkZ5Tm1iMjltV29vRlh0SVY4Y2Q3Y0xldlVPVUtjdFZPUmo3dTlNb09iYml2YWQwSzdKN3BJdTRUemdwMzhYTlVJQmJKVm43S1RwUWtSSkF6c1YzX0tYZWhxdmxjTGRyUmgtRVo?oc=5"
-  },
-  {
-   "title": "Verso accordo su patto di coalizione tra Ppe, Socialisti e Renew all'Eurocamera",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-07T21:44:07+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/verso-accordo-su-patto-di-coalizione-tra-ppe-socialisti-e-renew-alleurocamera_e72480b9-b968-4c91-98ab-b9a19ff9a225.html"
-  },
-  {
-   "title": "Nasa publishes first images of the Universe from new space telescope",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-07T21:42:06+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "CNN News Central",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T21:40:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MVm1SS0RvdGw0cWtmdUtXVTRFVVlXU2tDZjZJSGM3TmpTS1RKUU1Eb1MxSy1mQmlWUV96Q2xxeWUtaDJRRF9hMnlsYTVoVlotMUp6WHVIRE9pdTdoMGNxbUI0Z0hUb0lOei1aZXdIa0s?oc=5"
-  },
-  {
-   "title": "Dans l'Est de la France, plusieurs paysages blanchis par de la neige industrielle",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T21:36:53+00:00",
-   "link": "https://www.franceinfo.fr/environnement/pollution/dans-l-est-de-la-france-plusieurs-paysages-blanchis-par-de-la-neige-industrielle_8318988.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"C'est scandaleux\" : une immense décharge sauvage découverte en plein cœur du parc national des Calanques à Marseille",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T21:27:07+00:00",
-   "link": "https://www.franceinfo.fr/marseille/c-est-scandaleux-une-immense-decharge-sauvage-decouverte-en-plein-c-ur-du-parc-national-des-calanques-a-marseille_8318973.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Mamdani says family of Liang Jie Cai granted travel visas by Trump after fatal subway attack",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T21:24:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHhiSDV4N1ZJazBxNy1MWmNqaWdBSUxDVGhuaTNqWFRVaE50UWR5SmhGajd0MzNsQTFyaU5yNTZrNV9zQkJqYnN4MFhoVzlBY2RuMUtXaTc4MWFvQlZIOG5TbUpHLTBqVE1pNDE1dFdwNnRBX0J6WmFkTGdDaGhVcVVkTzBvNFRzX2V1VF9fMXVzeVlsNjZweDdQRVZ5MlEzSEFqanJlQ3I?oc=5"
-  },
-  {
-   "title": "Une dizaine de personnes portées disparues en Equateur après des inondations dévastatrices liées à El Niño",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T21:21:38+00:00",
-   "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/une-dizaine-de-personnes-portees-disparues-en-equateur-apres-des-inondations-devastatrices-liees-a-el-nino_8318856.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Alla Scala incasso record di Otello, oltre 2,9 milioni",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-07T21:21:06+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/alla-scala-incasso-record-di-otello-oltre-29-milioni_b461cf3d-da55-4a06-8c32-4775b81113b1.html"
-  },
-  {
-   "title": "Israel's Opposition Moves to Oust Netanyahu",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T21:20:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3ZDRWt2dVM0UkVJLU9TU3QwU1RjVWZfYnAtMGdBNW80TENXNWdoSW5zZGNBQlY0ckZSY05iT21OR2Y1dlllMFlCRUVDREN6T3l2TmhIZlpzLXdiUTVkdTV4VVJ6U0R1aFVOZTY4b3FwWXlnS01IbW9Pcnk3LVBrZUtCZW1KcXFkbk9iUDFWZFkxdFdwRDZXMA?oc=5"
-  },
-  {
-   "title": "\"La réponse a été inadaptée\", reconnaît la porte-parole du syndicat Samu-Urgences de France à propos de la mort de Morgane à Grenoble",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T21:20:17+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/la-reponse-a-ete-inadaptee-reconnait-la-porte-parole-du-syndicat-samu-urgences-de-france-a-propos-de-la-mort-de-morgane-a-grenoble_8318970.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Snubs and surprises from this year's Golden Globe nominations",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-07T21:19:41+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-07T21:16:30+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T21:14:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ya3JWVUN0Mnk3RUlnZXFCdVJBTkE3RUVubmFmdlkyMGE0TEdrMzIzM291bXZ0N2hLbWRmVjF4RFJSeWJqbW9MWXE1LS1fZkFIa0NBSHZzcklieHdxTlB6ZFBfcHAzUUxJcFVnMnFxb09lbE5ZRUFtX0dKSQ?oc=5"
-  },
-  {
-   "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T21:14:02+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss"
-  },
-  {
-   "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T21:11:38+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
-  },
-  {
-   "title": "Conte, 'ci andrei cauto con le primarie a Milano'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-07T21:03:58+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/conte-ci-andrei-cauto-con-le-primarie-a-milano_292c362a-e64c-4c56-bdad-bc5af7788f88.html"
-  },
-  {
-   "title": "Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T21:00:11+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "White House uses $300m in settlement funds for Trump's DC projects",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-07T20:59:09+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "UK police probe packages sent to barracks, Ireland links suspected",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T20:57:40+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss"
-  },
-  {
-   "title": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T20:49:37+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamgtZmdJWE1Fc05YRDhQLW96UlVYcmpTbllTN2F6OXlub19HM2tIQXRGb2M2RFpFVTBweGpWQUY4WENFUHdNY293aFpsQzhlSFJiSkNvWFR0VFFBbGdjLWxtV2gxc3BreDVnZjhqdk1ZaEFCTjBxVjFQRDJZOGhaaWdHRWc?oc=5"
-  },
-  {
-   "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T20:47:43+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss"
-  },
-  {
-   "title": "Vance and Blanche defend plans to use TikTok settlement money to pay for president’s DC construction projects",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T20:40:33+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWFhqcDlDQWJEaUN3Y2N2MDNpWWE4cF9LcWpNM0Y0MllHVlJtVHo3TTRmQ29nZmFJLV9jbU81akVaR2JQTW9RS1hJM0NvN2YySURXckhZR3VNTHhNdE9DMkhOalY3UVpna1A2UnNLemJrV0NXdk5UZmY5UktjUDh6WkM3c2ZvOTRqX2dsQ2R6Tjk0UVh1M1NXa3YxcDh2eWg1b3plQW9uLTZpR25qX0dKam44bHlzZTZFLXp3MUFoZ3M1V2lUTkhVM2hsUQ?oc=5"
-  },
-  {
-   "title": "Alla Scala dieci minuti di applausi e qualche buu a Otello e regia",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-07T20:38:11+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_0bf8b0c1-381d-446c-b249-6bda1d810462.html"
-  },
-  {
-   "title": "Trump administration diverts $300m TikTok settlement to DC projects",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T20:37:28+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
-  },
-  {
-   "title": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T20:34:15+00:00",
-   "link": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "SAMU : qui est responsable lors d'erreurs de prise en charge ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T20:28:41+00:00",
-   "link": "https://www.franceinfo.fr/sante/samu-qui-est-responsable-lors-d-erreurs-de-prise-en-charge_8318919.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Mexico raises minimum wage by 10.5 percent for 2027",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T20:28:30+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss"
-  },
-  {
-   "title": "Le parquet de Grenoble rouvre l'enquête préliminaire sur la mort de Morgane, une jeune femme de 28 ans qui avait appelé le Samu, affirme l'avocat de ses parents",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T20:21:50+00:00",
-   "link": "https://www.franceinfo.fr/sante/hopital/le-parquet-de-grenoble-rouvre-l-enquete-preliminaire-sur-la-mort-d-une-jeune-femme-de-28-ans-qui-avait-appele-le-samu-affirme-l-avocat-de-ses-parents_8318880.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T20:17:46+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss"
-  },
-  {
-   "title": "Conte, la patrimoniale è una formula sbagliata, in questi termini è follia",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-07T20:16:33+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/conte-la-patrimoniale-e-una-formula-sbagliata-in-questi-termini-e-follia_08497e30-112c-4583-81b9-ec95c2dd1425.html"
-  },
-  {
-   "title": "CNN Newsroom",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T20:14:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWZjRCdjNnSkNEYW1HYXJMVEEtc0JFN0dRWDEzTGlQaU5uX3h0WWlUMkNMVTlCVkhqaDNHbjJVcXdKTUVwZ0RmVlpQWU9WNkQ1SEZPNHhuNExtZmJQbk5mTEhhZDV5X1ZDZU9jdzIwVFA?oc=5"
-  },
-  {
-   "title": "Is Pakistan able to stem rising security threats in Balochistan?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T20:07:33+00:00",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss"
-  },
-  {
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-07T20:04:54+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T20:01:14+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss"
-  },
-  {
-   "title": "Trial begins for US soldier in Maduro betting scandal",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T20:00:21+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss"
-  },
-  {
-   "title": "\"Je vais mourir\" : une femme de 28 ans décède d'une embolie pulmonaire après plus d'une heure d'attente au téléphone avec le Samu de l'Isère",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-07T20:00:04+00:00",
-   "link": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/je-vais-mourir-une-femme-de-28-ans-decede-d-une-embolie-pulmonaire-apres-plus-d-une-heure-d-attente-au-telephone-avec-le-samu-de-l-isere_8318898.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "CNN.com - Transcripts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T20:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OVEpsR3F2cHJQLVp3NkJMb1RtYzVycGh6dDVGYS1MMEJuaG15cW1YMWw3c0JZOU1OYXZEWGhfUEhzVzFnQ25kNEtBSlNCRE1kMjFQaHl6NzdDYmpxM1MtaHN4cEN6WVhXR2wzZXJwUDBWaU0?oc=5"
-  },
-  {
-   "title": "Murderer swaps places with daughter to escape Belgian prison",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-07T19:55:59+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
-  },
-  {
-   "title": "Brasile, governo Lula propone una tassa sulle grandi aziende tecnologiche",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-07T19:55:53+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/brasile-governo-lula-propone-una-tassa-sulle-grandi-aziende-tecnologiche_e45cea1e-0a01-4b38-bffe-db936d92afb0.html"
-  },
-  {
-   "title": "Israel is on the verge of a new government. What next?",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-07T19:41:02+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Channel 12, 'Trump si è rifiutato di rispondere ad una telefonata di Netanyahu'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-07T19:34:44+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/channel-12-trump-si-e-rifiutato-di-rispondere-ad-una-telefonata-di-netanyahu_a439d872-4f46-4e02-aaf8-89c2b93f621c.html"
-  },
-  {
-   "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T19:34:34+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5"
-  },
-  {
-   "title": "How Trump is spending $300m from a TikTok settlement",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-07T19:21:13+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVR6dUZ4a2t0bjhuVDhzUUliQ1dBZmhlVmJfWnNKVEt3YzhZS2duZE1GbUZqVHpIbTRZcy1jZTd1THVGS3RtVHlwcDcteWk0YWk3Ti0yX1ozNTFKQThHdWNxdFBtOWd2V0xqZW51R1c5RVNnY0M3UlMyTkllNW55WU1CSUFPeVVTVjBVeGJmWlNEMHJPTktXQzU1eXA3WWE4Tm9aRjU3TEM0T0xXX2tUSW1zOF9iOThR?oc=5"
   }
  ]
 }
