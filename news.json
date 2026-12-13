@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-13T02:15:24+00:00",
+ "updated": "2026-12-13T16:03:50+00:00",
  "items": [
   {
-   "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-13T02:09:38+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Nearly 1,000 Santas take over London streets for charity ride",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-13T01:44:50+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss"
-  },
-  {
-   "title": "Corteo della destra a Tel Aviv, trenta manifestanti arrestati",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-13T00:50:40+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/corteo-della-destra-a-tel-aviv-trenta-manifestanti-arrestati_91ccce51-e80a-4c9d-a9ae-f6410bca996a.html"
-  },
-  {
-   "title": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
+   "title": "A Lyon, David Lisnard dénonce \"la violence politique portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque",
    "source": "franceinfo",
    "lang": "fr",
-   "time": "2026-12-12T22:55:23+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]"
+   "time": "2026-12-13T15:55:56+00:00",
+   "link": "https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Navigating Scandals and Elections: A Political Analysis",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T15:50:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHFCTzNFdGl3cU5VeUdva3YzR3Y4d2RQUkZlYkE4R2RfU2RPZ2V0VXNSeUk4bFBmUG14dXUySzlYSzlHd3I0bHNFRFhsUGNzRW8tVkR1a0JQYkNmeWd2SVBVWl9qZDdXUkladWZtdUZzY1N2YTEzdklTLURsbzVnZjM5b2hfYXRkVUVxY2p1eDVLdUJmQ1pOVDlUY1k?oc=5"
+  },
+  {
+   "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T15:35:31+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss"
+  },
+  {
+   "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T11:33:40+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "breaking": null,
@@ -45,66 +45,64 @@
    "channelId": "UC1mX9vuLOYf8fhaXS_KcDRg"
   }
  },
- "errors": [
-  "CNN: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "alerted": [],
  "phone": [
   {
-   "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "source": "BBC News",
+   "title": "Navigating Scandals and Elections: A Political Analysis",
+   "source": "CNN",
    "lang": "en",
-   "time": "2026-12-13T02:09:38+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-13T15:50:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHFCTzNFdGl3cU5VeUdva3YzR3Y4d2RQUkZlYkE4R2RfU2RPZ2V0VXNSeUk4bFBmUG14dXUySzlYSzlHd3I0bHNFRFhsUGNzRW8tVkR1a0JQYkNmeWd2SVBVWl9qZDdXUkladWZtdUZzY1N2YTEzdklTLURsbzVnZjM5b2hfYXRkVUVxY2p1eDVLdUJmQ1pOVDlUY1k?oc=5"
   },
   {
-   "title": "Nearly 1,000 Santas take over London streets for charity ride",
+   "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-13T01:44:50+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss"
+   "time": "2026-12-13T15:35:31+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss"
   },
   {
-   "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+   "title": "Israel’s new foreign minister promises dramatic changes in first remarks",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T15:24:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnJkNlF0T3JRV3E4RDBUMUJRS2NkUlRIZzhualA5SVVhTEV1N2FtcFY3RkdWNGlsVlJmejdLX18zYWU0RjY2QXRVZWFPNXlRamRsMUFWUkh2TDIyRXhsVzNFeHkzVWJ1bkpLcVhuMDJ4S3EwcVE3MW05c3YtZFhjNg?oc=5"
+  },
+  {
+   "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T15:19:16+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FRVJIclhpX2htQmpzY1FYeWV3TXJLNUkybHFSOVQ5VVFpam1xLURDVktkc1pOWE9kVXkxd3V3eFR6RXdkcWk3YWJCLVBFMjNLQ2tRaTQ0aEpSME1YUzB6Uk52UWpITlhoTUp2ZFhJaVEyTWx2a0VMdkptcw?oc=5"
+  },
+  {
+   "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-13T01:18:16+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
+   "time": "2026-12-13T15:12:09+00:00",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss"
   },
   {
-   "title": "Tommy Robinson holds Christmas rally ahead of sentencing",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-13T00:58:50+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss"
-  },
-  {
-   "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+   "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-13T00:33:20+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-13T11:33:40+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-13T00:28:53+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss"
-  },
-  {
-   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "title": "Smoke rises from site of Serbia blast as cause remains unclear",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-13T00:13:23+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-13T10:38:08+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "500 applications and no luck: A top student's battle to find a job in China",
+   "title": "What we know about the deadly Serbia factory blast",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-12T22:59:55+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-13T06:34:05+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -161,69 +159,69 @@
   "since": "2026-12-12T22:00+04:00",
   "items": [
    {
-    "title": "Trump signs spending bill, averting last-minute government shutdown",
-    "source": "Al Jazeera",
+    "title": "Israelis rally to support new Eisenkot government",
+    "source": "CNN",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
-    "time": "2026-12-12T18:35:31+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3FremJmNzlYOWVfRHdEek54ejNUM3R0ZWpxaXBObHd1aFpjSGd6enRMa19UU2d0bHZfcTgwU3RlMmFSZG5fYkNMRVNOUVJ6M2QxVXo1S0ZORGwxcXJWTVN2TS1Yb2dWT1FVN01JWkI4a2gzVVEwSU1HVjZFaGpReFlVYzY0RDZKR3JCbURpcDUyTGpyNk1SV1piRGk1Zy1GYkk4?oc=5",
+    "time": "2026-12-13T00:28:53+00:00",
     "sources": [
      "Al Jazeera",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "A Lyon, David Lisnard dénonce \"la violence politique portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque",
+    "source": "franceinfo",
+    "lang": "fr",
+    "link": "https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-13T15:48:04+00:00",
+    "sources": [
+     "franceinfo"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Le père de Marion Wagon en appelle à Emmanuel Macron \"pour lui demander de débloquer la situation\"",
+    "source": "franceinfo",
+    "lang": "fr",
+    "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-pere-de-marion-wagon-en-appelle-a-emmanuel-macron-pour-lui-demander-de-debloquer-la-situation_8327703.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-13T13:14:33+00:00",
+    "sources": [
+     "franceinfo"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "symbol__ Stock Quote Price and Forecast",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SeUhDd1Z6N2pOX3RTR3V4QTVCdFZKUjNYY1pHWWh1R2h3WG1KUjhXY2JDcGVKdmZ6VzNxLVpRazJoRmY4dU1LZnA2NTA0UzA?oc=5",
+    "time": "2026-12-13T08:23:10+00:00",
+    "sources": [
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "What we know about the deadly Serbia factory blast",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-13T02:09:38+00:00",
+    "sources": [
      "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "\"Des débris sont tombés juste à côté de mon petit-fils\" : plusieurs morts après l’explosion d’une usine en Serbie",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/des-debris-sont-tombes-juste-a-cote-de-mon-petit-fils-plusieurs-morts-apres-l-explosion-d-une-usine-en-serbie_8327037.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-12T22:03:31+00:00",
-    "sources": [
-     "franceinfo"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
-    "time": "2026-12-12T20:55:33+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
-    "time": "2026-12-12T18:28:55+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Corteo della destra a Tel Aviv, trenta manifestanti arrestati",
+    "title": "Accoltellato a Milano, 21enne fermato per tentato omicidio",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/corteo-della-destra-a-tel-aviv-trenta-manifestanti-arrestati_91ccce51-e80a-4c9d-a9ae-f6410bca996a.html",
-    "time": "2026-12-13T00:50:40+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/accoltellato-a-milano-21enne-fermato-per-tentato-omicidio_d52f5476-b090-4fc7-bd06-e176fd8eae1a.html",
+    "time": "2026-12-13T16:02:00+00:00",
     "sources": [
      "ANSA"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-12T22:55:23+00:00",
-    "sources": [
-     "franceinfo"
     ],
     "breaking": false
    }
@@ -233,44 +231,33 @@
   "since": "2026-12-12T22:00+04:00",
   "items": [
    {
-    "title": "Trump signs spending bill, averting last-minute government shutdown",
-    "source": "Al Jazeera",
+    "title": "Israelis rally to support new Eisenkot government",
+    "source": "CNN",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
-    "time": "2026-12-12T18:35:31+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3FremJmNzlYOWVfRHdEek54ejNUM3R0ZWpxaXBObHd1aFpjSGd6enRMa19UU2d0bHZfcTgwU3RlMmFSZG5fYkNMRVNOUVJ6M2QxVXo1S0ZORGwxcXJWTVN2TS1Yb2dWT1FVN01JWkI4a2gzVVEwSU1HVjZFaGpReFlVYzY0RDZKR3JCbURpcDUyTGpyNk1SV1piRGk1Zy1GYkk4?oc=5",
+    "time": "2026-12-13T00:28:53+00:00",
     "sources": [
      "Al Jazeera",
-     "BBC News"
+     "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
-    "source": "Al Jazeera",
+    "title": "symbol__ Stock Quote Price and Forecast",
+    "source": "CNN",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
-    "time": "2026-12-12T20:55:33+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SeUhDd1Z6N2pOX3RTR3V4QTVCdFZKUjNYY1pHWWh1R2h3WG1KUjhXY2JDcGVKdmZ6VzNxLVpRazJoRmY4dU1LZnA2NTA0UzA?oc=5",
+    "time": "2026-12-13T08:23:10+00:00",
     "sources": [
-     "Al Jazeera"
+     "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
-    "time": "2026-12-12T18:28:55+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+    "title": "What we know about the deadly Serbia factory blast",
     "source": "BBC News",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-13T02:09:38+00:00",
     "sources": [
      "BBC News"
@@ -278,22 +265,33 @@
     "breaking": false
    },
    {
-    "title": "Nearly 1,000 Santas take over London streets for charity ride",
-    "source": "Al Jazeera",
+    "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+    "source": "BBC News",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
-    "time": "2026-12-13T01:44:50+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-13T00:33:20+00:00",
     "sources": [
-     "Al Jazeera"
+     "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+    "title": "Navigating Scandals and Elections: A Political Analysis",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHFCTzNFdGl3cU5VeUdva3YzR3Y4d2RQUkZlYkE4R2RfU2RPZ2V0VXNSeUk4bFBmUG14dXUySzlYSzlHd3I0bHNFRFhsUGNzRW8tVkR1a0JQYkNmeWd2SVBVWl9qZDdXUkladWZtdUZzY1N2YTEzdklTLURsbzVnZjM5b2hfYXRkVUVxY2p1eDVLdUJmQ1pOVDlUY1k?oc=5",
+    "time": "2026-12-13T15:50:51+00:00",
+    "sources": [
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
-    "time": "2026-12-13T01:18:16+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+    "time": "2026-12-13T15:35:31+00:00",
     "sources": [
      "Al Jazeera"
     ],
@@ -303,6 +301,608 @@
  },
  "breakingLog": [],
  "history": [
+  {
+   "title": "Accoltellato a Milano, 21enne fermato per tentato omicidio",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T16:02:00+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/accoltellato-a-milano-21enne-fermato-per-tentato-omicidio_d52f5476-b090-4fc7-bd06-e176fd8eae1a.html"
+  },
+  {
+   "title": "A Lyon, David Lisnard dénonce \"la violence politique portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T15:55:56+00:00",
+   "link": "https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Belgrado, 'rafforzata la sicurezza su impianti di interesse per la Difesa'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T15:52:20+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/belgrado-rafforzata-la-sicurezza-su-impianti-di-interesse-per-la-difesa_158a2bd0-6797-432b-b89f-f803e77af08f.html"
+  },
+  {
+   "title": "Navigating Scandals and Elections: A Political Analysis",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T15:50:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHFCTzNFdGl3cU5VeUdva3YzR3Y4d2RQUkZlYkE4R2RfU2RPZ2V0VXNSeUk4bFBmUG14dXUySzlYSzlHd3I0bHNFRFhsUGNzRW8tVkR1a0JQYkNmeWd2SVBVWl9qZDdXUkladWZtdUZzY1N2YTEzdklTLURsbzVnZjM5b2hfYXRkVUVxY2p1eDVLdUJmQ1pOVDlUY1k?oc=5"
+  },
+  {
+   "title": "Présidentielle 2027 : David Lisnard dénonce la \"maladie\" de \"l'étatisme\", lors de son premier grand meeting de campagne à Lyon",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T15:48:04+00:00",
+   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T15:46:34+00:00",
+   "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T15:35:31+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss"
+  },
+  {
+   "title": "Israel’s new foreign minister promises dramatic changes in first remarks",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T15:24:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnJkNlF0T3JRV3E4RDBUMUJRS2NkUlRIZzhualA5SVVhTEV1N2FtcFY3RkdWNGlsVlJmejdLX18zYWU0RjY2QXRVZWFPNXlRamRsMUFWUkh2TDIyRXhsVzNFeHkzVWJ1bkpLcVhuMDJ4S3EwcVE3MW05c3YtZFhjNg?oc=5"
+  },
+  {
+   "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T15:19:16+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FRVJIclhpX2htQmpzY1FYeWV3TXJLNUkybHFSOVQ5VVFpam1xLURDVktkc1pOWE9kVXkxd3V3eFR6RXdkcWk3YWJCLVBFMjNLQ2tRaTQ0aEpSME1YUzB6Uk52UWpITlhoTUp2ZFhJaVEyTWx2a0VMdkptcw?oc=5"
+  },
+  {
+   "title": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T15:17:24+00:00",
+   "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T15:12:09+00:00",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss"
+  },
+  {
+   "title": "Countdown per la rottamazione di multe e tasse comunali, alla cassa per l'Imu",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T14:55:23+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_df4aef78-5c16-4b16-a0f8-64885bc77395.html"
+  },
+  {
+   "title": "Le père de Marion Wagon en appelle à Emmanuel Macron \"pour lui demander de débloquer la situation\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T14:54:59+00:00",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-pere-de-marion-wagon-en-appelle-a-emmanuel-macron-pour-lui-demander-de-debloquer-la-situation_8327703.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T14:41:10+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss"
+  },
+  {
+   "title": "Von der Leyen a Eisenkot, 'pronti al reset delle relazioni Ue-Israele'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T14:32:50+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_3a52bbcb-cb84-47c6-8039-fb4aee6ece35.html"
+  },
+  {
+   "title": "Top Senate Democrat Kirsten Gillibrand doesn't rule out running for leader, is bullish on 60 seats",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T14:31:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVC1MdWwtSy1GSFpNaGp4RDRnUWJWRUtWY1Q5ZUpfWFNLdmZjNVptcVU2WFU1N3ZyemtGVXVLZ1prTUt0S3lfNVdvRHVUeUxhZVJKUEZRdDdDTmdxTW1JbmI4aWlSR2swd2d4QzRUQTRWVmo1bWR1eF84WVFlMmk5RmJnUFJ6NXRBWFhGNXJvWFdDM2taVVhNWGh4WkxHSXpVaXo3WnAyNlJfQlc2SlBWOGFpTmlRSkJGWFE3Q3RzZThqcmRZYm1wMnB1MXJjaFF2V3VJNGNuYmFaUQ?oc=5"
+  },
+  {
+   "title": "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T14:29:14+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Carmen, l'oiseau rebelle\", le film d'animation qui revisite avec éclat l'œuvre de Georges Bizet",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T14:24:18+00:00",
+   "link": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/carmen-l-oiseau-rebelle-le-film-d-animation-qui-revisite-avec-eclat-l-uvre-de-georges-bizet_8301114.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"L'intérêt de la coalition entre LFI et Les Écologistes, c'est que chacun apporte ce qu'il est\", souligne Éric Coquerel",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T14:21:38+00:00",
+   "link": "https://www.franceinfo.fr/elections/coalition-entre-lfi-et-les-ecologistes-l-interet-dans-une-telle-coalition-c-est-que-chacun-apporte-ce-qu-il-est-releve-le-depute-lfi-eric-coquerel_8327748.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "CNN’s Manu Raju goes inside Rep. Tim Burchett’s 15-minute Christmas party on Capitol Hill",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T14:19:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYXdXY0FtaVFPNW9jUGtYLThZMXlWa3VfUEZEeUF3X0l0c2FQVHFkNnNfNE5GT1pNVjBaQ3VxcjlfbDVIaHBVWDNXQkFMS0M0R25xbFZCX2ROZXRRc3ZHb09vYnpxU29nRVdDdGJQQ2F6VHQ4NzZvb194NEtOOHI4cFhNRnJIeTJLNFBydFlUT1NFTW9PM1gyS005VTY5NTlMNkZsSnJTQ29uMnVqTVE?oc=5"
+  },
+  {
+   "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T14:13:37+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
+  },
+  {
+   "title": "symbol__ Stock Quote Price and Forecast",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T14:12:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SeUhDd1Z6N2pOX3RTR3V4QTVCdFZKUjNYY1pHWWh1R2h3WG1KUjhXY2JDcGVKdmZ6VzNxLVpRazJoRmY4dU1LZnA2NTA0UzA?oc=5"
+  },
+  {
+   "title": "Why Japan’s male-only royal succession rules are sparking protests",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T14:12:06+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss"
+  },
+  {
+   "title": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T14:11:23+00:00",
+   "link": "https://www.franceinfo.fr/monde/israel/la-souffrance-humaine-n-est-pas-une-arme-en-israel-le-nouveau-chef-de-la-diplomatie-promet-de-changer-d-approche_8327712.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T14:10:35+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss"
+  },
+  {
+   "title": "Bosco Bakery: The daily bread that supports a Nigerian children’s centre",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T14:06:59+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/bosco-bakery-the-daily-bread-that-supports-a-nigerian-childrens-centre?traffic_source=rss"
+  },
+  {
+   "title": "Trump, Obama and the fight over racial segregation in US",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T14:06:03+00:00",
+   "link": "https://www.aljazeera.com/video/deja-vu-2/2026/12/13/trump-obama-and-the-fight-over-racial-segregation-in-us?traffic_source=rss"
+  },
+  {
+   "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T13:54:56+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss"
+  },
+  {
+   "title": "Residents remain in shock after Serbia’s Baric explosion",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T13:52:09+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss"
+  },
+  {
+   "title": "Jordan Firstman explains being a sperm donor for his sister’s wife was a ‘no-brainer’",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T13:50:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYXYyX1NXWlRtc3hLR1Zkd29wWUpwc0xabkJYbFhNdDVSQWRDTUgzTDllZE1JbkV6T1pWUm0zV09YUVJCS2pENGQ1VXN0ckFUdmJEdy1oR0dTRzdFaTlnaHpnNWZnNXdSTDdBQ0J4LVBndWhrM2Y2YmQwOEdER0EycGdEUWNvaFZQY2RqOW9KN3F2MWRZMTFGZWllLXh3Tm1SOTZoWEg2dk1CdGlPU1IxWkVtd1Zva0ZmQ2pkWjFRd1A?oc=5"
+  },
+  {
+   "title": "Malcolm X: Justice by any means",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T13:33:45+00:00",
+   "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss"
+  },
+  {
+   "title": "Guérir la drépanocytose avant la naissance, le pari ambitieux d'une équipe de chercheurs",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T13:30:01+00:00",
+   "link": "https://www.franceinfo.fr/sante/guerir-la-drepanocytose-avant-la-naissance-le-pari-ambitieux-d-une-equipe-de-chercheurs_8326686.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T13:21:36+00:00",
+   "link": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "En Israël, Gadi Eisenkot annonce qu'il approuvera lundi la création de la commission d'enquête sur le 7-Octobre",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T13:17:51+00:00",
+   "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-qu-il-approuvera-lundi-la-creation-de-la-commission-d-enquete-sur-le-7-octobre_8327700.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Le père de Marion Wagon, disparue en 1996, demande à Emmanuel Macron de publier un décret qui pourrait faire avancer l'enquête",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T13:14:33+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-en-1996-le-pere-de-la-disparue-demande-a-emmanuel-macron-de-publier-un-decret-qui-pourrait-faire-avancer-l-enquete_8327631.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Family of backcountry skier killed in California avalanche files lawsuit against guides",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T13:13:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95bDUzVThvVXBfRHVIRXBpdlVpVXB3VXBFT2hpdnpybTYtNkdITEYzOXZQWVF3MzYxdGNjUFZRVXUyekZCOTlzU3JpakFIZTUzX3MtZHVOaWVBaVdLc1RwLXFiVXF3VW9GMkhQLVc0MFZyZk1Gd2haQWdPSnNZaG8?oc=5"
+  },
+  {
+   "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T13:04:15+00:00",
+   "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss"
+  },
+  {
+   "title": "Le Mont-Saint-Michel change officiellement de gouvernance",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T13:01:13+00:00",
+   "link": "https://www.franceinfo.fr/culture/patrimoine/le-mont-saint-michel-change-officiellement-de-gouvernance_8327679.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "‘Every state’s on the table’: Kirsten Gillibrand on 2028 strategy, Schumer’s retirement and AOC",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T13:00:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMDFnX3FiaHhjRkVrcHNzTUFGRlVIRVNtZlY0aXFVRXNCUjI3N01iQzNoUk04ZjN4MFpNTVdEZ2FyTTFIUm0yRkE3cW9Ka2MtNFVRNk9TS2NpSHhkcXJSSGNyMF92SllmSHk3WFprcklkSkJHVnlJa3pSS2dCZ1ZLdVgtaUR6VWlVdnY0OEdnTGhpQQ?oc=5"
+  },
+  {
+   "title": "Pope Leo names his first batch of cardinals, including Archbishop of New York",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T12:55:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ubXg5LTZhX2hjTmZqNE1WdGg0Q3FFOV95ejY3UldMZWY4a1NqWFJLYUxDRERpNzB5a3czZ3lCQWhrbWJyakVDdGkwdndxcWFfb0RXb2Y2QlhvbjNlUHU0RFQ1dXNLUnRTUzBFOG5sWlBqdEUz?oc=5"
+  },
+  {
+   "title": "NY Sen. Gillibrand weighs in on AOC’s Senate run",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T12:54:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM0RVZVN2bEUzWWNsVlBQd2RmMTdOUVBGUThHZmRMd0JtVHRuWHM5cG5uTnpIU3FEWF81ZENTWG4tZnU5UXhRZ2s1ODBoWUNVcVh4OUpBeHNNbE9RQnVSYXc0OExibnNETUVoSjJYM3Rncl9mcjM0TWd3WGUxMTJkLUNKS19FbFI4NE1hRnE0TTlUTWN4VHpvekw3YXJHdmE2VWo1UlRyUQ?oc=5"
+  },
+  {
+   "title": "How war is reshaping business, trade and the economy in Sudan",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T12:37:55+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss"
+  },
+  {
+   "title": "Serbia mourns as factory explosions death toll rises to 13",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T12:25:50+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss"
+  },
+  {
+   "title": "\"Un moment unique\" : le musée d'Orsay a fêté ses 40 ans avec une soirée signée Thomas Jolly",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T12:25:27+00:00",
+   "link": "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/un-moment-unique-le-musee-d-orsay-a-fete-ses-40-ans-avec-une-soiree-signee-thomas-joly_8327571.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T12:25:07+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss"
+  },
+  {
+   "title": "Nigerian presidential candidate survives assassination attempt, party says",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T12:12:04+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss"
+  },
+  {
+   "title": "How AI deepfakes are being used against Arab women",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T12:04:01+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss"
+  },
+  {
+   "title": "Lapid, ristabiliamo la nostra presenza diplomatica in Spagna e Irlanda",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T12:00:52+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/lapid-ristabiliamo-la-nostra-presenza-diplomatica-in-spagna-e-irlanda_86f5b1ea-59f3-4f8e-a6ec-37d4510c994f.html"
+  },
+  {
+   "title": "Il Papa, nel concistoro del 22 febbraio nominerò 7 nuovi cardinali",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T12:00:36+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_00b379d9-aeaa-4abd-8602-c60eb6a3fa73.html"
+  },
+  {
+   "title": "16enne ucciso a Milano, David Gatti deve restare in carcere",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T11:57:28+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/16enne-ucciso-a-milano-david-gatti-deve-restare-in-carcere_e79c3584-5256-4066-b3e9-993806d71dca.html"
+  },
+  {
+   "title": "Lapid definisce 'tragedia umana' la sorte dei palestinesi di Gaza",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T11:52:48+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/lapid-definisce-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_01c6e514-bf75-46a0-a447-0927745cfc62.html"
+  },
+  {
+   "title": "L'Etat va accorder un prêt de quatre millions d'euros à l'entreprise Duralex",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T11:42:03+00:00",
+   "link": "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "India, Canada announce trade deal: How do they each gain?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T11:34:20+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss"
+  },
+  {
+   "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T11:33:40+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Maccio Capatonda, \"io il primo a usare i trailer, ma ora torno all'umano\"",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T11:32:44+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/maccio-capatonda-io-il-primo-a-usare-i-trailer-ma-ora-torno-allumano_4b9099dd-e545-4af2-a80e-81620ccaf66c.html"
+  },
+  {
+   "title": "Christmas means splurging for some families. For this one, it means hanging lights to make ends meet",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T11:01:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDJmVHhlWHg1bEljRU9memdvdkttcUpMWGVmbEcwVGZuemxIUXFETzJsS3pUSzd5SGc1eXRfNUdNcTZrVHdhYUE3ZURnV0ZSaGE0TmY3d1R1MFpQYW9GRkQ2QlZKRF9XY05xbllmMDdsTUN3VjhZMktuQVZxZk1VaDJyVUJQMHhkZ0VJdw?oc=5"
+  },
+  {
+   "title": "Trump prepares to play G20 host as multiple shadows loom over the summit",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T11:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tellfWUJ1NTFVSEpTUm5aeEMxcTIwS2hIeV9yWkNpbVhudi1HdFppdWFreDJLWWpER0x5NVhoeHhaRG55dm5zR2VCNVlFMWV4SmRlR0ZWYlYzX1BnaEFYZmRUOU9EWExXY1lsQ1RGVXgxTjJtMG1F?oc=5"
+  },
+  {
+   "title": "He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T11:00:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41b0hPU2FpX3dVb0lpYmd6ZkR1Z0F4WHN0WEZ5ZGRpYndTTVEzaHNqU0pGRFN5ZWpTb3VaYnlKTVhHVUxVbmNQT05OV0VaYUlnVU5RNkp6OEpRbVpyNDdYeGRyU2toMmF5ZUVHVDFqdU9qZnI4Qm9nbWRLRmc?oc=5"
+  },
+  {
+   "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T10:53:09+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss"
+  },
+  {
+   "title": "Eisenkot, domani il governo approverà la commissione d'inchiesta sul 7 ottobre",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-13T10:51:52+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/eisenkot-domani-il-governo-approvera-la-commissione-dinchiesta-sul-7-ottobre_e39c23e2-5ff0-4327-a4a4-0baf4a1c1fae.html"
+  },
+  {
+   "title": "Une association de journalistes appelle Gadi Eisenkot à autoriser la presse à accéder à la bande de Gaza",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T10:51:23+00:00",
+   "link": "https://www.franceinfo.fr/monde/palestine/gaza/une-association-de-journalistes-appelle-gadi-eisenkot-a-autoriser-la-presse-a-acceder-a-gaza_8327544.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-13T10:42:33+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss"
+  },
+  {
+   "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T10:38:08+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T10:33:24+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Chaque jour qui passe\" rend la primaire de la droite et du centre \"moins probable\", estime David Lisnard",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T10:15:02+00:00",
+   "link": "https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Departing Congress after 40 years, Pelosi says she chooses to ‘just ignore’ Trump antics",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T10:00:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0lYZ1pyVkJtb1hOejNNdzA4ZUNid0NUS1ZTRjBsM1czTnBBVGRYVHNhdko3UW9mbHp1a0ptT2d6Y3ExQU5laGUxVUhSb1dJNmJCbUxhTVFweW9QaGhuUkotUzVpcnlYd25OeE9IY2xGRXlpVlpKN01qcU1xMUpBOG5udE0?oc=5"
+  },
+  {
+   "title": "GOP Sen. Tom Cotton breaks from Trump — and Vance — on key issues as he mulls 2028 bid",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T10:00:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ELU42TzVHZDB4RVpiVGZ5R2dMeXc1eGVSRXpoMmdmNDhQc2ZnZjJBRTR6dlk3QnVnSnJ3cUktNU1DRUdJeVRHXzEtb3FiTHRRNUtGWWxmcDIxNXpBcHlrc0ZPcld3WUJ4UnJkX0RSLVNhS0dCc3hwU3Zhak4zb2c?oc=5"
+  },
+  {
+   "title": "Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T09:57:00+00:00",
+   "link": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why Are So Many Public Schools Closing?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T09:34:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFh1RUlmOUczS2hSTnJiakJCWlNJMnBnT0M0Z1JHY0g3ZHozaUZGWjdWcEF4MWhxdjhwdVlPMmFOejhrRU1MR0dDdUpqcUNGTFVkbTBrTGVxN0xTeWZ0Z0ZTdU5HMEYwWDdHNWFlRmp6bjBCTndtSTNfZ2JlVmQ1dzlLdnd6VmphcTI2c0RPdWFpUTNMc1A3bQ?oc=5"
+  },
+  {
+   "title": "Deportees from the US find themselves stateless in Laos",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T09:03:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSUZLbEpIQ1NiamZKVGM3NVhKYnMteHBVeVJvX0NFZFhNcGdVODU5OV9VQVFXTFBobXJreVNwUmZyTzZadF9wYUxhQzdGekRoR250cE1jbnJYT2o2dnVQY09Qems1Y0NQQXVvZi0ybEgtSDh1T2drLWlHWkRSOUl4Q3JmY3JCRC1vWjN3NWhwUWFLUTA0aGh0R0RZOGYxVk1WTnVndGxfVm14QTA?oc=5"
+  },
+  {
+   "title": "Deported to a country many of their parents fled, stateless returnees are finding community",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T09:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVAwYThiMHIyaFFSUkcwMkJ4Z2YxbEJmT1Uxbk0tRTRGQ3Noanc4X2FHOHdWX291a01nQ0lFYUlyQWdTM3Y0ZmZaR0pZTzhTVm12R0xkeDNtWFhWTmFFNXNaUEpIYjhzYUM3M0J5eUE0NkJWUnNFT1JFd1lhb1R2V3NDRHA4STZMQy1F?oc=5"
+  },
+  {
+   "title": "What’s behind the Union Jack beanie craze?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T09:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LdF96WXRlbDJaa1dVaktDVzlmSEU4SHAwRF9VQW9TOXp1cVAtZEVsdVhaMUlyakRmdGJLaUNPXzE3SFhnVGpwc1NXNzhVVlR3b0NnTF9tUlpZdi1GWXJjUDFvSHRTS195aUQ3Qll6Q0xTUkJGQVE?oc=5"
+  },
+  {
+   "title": "Tensions are flaring over an isolated patch of Russian territory in eastern Europe. Here’s why",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T09:00:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzIzd0w5UUNMdzA3VWljZmt6V3ItempHQ0szSUNVRlRvOW5HYU52VlZvY1ZuU29JSzFDeGJlSmVZdHFyWjYxNkdoUUpINUw3TmxZN3hWWnQ1bVNxb2k2Y2NxTHIxcV93M0stRHVtb0NhNW1ibXFleV93dXU3amFDODNR?oc=5"
+  },
+  {
+   "title": "Pour décarboner son réseau de chaleur, la Finlande mise sur les SMR, ces petits réacteurs nucléaires que la France veut également développer",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T08:47:13+00:00",
+   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/pour-decarboner-son-reseau-de-chaleur-la-finlande-mise-sur-les-smr-et-inspire-la-filiere-nucleaire-francaise_8294690.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Wikipédia propose l'opération \"Noël sans IA\", un calendrier de l'avent pour lutter contre ses articles alimentés par l'intelligence artificielle",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T08:46:15+00:00",
+   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/wikipedia-propose-l-operation-noel-sans-ia-un-calendrier-de-l-avent-pour-lutter-contre-ses-articles-alimentes-par-l-intelligence-artificielle_8325939.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Si le budget n'est pas attribué, je n'ai pas les 400 000 heures de rattrapage\", prévient le ministre de l'Éducation nationale après trois mois de mobilisation des lycéens",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T08:40:28+00:00",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/si-le-budget-n-est-pas-attribue-je-n-ai-pas-les-400-000-heures-de-rattrapage-previent-le-ministre-de-l-education-nationale-apres-trois-mois-de-mobilisation-des-lyceens_8185382.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "AOMC Stock Quote Price and Forecast",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T08:23:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9USkw2ak4zX0JDRHNXaW85Y0taLXlpWFhEbHNrUkN1VTBfUjJLbnYtUkNKekw1OWFPMzR2X0dzWmZxMHB6Q1JDS290c3RWMlJK?oc=5"
+  },
+  {
+   "title": "What we know about the deadly Serbia factory blast",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T06:34:05+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Faites-vous partie des 2,3 millions de foyers qui toucheront la prime de Noël à partir de mardi ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T06:01:49+00:00",
+   "link": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-13T06:01:24+00:00",
+   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Cyberattacks are ravaging the world. And AI is just getting started",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T05:50:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5"
+  },
+  {
+   "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T04:13:21+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T03:36:30+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Israelis rally to support new Eisenkot government",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T03:23:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3FremJmNzlYOWVfRHdEek54ejNUM3R0ZWpxaXBObHd1aFpjSGd6enRMa19UU2d0bHZfcTgwU3RlMmFSZG5fYkNMRVNOUVJ6M2QxVXo1S0ZORGwxcXJWTVN2TS1Yb2dWT1FVN01JWkI4a2gzVVEwSU1HVjZFaGpReFlVYzY0RDZKR3JCbURpcDUyTGpyNk1SV1piRGk1Zy1GYkk4?oc=5"
+  },
+  {
+   "title": "Escaped tiger recaptured alive in India after a week on loose",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T02:25:54+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"Hate crime against the human race\": NY lawmaker's emotional response to fatal beating of Chef Jacky Liang",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T02:20:37+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRVo1bHU2RWk4dU9LWnJsUF96eW0tSXY3ZDVvUnJjT3RXak02ejBFcHp0VUFVWVZUWVo5OXpyczN1N3Q0ekplQzUzc3Z1Z3NMUjljTlZ5c0lUQ0M1MU9Yd2RrSlZLelUxc2JWWTYtbVVPd1BIZVh2QWVLVzgwWVV0QVBRMFpaS2xiUVlGNUc2VmxaWnVfSmM0Y2s4X3BFaE95Zi12OW81SWdTVzY2MnNhZ3BQYlpDTVZuYzZJZTE3WnFiTFBlb1lhbWViNWp0Y1NoWWgwN3MzejI2dw?oc=5"
+  },
   {
    "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
    "source": "BBC News",
@@ -325,6 +925,13 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
   },
   {
+   "title": "Jeremiah Smith awarded 2026 Heisman Trophy after record-breaking season for Ohio State",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T01:04:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSjloSmlpV2tvc1V0TDhxZnFPb3J6UFNZX25LWUt0S0Zfb3FhSDF6VXhULXI2VTROZWYybW1sLW1RVzNrWm8xU0lsdTdCUnZjdmJUX3R4Y05xY1hIQWQxelV1cmV2OHJHdWs3bHUyQ2V0UG05ejVsMEUyNTZvdlJnMG01b3VpRnY1?oc=5"
+  },
+  {
    "title": "Tommy Robinson holds Christmas rally ahead of sentencing",
    "source": "Al Jazeera",
    "lang": "en",
@@ -339,11 +946,25 @@
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/corteo-della-destra-a-tel-aviv-trenta-manifestanti-arrestati_91ccce51-e80a-4c9d-a9ae-f6410bca996a.html"
   },
   {
+   "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T00:33:20+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
    "source": "BBC News",
    "lang": "en",
    "time": "2026-12-13T00:33:20+00:00",
    "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Vance declares ‘era of globalism is over’ ahead of G20 summit",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-13T00:32:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS01CY1IxeVp6Z1pIc0Z6d1BBcHRnU1ZBUFZZamotQlhnSWUzX3RkTVNCRlJoWGR2TjBYZ2tyUnczSktKckw0MEtpcV9seDcwalhSZTh2UkpkcUQ1Q3R1b2NRcEVuY0RrcU93TW9qRE5FWXd5bXVCOW9ienp1Q0JTREtCWUd2bVRXMkQwaFlXOEg3a3FoZWhVNVVPMmI0eUFo?oc=5"
   },
   {
    "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
@@ -353,6 +974,13 @@
    "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss"
   },
   {
+   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-13T00:27:57+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
    "source": "BBC News",
    "lang": "en",
@@ -360,431 +988,11 @@
    "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-   "source": "Al Jazeera",
+   "title": "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs",
+   "source": "CNN",
    "lang": "en",
-   "time": "2026-12-13T00:00:00+00:00",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
-  },
-  {
-   "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T23:54:21+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss"
-  },
-  {
-   "title": "Trump condemns Milwaukee mosque shooting",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T23:35:36+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss"
-  },
-  {
-   "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T23:06:57+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss"
-  },
-  {
-   "title": "500 applications and no luck: A top student's battle to find a job in China",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T22:59:55+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Tens of thousands rally against far-right AfD across Germany",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T22:55:58+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
-  },
-  {
-   "title": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T22:55:23+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"Des débris sont tombés juste à côté de mon petit-fils\" : plusieurs morts après l’explosion d’une usine en Serbie",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T22:54:37+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/des-debris-sont-tombes-juste-a-cote-de-mon-petit-fils-plusieurs-morts-apres-l-explosion-d-une-usine-en-serbie_8327037.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trump firma la legge contro lo shutdowm governativo",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T22:07:10+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/trump-firma-la-legge-contro-lo-shutdowm-governativo_2db4b8a2-83ee-469f-b92f-b95bd5b2fcc4.html"
-  },
-  {
-   "title": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T22:05:29+00:00",
-   "link": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T22:03:31+00:00",
-   "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Media, 'Putin assente al G20 di Miami per i timori di un incontro con Zelensky'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T21:58:26+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/media-putin-assente-al-g20-di-miami-per-i-timori-di-un-incontro-con-zelensky_dbe0b922-467d-4505-85f6-19b35cdb1236.html"
-  },
-  {
-   "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T21:41:21+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss"
-  },
-  {
-   "title": "Belgrade rallies to help victims of deadly factory explosions",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T21:38:38+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss"
-  },
-  {
-   "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T21:35:21+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
-  },
-  {
-   "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T21:24:37+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
-  },
-  {
-   "title": "La piste raciste non retenue après la mort de Valentin à Nîmes, la victime déjà connue de la justice",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T21:16:10+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/la-piste-raciste-non-retenue-apres-la-mort-de-valentin-a-nimes-la-victime-deja-connue-de-la-justice_8326788.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Italian police fire water cannon as clashes erupt at Rome protest",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T20:55:33+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss"
-  },
-  {
-   "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T20:51:05+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss"
-  },
-  {
-   "title": "Díaz-Canel Bermúdez, 'la massima priorità di Cuba oggi è la difesa'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T20:44:11+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/diaz-canel-bermudez-la-massima-priorita-di-cuba-oggi-e-la-difesa_0bf3c81e-f3b9-4df2-95ab-f45e10b2a732.html"
-  },
-  {
-   "title": "Gérard Filoche, figure du PS puis de la gauche de la gauche, est mort à l'âge de 80 ans",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T20:30:13+00:00",
-   "link": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T20:28:26+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss"
-  },
-  {
-   "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T20:08:25+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss"
-  },
-  {
-   "title": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T19:49:38+00:00",
-   "link": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Paris protesters demand French news channel CNews be taken off air",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T19:40:31+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss"
-  },
-  {
-   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T19:36:43+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Syrian activist returns to Sednaya prison where he was detained",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T19:33:11+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss"
-  },
-  {
-   "title": "Who should be responsible for ISIL-linked detainees?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T19:31:28+00:00",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss"
-  },
-  {
-   "title": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T19:28:04+00:00",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "En Israël, le nouveau ministre de la Défense veut \"renforcer la coopération\" avec les Etats-Unis",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T19:24:03+00:00",
-   "link": "https://www.franceinfo.fr/monde/israel/en-israel-le-nouveau-ministre-de-la-defense-veut-renforcer-la-cooperation-avec-les-etats-unis_8326992.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trump signs spending bill, averting last-minute government shutdown",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T19:21:06+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
-  },
-  {
-   "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T19:16:45+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss"
-  },
-  {
-   "title": "Si ferma tavolo del centrosinistra su nodo Kiev. Pd, impossibile andare avanti",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T19:13:51+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/si-ferma-tavolo-del-centrosinistra-su-nodo-kiev.-pd-impossibile-andare-avanti_4d19fce9-a3f5-4ae1-be61-571d67151e4f.html"
-  },
-  {
-   "title": "Belgium's prime minister resigns after failed budget negotiations",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T19:03:04+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T18:54:21+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Due raduni organizzati a Tel Aviv, uno a favore di Eisenkot, l'altro per Netanyahu",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T18:51:47+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/due-raduni-organizzati-a-tel-aviv-uno-a-favore-di-eisenkot-laltro-per_8c5d8b0f-24c2-4c4a-b51a-fa5f3555c70f.html"
-  },
-  {
-   "title": "Les pilotes d'Air France lèvent leur préavis de grève de Noël après l'abandon de la fiscalisation des indemnités de fin de carrière",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T18:47:43+00:00",
-   "link": "https://www.franceinfo.fr/france/14-juillet/les-pilotes-d-air-france-levent-leur-preavis-de-greve-de-noel-apres-l-abandon-de-la-fiscalisation-des-indemnites-de-fin-de-carriere_8326998.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T18:35:31+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "L'Etat relève le quota de loups qu'il sera possible d'abattre en 2026",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T18:34:03+00:00",
-   "link": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/l-etat-releve-le-quota-de-loups-qu-il-sera-possible-d-abattre-en-2026_8326962.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-12T18:28:55+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss"
-  },
-  {
-   "title": "Trump, 'vedrò Meloni al G20 in un bilaterale'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T18:21:07+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/trump-vedro-meloni-al-g20-in-un-bilaterale_4f299012-fa29-46f7-95f7-f989f75c82bd.html"
-  },
-  {
-   "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T18:06:31+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T17:59:21+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "La loi introduisant la \"réparation résiliente\" après une catastrophe naturelle a été promulguée",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T17:56:03+00:00",
-   "link": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Frank Matano, intelligenza artificiale? Non ne ho paura, sono apocalottimista",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T17:37:24+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/frank-matano-intelligenza-artificiale-non-ne-ho-paura-sono-apocalottimista_feda62dd-2e98-429a-ad39-2d9b301765c5.html"
-  },
-  {
-   "title": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T17:31:43+00:00",
-   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Colloquio telefonico tra il Papa e la presidente del Messico",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T17:22:08+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/colloquio-telefonico-tra-il-papa-e-la-presidente-del-messico_0ccd620b-c9e1-4b46-91bb-3111eaf75083.html"
-  },
-  {
-   "title": "Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T17:04:38+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Supermercati Gs, sciopero a Natale il 23 dicembre. Azienda chiude anche il 24",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-12T16:54:08+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/supermercati-gs-sciopero-a-natale-il-23-dicembre.-azienda-chiude-anche-il-24_004dd076-9bbf-4b9b-94f2-cf8b7eae2da8.html"
-  },
-  {
-   "title": "\"Ça peut donner une forme de mauvaise conscience\" : le résultat du vote des Ecologistes sur l'alliance avec Jean-Luc Mélenchon attendu dimanche matin, en pleine nouvelle polémique visant LFI",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T16:41:57+00:00",
-   "link": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"Sans école, sans travail, la jeunesse se soulève\" : en Turquie, des milliers de personnes manifestent contre la pauvreté et pour la démocratie",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T16:22:47+00:00",
-   "link": "https://www.franceinfo.fr/monde/turquie/sans-ecole-sans-travail-la-jeunesse-se-souleve-en-turquie-des-milliers-de-personnes-manifestent-contre-la-pauvrete-et-pour-la-democratie_8326821.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "A son arrivée à Mayotte, Marine Le Pen accueillie à la fois par des soutiens et des opposants",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T16:07:38+00:00",
-   "link": "https://la1ere.franceinfo.fr/mayotte/entre-le-racisme-et-l-espoir-pour-mayotte-des-comites-d-accueil-de-soutiens-et-d-opposants-pour-l-arrivee-de-marine-le-pen-a-mayotte-1766741.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Les réformes du DPE auront permis de faire sortir 1,15 million de logements de la catégorie des passoires thermiques d'ici 2027",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T15:16:13+00:00",
-   "link": "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-reformes-du-dpe-auront-permis-de-faire-sortir-1-15-million-de-logements-de-la-categorie-passoires-thermiques-d-ici-2027_8326707.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"La Bola Negra\" : les réalisateurs de \"La Mesias\" signent un film profond et spectaculaire sur la guerre d'Espagne et la condition homosexuelle à travers trois générations",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T14:30:49+00:00",
-   "link": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/la-bola-negra-les-realisateurs-de-la-mesias-signent-un-film-profond-et-spectaculaire-sur-la-guerre-d-espagne-et-la-condition-homosexuelle-a-travers-trois-generations_8314014.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T14:21:38+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T13:56:31+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T13:49:05+00:00",
-   "link": "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T12:44:39+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T11:33:13+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-12T11:14:55+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Explosions dans une usine en Serbie : \"Nous n'excluons pas la possibilité d'un sabotage\", assure le ministre de la Défense sortant",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-12T10:26:47+00:00",
-   "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]"
+   "time": "2026-12-13T00:08:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTJUaVBZUUptRzFkaHViMEdKQ29YWmlmLUl4RUgzcmZZa1ZzM2VOazZjcGRSYktVSG5GNGxOeE41RUdoOHVweExnM3FMbUtuSUliejZQdUlhaXgybzczV2JCVXpnT21WUmhjM3VFS2RyUlY0QlMtakRpQWI1S3VtRjczMHNLVnRyQ1VxcENXbDV1S1Ey?oc=5"
   }
  ]
 }
