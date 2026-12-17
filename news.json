@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-17T07:08:42+00:00",
+ "updated": "2026-12-17T14:16:22+00:00",
  "items": [
   {
-   "title": "Hommage à Ginette Kolinka : \"Le RN lui vole cet adieu à la nation\", un des petits-fils n'assistera pas à la cérémonie",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-17T07:01:12+00:00",
-   "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-n-assistera-pas-a-la-ceremonie_8333055.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Asian stock markets climb amid renewed faith in AI boom",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-17T06:40:48+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss"
-  },
-  {
-   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-17T06:10:50+00:00",
+   "time": "2026-12-17T14:05:07+00:00",
    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Daniel Duggan: Former Marine accused of training Chinese military pilots has been extradited to the US",
+   "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T14:00:16+00:00",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
+  },
+  {
+   "title": "Mobilisation du 19 décembre : le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T13:55:15+00:00",
+   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-parcours-entre-republique-et-nation-interdit-a-paris-par-la-prefecture-de-police-un-rassemblement-statique-propose-sur-le-cours-de-vincennes_8333619.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Trump Issues Eleventh-Hour Veto on Epstein Records Bill",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-17T05:26:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDJEYlpDNXZLNlYtRzlRVktDYWNYSHpINEJNR0F5LUVTUUhfVEp6c1F0V3drZlZJVm1rTmdiV3FZRHZYMEhfbXctS1VTRzVaQ0xsWHF1LXVJb1lXVFV0Vm83bVd2YU45d1IzNXpEamFtWjBkajBPYkxJZjRIOWdrZnpOWS1wZ0cxS0ZjRWdkMlhuWExhX21vQVBURFRua09iV2c?oc=5"
+   "time": "2026-12-17T13:25:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWlacVJlc243WUFobTdJeU05Nk5lQnJqcy0yNFdlQXlORWFmNUVkZ0hEUUtHaVVsNU5PUHNsZmoweWlrMEFyWUZxeHN2NEl3ME8xam00dU1HNnVYSkxiNVNoVGV4VGR4OXlWaFA0NU8tVXNRejVJOThia0RWaFZsNXhSN2NhdXNsS041akx6R2J3Z0E?oc=5"
   }
  ],
  "breaking": {
-  "title": "Trump, 'legge sul caso Epstein incostituzionale, danneggerebbe le vittime'",
-  "source": "ANSA",
-  "lang": "it",
-  "time": "2026-12-17T07:06:40+00:00",
-  "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/trump-legge-sul-caso-epstein-incostituzionale-danneggerebbe-le-vittime_43edf7b9-e49d-410f-8649-0f3ff6352eeb.html",
-  "reason": "3 outlets",
-  "id": "caso-danneggerebbe-epstein-incostituzionale-legge-trump-vittime"
+  "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
+  "source": "Al Jazeera",
+  "lang": "en",
+  "time": "2026-12-17T14:00:16+00:00",
+  "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+  "reason": "flagged",
+  "id": "bills-congress-epstein-repeated-trump-vetoes-vote-vows"
  },
  "live": {
   "en": {
@@ -54,66 +54,89 @@
   }
  },
  "errors": [],
- "alerted": [],
+ "alerted": [
+  {
+   "id": "bills-congress-epstein-repeated-trump-vetoes-vote-vows",
+   "words": [
+    "bills",
+    "congress",
+    "epstein",
+    "repeated",
+    "trump",
+    "vetoes",
+    "vote",
+    "vows"
+   ],
+   "at": "2026-12-17T14:16:22+00:00"
+  }
+ ],
  "phone": [
   {
-   "title": "Asian stock markets climb amid renewed faith in AI boom",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-17T06:40:48+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss"
-  },
-  {
-   "title": "Tunisia is in revolt again, but this time it is different",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-17T06:25:33+00:00",
-   "link": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss"
-  },
-  {
-   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-17T06:10:50+00:00",
+   "time": "2026-12-17T14:05:07+00:00",
    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Daniel Duggan: Former Marine accused of training Chinese military pilots has been extradited to the US",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-17T05:26:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDJEYlpDNXZLNlYtRzlRVktDYWNYSHpINEJNR0F5LUVTUUhfVEp6c1F0V3drZlZJVm1rTmdiV3FZRHZYMEhfbXctS1VTRzVaQ0xsWHF1LXVJb1lXVFV0Vm83bVd2YU45d1IzNXpEamFtWjBkajBPYkxJZjRIOWdrZnpOWS1wZ0cxS0ZjRWdkMlhuWExhX21vQVBURFRua09iV2c?oc=5"
-  },
-  {
-   "title": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-17T05:01:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWURMNnJPUGY5aW1COUtpb1BfQmtYalp6WFNXb0hKbTRybW1pdTRrdWNzOWFnUG9SMUhLb3U0X0JUakZFM01VNHI5UDBrMDdUV2I0QkZReGJweFE2ZUYxb1BNNF8wTEJnLVdMOTBqVUpEUHUySGc2dXphVHJaSnMzbnNRNzdJdW9wWk9aQjdna3hRWHFXRzVnSjZoMzNxOVByN3c?oc=5"
-  },
-  {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-17T04:43:02+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-17T14:03:48+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Corruption, AI and the Russia-Ukraine war: These are the takeaways from the G20 summit",
+   "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T14:00:16+00:00",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
+  },
+  {
+   "title": "Trump Issues Eleventh-Hour Veto on Epstein Records Bill",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-17T04:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYTBvblNOLVhiT3BKNF9Tc2FDd1BlRlUtWnNQRGFMVml0UFdLV3FWMm9MQnVQU0h3OElVbC1hNER0aWtySW9vQUF4UEpWMWtIX1JDQ1FXMTVKdWcyUEkwalI2YmhwMmZaTGJEOEJjMnRLanNjZnBwMFk5OXFLS24xRVF5cGs?oc=5"
+   "time": "2026-12-17T13:25:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWlacVJlc243WUFobTdJeU05Nk5lQnJqcy0yNFdlQXlORWFmNUVkZ0hEUUtHaVVsNU5PUHNsZmoweWlrMEFyWUZxeHN2NEl3ME8xam00dU1HNnVYSkxiNVNoVGV4VGR4OXlWaFA0NU8tVXNRejVJOThia0RWaFZsNXhSN2NhdXNsS041akx6R2J3Z0E?oc=5"
   },
   {
-   "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T13:20:28+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
+  },
+  {
+   "title": "Teacher fined for taping children's mouths in Swedish preschool class",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-17T02:00:49+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-17T12:55:51+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Mamdani sidesteps 2028 question after El-Sayed meeting",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T12:50:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHFZRFppRloySXFjanFUVHdFNnZUMF90TEJXdnpWaVEzd1NoTU5BUmxlV3UyTlFoS29RVVc3bnFGaTlyelJZVmFEY2U3RjA3NFBqSUJxcWdjV213NGxPWW5uWWVJb0dvbFI2dHA0Z2xRVDh1WHF5aDh6VGk2VXE2ZHlNMmZRUFhCdE1sZHpKM29zeVVJ?oc=5"
+  },
+  {
+   "title": "Britain’s prime minister unveils plan to replace centuries-old House of Lords with elected senate",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T12:23:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0MxdFZtUUdVOW02SDdScUFHa0lUT3N0RHhZN2dmNUlLRVZtbjVocG5uM0UxejdfQ2E4UjZ2bTJsN0dxMDZUWENvMGxoZnNTQ05ZQjFlNVhhM1VxY2Y1VXpHbEhaV0ZQelpvYmdzWURzaEQ5a0tnTlB1MWwyS2d2bFB3TQ?oc=5"
   }
  ],
  "podcasts": [
+  {
+   "show": "Briefing Room",
+   "title": "White House War Plans Leaked: Invasion of Cuba by Christmas?",
+   "time": "2026-12-17T14:00:00+00:00",
+   "audio": "https://traffic.megaphone.fm/APO9039879632.mp3",
+   "dur": 2277,
+   "link": "https://podcasters.spotify.com/pod/show/john-kiriakou-admin6/episodes/White-House-War-Plans-Leaked-Invasion-of-Cuba-by-Christmas---Episode-47-e3ue4g4"
+  },
   {
    "show": "Briefing Room",
    "title": "MAJOR LEAK: Trump’s Plans to Invade Cuba Over Christmas",
@@ -153,19 +176,24 @@
    "audio": "https://sphinx.acast.com/p/open/s/68e695c6d798804c9e4bbd13/e/6b15e27f74e9ebcc86afd503/media.mp3",
    "dur": 2987,
    "link": "https://shows.acast.com/john-kiriakous-dead-drop/episodes/s3e12-an-enemy-within-the-deadly-broach"
-  },
-  {
-   "show": "Briefing Room",
-   "title": "I Believe the CIA Was Involved in JFK's Assassination – New CIA Report",
-   "time": "2026-12-03T14:00:00+00:00",
-   "audio": "https://traffic.megaphone.fm/APO4329787798.mp3",
-   "dur": 3268,
-   "link": "https://podcasters.spotify.com/pod/show/john-kiriakou-admin6/episodes/I-Believe-the-CIA-Was-Involved-in-JFKs-Assassination--New-CIA-Report--Episode-43-e3teo27"
   }
  ],
  "overnight": {
   "since": "2026-12-16T22:00+04:00",
   "items": [
+   {
+    "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T03:21:09+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": true
+   },
    {
     "title": "Trump, 'legge sul caso Epstein incostituzionale, danneggerebbe le vittime'",
     "source": "ANSA",
@@ -178,11 +206,11 @@
     "breaking": true
    },
    {
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
     "source": "BBC News",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T18:46:44+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-16T23:58:38+00:00",
     "sources": [
      "Al Jazeera",
      "BBC News",
@@ -191,11 +219,11 @@
     "breaking": false
    },
    {
-    "title": "Supreme Court takes up Trump’s appeal of E. Jean Carroll Verdict",
-    "source": "CNN",
+    "title": "Former fighter pilot extradited from Australia to face charges in US",
+    "source": "BBC News",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkZnd0TEctUkw0Z3djN2swU3JaTVFLWjF2RHZvTDVKS0pKc285STJROXBDU0o1MmxiLU1NNFNzUmRXYy0wVWs2bjdzcjhnQVQwNDAwUE1CbDZaX2xqR0ltbTg1dk52ejVDcU9sNnNjZVNHaGxwTHJWbw?oc=5",
-    "time": "2026-12-16T20:59:38+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T04:47:38+00:00",
     "sources": [
      "Al Jazeera",
      "BBC News",
@@ -204,34 +232,22 @@
     "breaking": false
    },
    {
-    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T18:22:32+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Hommage à Ginette Kolinka : \"Le RN lui vole cet adieu à la nation\", un des petits-fils n'assistera pas à la cérémonie",
+    "title": "\"Une voix contre l'oubli et le silence\" : revivez l'hommage national à Ginette Kolinka, présidé par Emmanuel Macron",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-n-assistera-pas-a-la-ceremonie_8333055.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-16T19:28:29+00:00",
+    "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-17T05:04:03+00:00",
     "sources": [
      "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "\"Même les élèves perturbateurs restaient scotchés\" : avant l'hommage national à Ginette Kolinka, des professeurs se souviennent de ses interventions en classe",
+    "title": "Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/meme-les-eleves-perturbateurs-restaient-scotches-avant-l-hommage-national-a-ginette-kolinka-des-professeurs-se-souviennent-de-ses-interventions-en-classe_8330115.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-16T20:56:23+00:00",
+    "link": "https://www.franceinfo.fr/sciences/espace/guerre-en-ukraine-concurrence-de-starlink-on-vous-explique-pourquoi-les-satellites-d-eutelsat-sont-presentes-comme-strategiques-pour-la-souverainete-europeenne_8332350.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-17T10:26:59+00:00",
     "sources": [
      "franceinfo"
     ],
@@ -243,37 +259,50 @@
   "since": "2026-12-16T22:00+04:00",
   "items": [
    {
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
     "source": "BBC News",
     "lang": "en",
     "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T18:46:44+00:00",
+    "time": "2026-12-17T03:21:09+00:00",
     "sources": [
      "Al Jazeera",
      "BBC News",
      "CNN"
     ],
-    "breaking": false
+    "breaking": true
    },
    {
-    "title": "Supreme Court takes up Trump’s appeal of E. Jean Carroll Verdict",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkZnd0TEctUkw0Z3djN2swU3JaTVFLWjF2RHZvTDVKS0pKc285STJROXBDU0o1MmxiLU1NNFNzUmRXYy0wVWs2bjdzcjhnQVQwNDAwUE1CbDZaX2xqR0ltbTg1dk52ejVDcU9sNnNjZVNHaGxwTHJWbw?oc=5",
-    "time": "2026-12-16T20:59:38+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
     "source": "BBC News",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T18:22:32+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-16T23:58:38+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Former fighter pilot extradited from Australia to face charges in US",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T04:47:38+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+    "time": "2026-12-17T03:35:09+00:00",
     "sources": [
      "Al Jazeera",
      "BBC News"
@@ -281,37 +310,26 @@
     "breaking": false
    },
    {
-    "title": "Daniel Duggan: Former Marine accused of training Chinese military pilots has been extradited to the US",
-    "source": "CNN",
+    "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDJEYlpDNXZLNlYtRzlRVktDYWNYSHpINEJNR0F5LUVTUUhfVEp6c1F0V3drZlZJVm1rTmdiV3FZRHZYMEhfbXctS1VTRzVaQ0xsWHF1LXVJb1lXVFV0Vm83bVd2YU45d1IzNXpEamFtWjBkajBPYkxJZjRIOWdrZnpOWS1wZ0cxS0ZjRWdkMlhuWExhX21vQVBURFRua09iV2c?oc=5",
-    "time": "2026-12-17T04:47:38+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+    "time": "2026-12-17T00:21:08+00:00",
     "sources": [
      "Al Jazeera",
-     "CNN"
+     "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+    "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
-    "time": "2026-12-16T21:40:50+00:00",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+    "time": "2026-12-16T23:21:47+00:00",
     "sources": [
      "Al Jazeera",
      "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
-    "time": "2026-12-17T01:02:48+00:00",
-    "sources": [
-     "Al Jazeera"
     ],
     "breaking": false
    }
@@ -327,9 +345,607 @@
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/trump-legge-sul-caso-epstein-incostituzionale-danneggerebbe-le-vittime_43edf7b9-e49d-410f-8649-0f3ff6352eeb.html",
    "reason": "3 outlets",
    "seen": "2026-12-17T07:08:42+00:00"
+  },
+  {
+   "id": "bills-congress-epstein-repeated-trump-vetoes-vote-vows",
+   "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T14:00:16+00:00",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+   "reason": "flagged",
+   "seen": "2026-12-17T14:16:22+00:00"
   }
  ],
  "history": [
+  {
+   "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T14:05:07+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T14:03:48+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T14:00:16+00:00",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
+  },
+  {
+   "title": "Mobilisation du 19 décembre : le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T13:55:15+00:00",
+   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-parcours-entre-republique-et-nation-interdit-a-paris-par-la-prefecture-de-police-un-rassemblement-statique-propose-sur-le-cours-de-vincennes_8333619.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Il gas naturale sale supera i 69 euro sulla piazza Ttf di Amsterdam",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-17T13:53:33+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/il-gas-naturale-sale-supera-i-69-euro-sulla-piazza-ttf-di-amsterdam_c01c9439-193e-4c16-9200-31084dd51d04.html"
+  },
+  {
+   "title": "François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T13:49:44+00:00",
+   "link": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Garde à vue levée pour le maire de Noisy-le-Sec, qui avait nommé une place du nom d'un militant propalestinien",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T13:48:02+00:00",
+   "link": "https://www.franceinfo.fr/societe/justice/le-maire-de-noisy-le-sec-en-garde-a-vue-pour-apologie-du-terrorisme-apres-avoir-nomme-une-place-du-nom-d-un-militant-propalestinien_8333577.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"C'est une victoire pour la société et pour la République\" : la fin du \"devoir conjugal\" définitivement votée par le Parlement",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T13:34:15+00:00",
+   "link": "https://www.franceinfo.fr/societe/harcelement-sexuel/c-est-une-victoire-pour-la-societe-et-pour-la-republique-le-devoir-conjugal-va-disparaitre-du-code-civil_8332392.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Rapina in gioielleria in centro a Milano, bottino un milione di euro",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-17T13:32:00+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/rapina-in-gioielleria-in-centro-a-milano-bottino-un-milione-di-euro_47109887-ce98-4921-b2ec-28f75f233190.html"
+  },
+  {
+   "title": "Fiom, 'Stellantis apra gli stabilimenti italiani a nuovi costruttori esteri'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-17T13:26:14+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/fiom-stellantis-apra-gli-stabilimenti-italiani-a-nuovi-costruttori-esteri_f91741e3-29d5-4722-9198-c60805112a9a.html"
+  },
+  {
+   "title": "Trump Issues Eleventh-Hour Veto on Epstein Records Bill",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T13:25:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWlacVJlc243WUFobTdJeU05Nk5lQnJqcy0yNFdlQXlORWFmNUVkZ0hEUUtHaVVsNU5PUHNsZmoweWlrMEFyWUZxeHN2NEl3ME8xam00dU1HNnVYSkxiNVNoVGV4VGR4OXlWaFA0NU8tVXNRejVJOThia0RWaFZsNXhSN2NhdXNsS041akx6R2J3Z0E?oc=5"
+  },
+  {
+   "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T13:20:28+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
+  },
+  {
+   "title": "La Bce alza i tassi di un quarto di punto al 2,75%",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-17T13:16:39+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_69dba9ed-ad74-401d-a046-8637d114c4f4.html"
+  },
+  {
+   "title": "Teheran, tra fine marzo e fine settembre Pil in calo del 10,8%",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-17T13:09:25+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/teheran-tra-fine-marzo-e-fine-settembre-pil-in-calo-del-108_f1131e83-0094-40c5-9205-a18d8fc88cb1.html"
+  },
+  {
+   "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T13:07:40+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss"
+  },
+  {
+   "title": "A Model Predator",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T13:00:00+00:00",
+   "link": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss"
+  },
+  {
+   "title": "Présidentielle 2027 : le parti L'Après fondé par d'anciens insoumis se rallie à la candidature de Jean-Luc Mélenchon",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T12:56:48+00:00",
+   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T12:55:51+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Mamdani sidesteps 2028 question after El-Sayed meeting",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T12:50:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHFZRFppRloySXFjanFUVHdFNnZUMF90TEJXdnpWaVEzd1NoTU5BUmxlV3UyTlFoS29RVVc3bnFGaTlyelJZVmFEY2U3RjA3NFBqSUJxcWdjV213NGxPWW5uWWVJb0dvbFI2dHA0Z2xRVDh1WHF5aDh6VGk2VXE2ZHlNMmZRUFhCdE1sZHpKM29zeVVJ?oc=5"
+  },
+  {
+   "title": "Il cardinale Pizzaballa è a Gaza",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-17T12:49:08+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_7efbbf18-e550-4da2-a535-b57a09163fa9.html"
+  },
+  {
+   "title": "Burnham promette di abolire la Camera dei Lord, al suo posto un Senato elettivo",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-17T12:38:14+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/burnham-promette-di-abolire-la-camera-dei-lord-al-suo-posto-un-senato-elettivo_5844e47e-35df-43b9-9e9c-afa392e9a0b6.html"
+  },
+  {
+   "title": "\"Une voix contre l'oubli et le silence\" : revivez l'hommage national à Ginette Kolinka, présidé par Emmanuel Macron",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T12:35:30+00:00",
+   "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Cinq séquences marquantes de la cérémonie d'hommage national à Ginette Kolinka, l'une des dernières survivantes de la Shoah",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T12:34:36+00:00",
+   "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/videos-cinq-sequences-marquantes-de-la-ceremonie-d-hommage-national-a-ginette-kolinka-l-une-des-dernieres-survivantes-de-la-shoah_8333208.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T12:30:24+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
+  },
+  {
+   "title": "Une meilleure coordination, plus de moyens... Après l'affaire Lyhanna, le Sénat formule plusieurs recommandations concernant la politique pénale",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T12:27:40+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/disparition-de-lyhanna-dans-le-gers/meilleure-coordination-plus-de-moyens-apres-l-affaire-lyhanna-le-senat-formule-plusieurs-recommandations-concernant-la-politique-penale_8333307.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "‘Streets on fire’: Political violence grips Israel for another night",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T12:27:16+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss"
+  },
+  {
+   "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T12:25:37+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss"
+  },
+  {
+   "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T12:23:30+00:00",
+   "link": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss"
+  },
+  {
+   "title": "Britain’s prime minister unveils plan to replace centuries-old House of Lords with elected senate",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T12:23:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0MxdFZtUUdVOW02SDdScUFHa0lUT3N0RHhZN2dmNUlLRVZtbjVocG5uM0UxejdfQ2E4UjZ2bTJsN0dxMDZUWENvMGxoZnNTQ05ZQjFlNVhhM1VxY2Y1VXpHbEhaV0ZQelpvYmdzWURzaEQ5a0tnTlB1MWwyS2d2bFB3TQ?oc=5"
+  },
+  {
+   "title": "Britain to replace House of Lords with an elected senate, prime minister says",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T12:23:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVTZZMXpaSlpmelB1aGN6RVpUMVgxSEZjdDBvTzVOT2FwbU1CYW52LVh6bTRQX013clFNWEI5dkE4U0JfN184NWFDZXNmMm5uZ2s4RDA2LVg4NVB5czh5bFRhOG1HNmhISjdhNTU1R2NvZzR1eEtTOW8xdThtSkdXTlJYZDdxOGdMT1VSZWN1ZjdtallFUnZ1OGhDWERJMWJtQVZpWlNsM1pwdFlDMG9raGpXVnZDd2g4WnY0NGVHU204cXc1UmotMFE5VHJYQWRKOVpKN0VwNFR0a21NQkhUeDREZ0lDSW01RmUxNXdDQ0pWV0pmYzZvNg?oc=5"
+  },
+  {
+   "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T12:20:40+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss"
+  },
+  {
+   "title": "Les quatorze immanquables BD et romans graphiques 2026 pour bien buller pendant les vacances d'hiver",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T12:00:10+00:00",
+   "link": "https://www.franceinfo.fr/culture/bd/les-quatorze-immanquables-bd-et-romans-graphiques-2026-pour-bien-buller-pendant-les-vacances-d-hiver_8323539.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T11:56:50+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
+  },
+  {
+   "title": "Toulouse dépasse Lyon et devient officiellement la troisième ville de France, selon l'Insee",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T11:46:48+00:00",
+   "link": "https://www.franceinfo.fr/france/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france-selon-l-insee_8333484.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T11:44:57+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss"
+  },
+  {
+   "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T11:42:25+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss"
+  },
+  {
+   "title": "Le parquet européen perquisitionne le siège du parti d'extrême droite Vox, en pleines négociations pour former un gouvernement en Espagne",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T11:40:14+00:00",
+   "link": "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Europe slaps TikTok with record $2 billion fine over addictive design",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T11:36:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkJzUURUVF91bHBHOFlKcWtYM1U3Q200UldaNDA5dmlfWUdIMFFuUjhFSlVjcENnVHo0ZHVtVlVCSHNsdF9uYkxCM24wVkRvUEtZeExzcjVScGp1Snc1SDRYc1EwZTNEdnp2UkR2LXI5ajE1VE1RUklPYTkyY2s3NHhEbw?oc=5"
+  },
+  {
+   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T11:22:57+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T11:20:14+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Why are we so obsessed with electrolytes?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T11:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEZ5dGZJaFJvSUNqZk9oNW1wSm5mUXhlRnNsbGpzc2lkeEt3Y25pbnlEajJrZXRwcjR2T19kcXdjNU5aZzJhUTZRcHBZQXNsMjRmazlFdVYzV1JkX3k1SnBWa2M5UkIwd2FnN183cnlKLXJ6RFYxN0s2ZDNLWnBsNG5IckFWUFYwemNyZFBvQXFRUW42ZjVxZ0xNTlJic1p5c3V0dFJydlA?oc=5"
+  },
+  {
+   "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T10:59:20+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T10:58:14+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T10:58:02+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
+  },
+  {
+   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T10:55:00+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"On ne peut qu'être inquiet\" : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T10:49:44+00:00",
+   "link": "https://www.franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T10:49:08+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss"
+  },
+  {
+   "title": "Le Parlement argentin suspend les primaires pour la présidentielle de 2027, permettant à Javier Milei de se présenter directement à sa réélection",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T10:43:00+00:00",
+   "link": "https://www.franceinfo.fr/monde/argentine/l-argentine-suspend-les-primaires-pour-la-presidentielle-de-2027-comme-voulu-par-javier-milei_8332914.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T10:41:29+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss"
+  },
+  {
+   "title": "Le plongeur de la Marine nationale recherché après un accident lors d'un entraînement a été retrouvé mort au large de Bonifacio",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T10:39:27+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/le-plongeur-de-la-marine-nationale-recherche-apres-un-accident-lors-d-un-entrainement-retrouve-mort-au-large-de-bonifacio_8333394.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T10:30:43+00:00",
+   "link": "https://www.franceinfo.fr/sciences/espace/guerre-en-ukraine-concurrence-de-starlink-on-vous-explique-pourquoi-les-satellites-d-eutelsat-sont-presentes-comme-strategiques-pour-la-souverainete-europeenne_8332350.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T10:26:59+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Avant-première de la série \"Harry Potter\" à Londres : en grande pompe, mais sans les fans",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T10:23:13+00:00",
+   "link": "https://www.franceinfo.fr/culture/series/avant-premiere-mondiale-d-harry-potter-a-londres-en-grande-pompe-mais-sans-les-fans_8333154.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T10:22:54+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss"
+  },
+  {
+   "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T10:20:52+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
+  },
+  {
+   "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T10:20:38+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss"
+  },
+  {
+   "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T10:12:48+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T10:10:11+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss"
+  },
+  {
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T10:07:29+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
+  },
+  {
+   "title": "Avec la Côte d'Opale et les pavés au programme, le Tour de France femmes 2028 débutera dans les Hauts-de-France",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T10:05:12+00:00",
+   "link": "https://www.franceinfo.fr/tour-de-france/femmes/avec-la-cote-d-opale-et-les-paves-au-programme-le-tour-de-france-femmes-2028-debutera-dans-les-hauts-de-france_8332248.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "La guerre au Moyen-Orient porte la consommation de charbon à un nouveau sommet en 2026",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T10:01:39+00:00",
+   "link": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/la-guerre-au-moyen-orient-porte-la-consommation-de-charbon-a-un-nouveau-sommet-en-2026_8333100.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T10:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdMRUNMOHEzZ0M5bHZDNTIwdVF6eF9laV9ISzdBc1dBRmdyZ1YtMXNzd0V4UmdfekVlOHVPT2k0c0NBc1hUck51d1VBN0JhdnVFZXpyUnBNaXlXTTdZelBoNjJPMXMxQUotMU5ZUVhzWVlEMjA5RUZsVG5CWnRxdkVB?oc=5"
+  },
+  {
+   "title": "Deux des quatre policiers municipaux impliqués dans l'affaire de la vidéo raciste à Carcassonne ont été radiés",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T09:48:26+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/police/deux-des-quatre-policiers-impliques-dans-l-affaire-de-la-video-raciste-a-carcassonne-radies_8333226.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "CNN 5 Things",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T09:43:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VKNkpxM3l6TWNSZXFobXlsRVR3bzRXUFVJXzBmZ3ltSk1rR0tJWW5WU0o2bm0wUmpwb2JrRjFBU1JRMk4zaFhPVktqUVF1TUxtRUFHR1V3T1pTVVljU29FVXpmNHU0Yzg4aVZCTzJFYm0zREZ1b1NuVTZpSjdqV3RNR0V5cEQySzIza2lvbG9iWmJlM1FxcQ?oc=5"
+  },
+  {
+   "title": "Mauvaise surprise pour les salariés en situation de licenciement ou de rupture conventionnelle : le gouvernement veut instaurer une taxe sur les indemnités... et la rendre rétroactive",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T09:38:46+00:00",
+   "link": "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Philippines votes to impeach Vice President Sara Duterte",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T09:35:43+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss"
+  },
+  {
+   "title": "Nigeria hit by nationwide blackout after power grid collapse",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T09:33:39+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Speaker Mike Johnson on Trump’s veto of the Epstein files bill",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T09:24:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUlFWZXJUZURRVkJDUzNlWnhNanB0ZzZ6OUFpUU9xZE84V1VLR0tubmRyMWdkSm9DcWRrLWhDLV9EX0ZuQld5eEJ2UUNzaWRsMjhETnRKVVI1WFdwYUh0WDQ3eHlWSnVNWUJjR2FIeHh2U0Y3dG9SVUFVQzhGMHozR0tmTVV4NGZhb05KNDcwVTRaSzVMTUJLaFMtbGh6dXA5UHRjNW13?oc=5"
+  },
+  {
+   "title": "Trump vetoes Epstein files bill: What happens next?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T09:22:55+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss"
+  },
+  {
+   "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T09:22:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
+  },
+  {
+   "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-17T09:20:46+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss"
+  },
+  {
+   "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T09:20:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2FJaVlEUUw4dVh6dXpUNGJKcVlhZnJveUo3V2NSNzdvZEk3Y2E3V3dVdDZ3bDNVMnRNYW91Si12MlZqNGo0VWZNNUlJOEYzemdPRXdLLTEya2s2WjJVUWNMVHZMaFF0d3pEZDlRTUVrXy1GNGhQOGZaamtxekV1VUVZb3dzQQ?oc=5"
+  },
+  {
+   "title": "Les commerçants se préparent avant une journée à \"haut risque\", selon le ministère de l'Intérieur",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T09:17:13+00:00",
+   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-les-commercants-se-preparent-avant-une-journee-a-haut-risque-selon-le-ministere-de-l-interieur_8333199.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why did Luanda Bay turn turquoise? An Angolan environmentalist searches for answers",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T09:13:16+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHNLTW83cUpzSzEzb3ljN0VadENTUTNpMnNZZjJTdjg4WUt4QklGcFlVM25vUl9DeEpZbFgxV0E5UVFIbEZMczJSbzR3UlRodll1TUdKYWd3UC12YXMxNFBXLUJDTVFSS1N2aFdpYjBOYWVfZVFYOUtiVXlBT1dZOFJndGk1RklkOTFSTHQwMmpFcDRvTlRVRUJ1WWI?oc=5"
+  },
+  {
+   "title": "\"Même les élèves perturbateurs restaient scotchés\" : avant l'hommage national à Ginette Kolinka, des professeurs se souviennent de ses interventions en classe",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T09:10:31+00:00",
+   "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/meme-les-eleves-perturbateurs-restaient-scotches-avant-l-hommage-national-a-ginette-kolinka-des-professeurs-se-souviennent-de-ses-interventions-en-classe_8330115.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Richard Glossip spent nearly 30 years on death row. Prosecutors want him back in prison",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T09:00:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tVHZubC0zcDU3VlVyY2pBbnJFNWtfZ0JzbElBdEcxOUN5ZzZWMnBHTXV0OGdHRU9mMjFNVnBselNsZ2VZZmhkckpidEE0SjVFanhYV0pRRGViX0dSdXc?oc=5"
+  },
+  {
+   "title": "Man’s headless body found on rural road in 1970 posed a mystery for decades. Now his 86-year-old widow faces a murder charge",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T09:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT2lxT2g5VVktMklTdE9RSU1SUG5BNm5QNV9oVVlFemotS09hdGVBeFoyQWkyZUI0eEk5dGpiS0ljVnY3SWI4U3RlX3FUdGZpN3lkLUxlSWgzN2xVa0U4NFRzSzFBanp3YWdCNG1ndWwybW0tdHlNaXQ4WjRVVGRrSFNpZU0xWnkyNXJfdHBlZU0xYnQ0Q185NFpmNkQ3TDFZdjBoT1FPR0QwWVR2VjZMazNpSHBjaC1HMmJybGV5R0ljTTZUVUxndXp5REhRSmphd3h6ZHdPbTA2dU1taG5uQnc3dE5qZmhfSFE?oc=5"
+  },
+  {
+   "title": "Patrick Stewart’s turn as Professor X was one of a kind",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T09:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3ZiX1dKYzVRM0lpMXFONjJNcXlwLVQzd09sRlBJNVRnRzVaREgzVXhBMnRJZ0NKLThJUlJqOGdraEJ0ZnFxckN1WXdQTUZQRGROdEEzUWlyalNqR1R6Rmh4YlRINVlGMFFCNGEtOGpUcTJ3U3JNenQ5U01kUm5wdk9rR3hZdnlKeVVMcGJRcEhyWFZJ?oc=5"
+  },
+  {
+   "title": "La plateforme Parcoursup dévoile sa carte des formations, alors que le mouvement lycéen se poursuit",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-17T08:58:48+00:00",
+   "link": "https://www.franceinfo.fr/societe/education/parcoursup/parcoursup/la-plateforme-parcoursup-devoile-sa-carte-des-formations-alors-que-le-mouvement-lyceen-se-poursuit_8333079.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Could Congress override Trump's Epstein files veto?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T08:43:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUcwbUdseWQ0M1k5ak5zVzU4R294SzNpNlV2XzJ5Vm94V2h5UFJHYVlsRm95TXJUeWs5SU5wMFRFZGF2Y3RULWRqQ0RZbHRTUnN3SzBIZXBaYW9hTk53YXRDMURIME5vS3RneEh1b1BmVkpJV09vSV9QYTRKeHdBTjVRT1QzNkd2QWVYTHFfUDhpR0NQUjlRVkJxQ1lZc2I1Tmc?oc=5"
+  },
+  {
+   "title": "CNN Politics",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T08:20:24+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zeElFYk1mLVp3TmVUNTY3SjE2SVBaMjZyWGN4OFJFZUVCOXRQODF4UVMwaUwycmh1TVR4OTlWVWdYN3Z6VkpNZ1hnQzBKeWpqbHVPdFVHNXZXX1hCYkE?oc=5"
+  },
+  {
+   "title": "Jakarta is turning 500. Its spirit of collaboration is stronger than ever",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T07:59:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHNQVGdFNm9hazh4UDN3Rzg3RWJVSnItOUVvQU1xRVdBamM1bmlCZXo4VllVbmhvRF9WczYwaldJc2Y5cjRmS0VxWlJETUZVbkFOd1VNa3VZYmtzOXE5VmFla2lFc2ZlRUIwOHczVkJiSXJsVW4yUmlZY3FxNGl1R0l0YkxCbzFwbU0tMGQ5VQ?oc=5"
+  },
+  {
+   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T07:52:54+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Trump vetoes new Epstein files bill ahead of midnight deadline",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T07:24:58+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlJFTjlJdGdZNHU4TlRrdHRscmJaa2FPT0NmMnNKYlZiU3ZkSXlHNTMteV9acURkZGRnWlpCb3dvS19FcTRNSmZfNjdrY0RPT3RPZjBnVVZ3Zk00Mng5blk3Zm90aHBkUThnUXR4Q1liVUxtMllxUWIyN2pKamFRU1Z0UG1nWjItb2pRVjJkclVKS21hRG8yQ1h3YWYzTU0?oc=5"
+  },
   {
    "title": "Trump, 'legge sul caso Epstein incostituzionale, danneggerebbe le vittime'",
    "source": "ANSA",
@@ -415,6 +1031,13 @@
    "link": "https://www.franceinfo.fr/environnement/biodiversite/animaux/les-deux-derniers-pandas-heberges-en-france-ont-quitte-leur-zoo-pour-rejoindre-la-chine_8332908.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T06:22:05+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "\"Les gendarmes ont découvert 869 kg de coquilles Saint-Jacques en surplus\" : dans les coulisses du marché noir de \"l'or blanc\"",
    "source": "franceinfo",
    "lang": "fr",
@@ -434,6 +1057,13 @@
    "lang": "fr",
    "time": "2026-12-17T06:09:33+00:00",
    "link": "https://www.franceinfo.fr/societe/72-des-francais-adherent-a-au-moins-une-theorie-complotiste-selon-l-enquete-de-la-fondation-jean-jaures-et-conspiracy-watch_8332992.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Former fighter pilot extradited from Australia to face charges in US",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T06:05:08+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "\"C'est une victoire pour la société et pour la République\" : le \"devoir conjugal\" va disparaître du Code civil",
@@ -476,13 +1106,6 @@
    "lang": "en",
    "time": "2026-12-17T05:40:54+00:00",
    "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss"
-  },
-  {
-   "title": "\"Même les élèves perturbateurs restaient scotchés\" : avant l'hommage national à Ginette Kolinka, des professeurs se souviennent de ses interventions en classe",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-17T05:38:24+00:00",
-   "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/meme-les-eleves-perturbateurs-restaient-scotches-avant-l-hommage-national-a-ginette-kolinka-des-professeurs-se-souviennent-de-ses-interventions-en-classe_8330115.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Pourquoi il vaut mieux se méfier des idées de cadeaux de Noël proposées par l'intelligence artificielle",
@@ -541,11 +1164,25 @@
    "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/on-est-devenus-agents-de-securite-au-lycee-voillaume-d-aulnay-sous-bois-un-quotidien-rythme-par-les-tirs-de-mortiers-et-les-fermetures_8330127.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "Falling ceiling panel interrupts G20 summit",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T05:03:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFdPQlEwV3EyVEVMWlh6TW5hT055c24tM0w2LVZPV1NINDBzM3lZRGV3WV9NdVBaaFh1U0cxMWdDSXdMVDFkWjhBRlZwTzEwcF9ibE9CY1lUZHdOV0RESFhyXzNnWkVYeVFtMWlfUUlEWTZEZTBMMXQzQUgzZjBNWEwzSGxRVDZUSWVDb1FuQy1PQ3pjX3hFa0MxU3ZfOXZNQ1VwRg?oc=5"
+  },
+  {
    "title": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?",
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-17T05:01:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWURMNnJPUGY5aW1COUtpb1BfQmtYalp6WFNXb0hKbTRybW1pdTRrdWNzOWFnUG9SMUhLb3U0X0JUakZFM01VNHI5UDBrMDdUV2I0QkZReGJweFE2ZUYxb1BNNF8wTEJnLVdMOTBqVUpEUHUySGc2dXphVHJaSnMzbnNRNzdJdW9wWk9aQjdna3hRWHFXRzVnSjZoMzNxOVByN3c?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdTFlQTVhRU5ubUVXTDg5U1BCUkpyZGpycHFVTWpiQTYwSVBKcWJtUjJ1dk1jaDREak9hajhKekV4OXVXc2NnYldhQUVDeG1vZWZscFhDTGJ6S0xLN3haVlVxMXJ3WjBOU0xjRDVKTHFXUm4xS0R3alpvM1RXR2xGTzduWVBvUENQTm1nTW92UElOTGI3YmJqSEVPcnk?oc=5"
+  },
+  {
+   "title": "‘$1.7 million on a single phone call’: Inside the global scam call empire in Ukraine",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T05:01:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMTlfbEJvOHVuSTdvMmNfMS1IdDVtX213bnJBUVZ1UUo2OXRrcFRXR1dHbGRlc3VPY2NmZVZBRlRXa0o3Tkc2SFo0bVZlTTgzVXVlQXFmbWRxLWdSSktybThBdzJNLVVwTjZhdUx5b3VvcXlGUWp4SDlRQQ?oc=5"
   },
   {
    "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
@@ -604,6 +1241,13 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss"
   },
   {
+   "title": "Behind the G20: Trump's Diplomacy and the Democratic Response",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T03:32:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWlua3hFcmFLSXRldnZ0MlZSMDhGTFpCN0FJeGNSVFdDdHlPSm13cTFFblR5ZC1Cck9aajZxTGFqdWhOT0JCUHR6MUhlb1ZnYzBFUE4xVG1BQ1l3TkY4bE9odTY0VU5YbmZwVjlDZlhYLTlpaDNTbWxvTEVSdUlZNXNLOVE4T25hbzlIbjlDdDQwUEE?oc=5"
+  },
+  {
    "title": "Trump strongly considers a veto of Epstein files bill, sources say",
    "source": "CNN",
    "lang": "en",
@@ -660,6 +1304,13 @@
    "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss"
   },
   {
+   "title": "Controversial US military sale to Libya proposed",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T01:57:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGlFWUZMcXc4cV9pV1NQaUJBd2d6NngwLWtqUG8tOW9EUDJ6T2RhWHBWTlRiZTZxSWF5czBJVkxMY2RzZk9VdklrVGt2VnUzX2xoYVZTZGhYY2IxS0hGTDhhZEMwOVVJMnVqOW9qUzcwdUhtZTFENnUxWF9QeEVNTkZPNmR3RnU3N3FnZHc4UEI0dlJLVVVvMXZValg4NXBuZDJYX0ZObnFWUHRXUDhj?oc=5"
+  },
+  {
    "title": "Two catchy songs, one familiar tune and a $10m dispute",
    "source": "BBC News",
    "lang": "en",
@@ -686,6 +1337,13 @@
    "lang": "en",
    "time": "2026-12-17T01:42:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KYlBIMGsxd1VFbWhvXzhKVEFSUmNjc29EQ0g5Ty1UVlNQRVhHcWc2a3dRc2JrV1ROVTNiZEw0NGxiRS1DTDVvYmE5X201eDZuZi12SWFxbURvc0FQenNTbGl5Z080SGJw?oc=5"
+  },
+  {
+   "title": "Huang Admitted to More Affairs With Foreign Nationals",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-17T01:40:30+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTFJVWxhZGpoQ01DNEd3eTV1bkx0NUtRS3R6SDU3WkN3N21nb0FoYks2RHludDhPdHdoYXp4RDhCbzZ5VHBsS0NzRTNmcktXTlZaaFlfSjlmelVMd0lCV0dsakFzdTNOaW14by00VVZZb1RMaXhsNFE2a3BndndpN3dlSHVoOVZVXy1lZGVGMUl1b3B5clIyRG9IR1dqdmVMWmhnLW0xUTRIdw?oc=5"
   },
   {
    "title": "National Park Service will now allow guns in visitor centers, other public building areas",
@@ -784,6 +1442,13 @@
    "lang": "en",
    "time": "2026-12-17T00:21:08+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss"
+  },
+  {
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-17T00:18:13+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "L'addio di Sanchez al Consiglio europeo, applausi e foto ricordo per il leader",
@@ -952,762 +1617,6 @@
    "lang": "fr",
    "time": "2026-12-16T22:18:35+00:00",
    "link": "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Latvian security guard jailed for spying for Russia",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T22:15:30+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "L'application Linxo du Crédit Agricole a été victime d'un vol de données, environ 400 000 personnes \"potentiellement concernées\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T22:11:12+00:00",
-   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-application-linxo-du-credit-agricole-a-ete-victime-d-un-vol-de-donnees-environ-400-000-personnes-potentiellement-concernees_8332578.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"Peut-être que cette interview va sauver des vies\", réagit l'avocat des victimes dans l'accident de la route impliquant Pierre Palmade, après la prise de parole de l'ex-humoriste",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T21:59:28+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/pierre-palmade/peut-etre-que-cette-interview-va-sauver-des-vies-reagit-l-avocat-des-victimes-dans-l-accident-de-la-route-impliquant-pierre-palmade-apres-la-prise-de-parole-de-l-ex-humoriste_8332611.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "I leader Ue nominano de Cos prossimo presidente della Bce",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T21:55:13+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/i-leader-ue-nominano-de-cos-prossimo-presidente-della-bce_7060fd79-3ea3-48e8-b846-7b6b0d4572cf.html"
-  },
-  {
-   "title": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T21:52:36+00:00",
-   "link": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T21:50:42+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Google agrees to $1bn settlement over AI use in schools",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T21:48:39+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
-  },
-  {
-   "title": "List of Nvidia’s Investigations Keeps Growing",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T21:43:16+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1hOLXFnQk9ybnIyWWMweWJCYldOS2VaVVBCcTBzOXpRUGtpczlNeTRTTXVpdElaSUhkb0otd1pOSUI1eFZKUnhac0k1emxQOE55QXpWMXRlUk02bVdKWnpFay1idTlRc3JHMVBGenRNQ0FkcXdIUjMzNnRVZVZYUnliZE5WTGdtRGJHUXdpakhnaXM?oc=5"
-  },
-  {
-   "title": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T21:40:50+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKVkJ4SEszYTFrVnRWMHNMNUgyc0ZlZjNlQ1VwSUhLN2tSd05UUmVGd2hLQUJOX3gyMjZpNWw3dVQ5VEFONF9kaV85a1hPMXk0aDM1QkFQX2NVaDM2OXNaQk1VTnNxZDluMHJVQ2JwYjN2dEc4bHpvNEIyTTZCZw?oc=5"
-  },
-  {
-   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T21:30:21+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T21:22:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5"
-  },
-  {
-   "title": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T21:22:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5"
-  },
-  {
-   "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T21:19:43+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T21:04:10+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss"
-  },
-  {
-   "title": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T21:01:50+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5"
-  },
-  {
-   "title": "19 editor- and expert-recommended small life upgrades to make your 2027 easier",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T21:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFdPaU1nb1pES29lWm9LTUR1RlVGTW1zSUszZE9Wb25rYzlzSEpWcm1RYnFNT2ttM19hU2xFZzJEQzA0RXNEVXNhUVFaTWpnV2RyV0xBZlREdmVmSF9fVjBWLVdfNEw3YXJudkZQNVJOXzV0OW1vaFlTdjAyYjNsYmk2Y3hnLVk?oc=5"
-  },
-  {
-   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T20:59:38+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"
-  },
-  {
-   "title": "Federal charges announced in two violent subway attacks",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T20:59:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlJENzJUR0x6LV9feDRLT214Q1BPeWNSd2lnYll4RldvcFdjdDB4MTY3S1dTLXFMMk5NN19PRm1maVd5NFBQZ0ZTbWxYRU80TGZOUVowNGFscjhfTVd0ZllXenN6R1FtTkYtOVhJalh5SE1JQzgzVEdZZGVBbW9qbVI5S0pDbWVwcngwN25FQTJSWHpGeEh4LWcxOWJIR2xNYWw1emg2a3h2NTQ?oc=5"
-  },
-  {
-   "title": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T20:56:23+00:00",
-   "link": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T20:50:26+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss"
-  },
-  {
-   "title": "‘The Daily Stoic’ author on what ancient philosophy can teach us about artificial intelligence",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T20:44:02+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTk13TUFPaWJDdGJNZUQzTkZHa3ZxWFB0OWNRRXhENFdwMWxocTRvTjR1TFVEY202REhLN0FWSGs2dXRIM3YzSGY2NnhWSHJoZ1NNZFUzVnhxdk93TTNWbG9zdjc1cXVzb25JMW95Wmw5RXdacDFyaDBqVURaMXA1R3Y5b0RRSXFWR3I4dDJyRDFpdTdSM3c?oc=5"
-  },
-  {
-   "title": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T20:37:53+00:00",
-   "link": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Alaska says no criminality in same-name US Senate race investigation",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T20:35:55+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss"
-  },
-  {
-   "title": "L'Insee prévoit une \"morosité persistante\" pour l'économie française début 2027",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T20:21:36+00:00",
-   "link": "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"N'oubliez pas de prendre un sac de courses avec vous\" : au cœur des réseaux qui appellent aux pillages",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T20:14:16+00:00",
-   "link": "https://www.franceinfo.fr/societe/manifestations/n-oubliez-pas-de-prendre-un-sac-de-courses-avec-vous-au-c-ur-des-reseaux-qui-appellent-aux-pillages_8332521.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T20:08:52+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
-  },
-  {
-   "title": "Affaire Pierre Palmade : la famille reste brisée par l'accident",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T20:06:30+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/affaire-pierre-palmade-la-famille-reste-brisee-par-l-accident_8332548.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T20:04:59+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"
-  },
-  {
-   "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T19:53:55+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss"
-  },
-  {
-   "title": "Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Dumas",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T19:52:24+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Prosecutors question Maduro raid soldier accused of misusing classified info to make $400,000 on Polymarket",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T19:41:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTlsc3BLMVN6RHV6SjE5bEFKY082YmJ0VUkwTzlYT3BidE1kWVB1WXVhM0lORVNhdllybEtDWjVack5sWjkzNFctY1N1TUQyalRFMnJxcFZEeThBYTZ1TGs4M1J1SUFsVFJBRFM3VEtQRVdFVU41MUNWRmV1NHRWc0ZmY0l1WnY5R1RlQ05UZWIxbkhJVVppOEdMYk5XbThMUUxlSg?oc=5"
-  },
-  {
-   "title": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T19:28:29+00:00",
-   "link": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite que son projet de loi s'applique dès le 1er avril",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T19:26:29+00:00",
-   "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/le-gouvernement-souhaite-que-son-projet-de-loi-sur-l-interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-s-applique-des-le-1er-avril_8332449.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T19:26:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05OHg4WlN5NkZSNnRQV2lnRVhaZC1SaEV3QV9DNi1EUzVDMGk2RFRPMjVFMW1EQ0hCTUNPSTZKczZfZFp2dzJCeUpuTTVrY0NDZXVTUGhkYzEyZEstbUZIaW5tXy1VQThaUV9XeXh0SWpCRVhEVmkw?oc=5"
-  },
-  {
-   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T19:26:16+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T19:26:16+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "New York AG probes Nvidia board on CEO’s affair",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T19:24:52+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
-  },
-  {
-   "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T19:24:43+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "South Korean president shows off drawing from Italian PM’s daughter",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T19:18:37+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjFBV3EzVDdxT3FJd3F1SXV3dXFjaTl0M1luTk1zdlRKSS1lekxSejdncmw3Y1Z3Q1MyakhQdUkxRE9BWHJzQUI5VmdiZkp6YXpIOXVjb1E5U0t3REtQX215MC0yOFpOOElLRURoVExrR3JrOVJVS1VCamJzRFg5dkYxVHhxc0NuN0x4Z0NnM3g2b1ctRkNIMTgtUkJXdU9lWU82bTZEd3RleTMxVkNyR3RmWDhDS1JkTHc?oc=5"
-  },
-  {
-   "title": "Condono in Campania, il Mit al lavoro per inserire la norma nella manovra",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T19:17:16+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/condono-in-campania-il-mit-al-lavoro-per-inserire-la-norma-nella-manovra_3a1ebe33-7e73-43d7-b42d-d1b876c8bd9e.html"
-  },
-  {
-   "title": "Via libera della Camera al decreto Campi Flegrei, 146 sì",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T19:16:59+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/via-libera-della-camera-al-decreto-campi-flegrei-146-si_3faf541f-411f-4d53-92c1-bdeedce533be.html"
-  },
-  {
-   "title": "Manovra in Aula alla Camera da domenica, voto finale a Montecitorio il 22 dicembre",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T19:15:12+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/manovra-in-aula-alla-camera-da-domenica-voto-finale-a-montecitorio-il-22-dicembre_17ef43e6-9045-4cb8-b8dc-c094b33366cb.html"
-  },
-  {
-   "title": "Le meurtrier de Nessim Ramdane, chauffeur VTC tué à Marseille, condamné en appel à 12 ans de prison",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T19:08:08+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/justice-proces/le-meurtrier-de-nessim-ramdane-chauffeur-vtc-tue-a-marseille-condamne-en-appel-a-12-ans-de-prison_8332194.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T18:53:17+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss"
-  },
-  {
-   "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T18:46:44+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss"
-  },
-  {
-   "title": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T18:39:27+00:00",
-   "link": "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Rahm Emanuel responds to President Trump saying he’s ‘neutral’ on the war between Russia and Ukraine",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T18:34:02+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUmk1N2x3Zkk4LWxia2hRUDBveUt4WkpwWE13aDZKYUZEdmYtTlJFcFRMWW1jUGZMTDdnbjN2ZXhDUlhtb3FJOW9kRkJZN2ZQR2laNWZrcVB0UC1FTmJKajQybDNpb2pIRDFaWVduVUd2VUVBVFpVSVNTMllhSTZCSHd5YTVaVGJGZC01QkpMTFc3MFkyY1JRc0U4ZldRYjdSdHZrM0lHSkxGRElPWnB4aDVkaGVaTG1SbElZdlN1cjJURlR5?oc=5"
-  },
-  {
-   "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T18:31:27+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss"
-  },
-  {
-   "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T18:30:20+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss"
-  },
-  {
-   "title": "I found last-minute beauty deals on our editors’ favorite skin care and hair tools",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T18:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb1dSNW1oZHlOOGc1d3VWQmNMczBHT21SU2JOenM1aFQxTHRFQ3h1WTRYRDFfMGwzaGVRVDZ0M3diaFhjWmQwYWloZ1UxenQzTW5LRHVhSU1hekxldzdfZGFLQkQyY1NsX2ZKNXVncmZWMENYdkx4b2RyUUQ2ME03NzRKSQ?oc=5"
-  },
-  {
-   "title": "Trump repeatedly closes eyes during G20 meeting",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T18:28:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkZW1NM1MyX1NMN1ZNYlZvY3ZRXzdpamM3MW9aOFNwMlRZUnJKSVc5WHpXQjlEaWo0SkZUeWpvMlAxSVM5MU1LNXBiU25xM3gzRWtSWXNjMUdzazAxMzB6NVFXNHhIcm5GVzJkVFZ4UFlVZ3BLVkd5Y2FERHBLdw?oc=5"
-  },
-  {
-   "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T18:22:32+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss"
-  },
-  {
-   "title": "Trump’s angry comments about corruption betray a major GOP problem",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T18:19:38+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TVlVyaEF6NmhLUjV6OExlbWZYUWVuYmFYV1h1dkxIV29pTjNLeUFtTlFzSS1nWFpQVm5Lb1dMTEVhRkdQSHJUbE1jX0VQUmxsMHlEWU9pYk1Eak5mcENJME00Q1AyNWYyZ1RRNEZGd3VFSjJtV1dzZVdZa2Vodnc?oc=5"
-  },
-  {
-   "title": "Trump to be deposed in $10B lawsuit against BBC in January",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T18:17:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZW1WZkdsRzFyM1FrYzItcXhUcHF6OGRMOWwxVGdxcHJlb1hUTkEwT0VZV2FWM0JCYVR4X2RhVGphemxfeUZjU1I1UnFTemc0dDhmVlYxZFhuX3JteHBnTWZfVGFCdTlzdWlsQWxxN0JYU0w3VG5aOS10V2Z5V2dWcXQxQ2R4ZGhvemZpdDNBRERvdGJsSHpzU1pSdGpSN2ZDT3NGZVNQb2tudWxibG9jVzlBUTA2ZUdYbVE?oc=5"
-  },
-  {
-   "title": "L'épidémie de grippe sévit dans tout l'Hexagone, le Covid-19 progresse chez les personnes âgées",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T18:12:26+00:00",
-   "link": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-sevit-dans-tout-l-hexagone-le-covid-19-progresse-chez-les-personnes-agees_8332389.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T18:10:29+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Bucky Irving’s future unclear after social media posts indicate possible shocking retirement",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T18:07:53+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94Y3NMT1RvQk9RWUdzS1dvUGtTTUJQdmxlel9Rdy1GQVQ5S3ZjczJ0Y3FlX1YzckU2LVJ1OW9qd3ZEN0l3UUdfVlc3UHdnRG9LdHV5VVB6ZENKcnBBT3liNElvWnlJSnN3M0paMVBhRlFDZkZm?oc=5"
-  },
-  {
-   "title": "Maraio, 130 anni di storia di Avanti! per riscoprire la grammatica della politica",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T18:07:38+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/maraio-130-anni-di-storia-di-avanti-per-riscoprire-la-grammatica-della-politica_2f275c06-aeda-4ffb-95c3-5a5601867f22.html"
-  },
-  {
-   "title": "New York Attorney General Letitia James opened probe into Nvidia",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T18:06:53+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGV2MHNUSW1QOHBhZnNleXRBcUU0X3F4MmZfcUR3dlh1S1liOWg3R04zYWtXZlpSbzQwYzN1b3UwdFdDNTB1M0pHZDNybkp4QzVUTm5YQlo2bjl1WUFVdlM3MHVwRzdFUTQzMWJSSWs1Qm1IaTZKX3poRDR1M2prSzRWVUU0YjUxUEJneVFBZE9Pa2c?oc=5"
-  },
-  {
-   "title": "Garofano, 'io e miei collaboratori abbiamo sempre lavorato onestamente'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T18:00:29+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/garofano-io-e-miei-collaboratori-abbiamo-sempre-lavorato-onestamente_7667e759-e44e-499d-851c-98e71a4d47d4.html"
-  },
-  {
-   "title": "CNN.com - Transcripts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T18:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mYXZ0UUJCUFo1VnFCblpZTXVTYmZmZUU0QTluNERKdTQ3SkRNVV9MbkZCeGgtbzhUbFVRRWtjSUdNdl9IZld3c2lPc3ZLWW5lb2pQOGl1TnZyUXd1d3hRRmZsZ1BIc0hSUE1ZSFRCZ3pxZw?oc=5"
-  },
-  {
-   "title": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T17:55:05+00:00",
-   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T17:52:13+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss"
-  },
-  {
-   "title": "Florida couple charged after pet raccoon kills baby at nursery",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T17:46:06+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T17:45:34+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Il prezzo del gas scende a 67,74 euro, ai minimi da agosto scorso",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T17:34:59+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_c24cdc7a-fe12-4186-905a-07ecfcc153c0.html"
-  },
-  {
-   "title": "\"Céline Dion: I Will Go On\" : un nouveau documentaire sur les coulisses du retour de la diva bientôt disponible",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T17:33:06+00:00",
-   "link": "https://www.franceinfo.fr/culture/musique/celine-dion-i-will-go-on-un-nouveau-documentaire-sur-les-coulisses-du-retour-de-la-diva-bientot-disponible_8332272.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "'Zelensky interverrà di persona in tarda serata al Vertice Ue a Bruxelles'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T17:31:30+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/zelensky-interverra-di-persona-in-tarda-serata-al-vertice-ue-a-bruxelles_12e7e607-374e-4898-ada5-63bcd404a831.html"
-  },
-  {
-   "title": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T17:27:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rMklZRlpwcHdzM09YM3lCYWRsU2VicWIxZFlsVlE5SGNoaUpRSDlpZ3dfSnhEYkdqdWRLTzRVaG9YV0ZqdG96V1JKTjBOUjVrbDRNbkhFWlEyNnpOOUd1YzFnQWlYWkc4LWR0MVdB?oc=5"
-  },
-  {
-   "title": "'Diffamarono Silvio Berlusconi', condannata la Rai e Sigfrido Ranucci",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T17:23:57+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/diffamarono-silvio-berlusconi-condannata-la-rai-e-sigfrido-ranucci_ba8eddd8-2d23-4364-a1bc-410f75decf57.html"
-  },
-  {
-   "title": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T17:16:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkSWFGNGR4dWxKQlVjcjJUZWRmZ2c5V3F2cVVyQ2Z5THJQOW9oN0NzeUx2NjFyeEJqRThURG5IMTRUZ054MGVpQ1JvblRQSFd1ak01ZU05cVFvVHZKeWQ3cU1IOXlGRHltNURDMG9WOVlDbTh5?oc=5"
-  },
-  {
-   "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T17:11:14+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_bb77ca22-8a54-4f31-987e-98be65e86835.html"
-  },
-  {
-   "title": "Lo spread tra Btp e Bund chiude in rialzo a 013 punti",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-16T17:09:59+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-013-punti_b3ede8f7-a8a8-46e8-adb8-ac64b9720aa8.html"
-  },
-  {
-   "title": "\"Les narcotrafiquants cherchent à diversifier leur business\" : pourquoi l'Europe fait face à un \"tsunami de cocaïne\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:56:07+00:00",
-   "link": "https://www.franceinfo.fr/societe/drogue/les-narcotrafiquants-cherchent-a-diversifier-leur-business-pourquoi-l-europe-fait-face-a-un-tsunami-de-cocaine_8332011.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T16:54:50+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:53:42+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Timothée Chalamet, Jason Momoa and Anya Taylor-Joy on the lessons of ‘Dune’",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T16:51:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXltUDR3Y0dvb1BsQVY2S2dFVUNsRlJ5b3lRWC1teTA5NzAtMml3Q1FVZ1JIVHVJV3BKaWlqOElmMHcxVWY2S1ozRE9STDMwajU1ZGlwang5d2lFQTJhLUI1N01naWJsbzRKMnltdm5FRFNUT01DWkxyRTByNVBkdE5Nc0FVOFVXdGxaVHozSXNBRmdpTFZyaUNsNGZPdTRTR0RPb2hR?oc=5"
-  },
-  {
-   "title": "Le porte-parole de David Lisnard a-t-il tenu des \"propos révisionnistes\" sur le régime de Vichy, comme l'en accuse le parti Renaissance ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:51:46+00:00",
-   "link": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-sur-le-regime-de-vichy-comme-l-en-accuse-le-parti-renaissance_8331594.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "En Allemagne, un couple bat son propre record du monde en installant 650 sapins de Noël dans sa maison",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:43:45+00:00",
-   "link": "https://www.franceinfo.fr/decouverte/noel/en-allemagne-ce-couple-bat-son-propre-record-du-monde-en-installant-650-sapins-de-noel-dans-sa-maison_8332074.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Les parents de Morgane, morte après un appel au Samu, lancent une pétition pour \"réformer le 15\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:40:18+00:00",
-   "link": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/mort-de-morgane-a-grenoble/les-parents-de-morgane-morte-apres-un-appel-au-samu-lancent-une-petition-pour-reformer-le-15_8332242.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Make It Make Sense: Gold Prices",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T16:28:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGQ0WWs3aU1kRmtDX2QtRlN0UVZSNkNoOUVhWl9nWDQ4c3N1bEkyVXRFQWgtSVhPSXFaSzRNc0JQSGJiakF0Xzgtdlo1aGlSbndWQzZxaXRQbzZQUzl4aVAzc0x1UkV4X0tXdDg0UnJkQ3ZHZVhpZ2Nkd2Fubm5XQjNZLVVHelFpbGJoVk5fTlV2czc5R1JtRWpzYi00anZLTkRtUGNjYw?oc=5"
-  },
-  {
-   "title": "Le ministère de la Culture veut exclure les œuvres créées par IA des aides publiques",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:25:37+00:00",
-   "link": "https://www.franceinfo.fr/culture/le-ministere-de-la-culture-veut-exclure-les-uvres-creees-par-ia-des-aides-publiques_8332026.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Il roulait à contresens : trois morts dans un accident sur l'autoroute A9",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:22:59+00:00",
-   "link": "https://france3-regions.franceinfo.fr/occitanie/aude/narbonne/trois-morts-apres-un-accident-entre-deux-voitures-et-un-poids-lourd-sur-l-autoroute-a9-3467381.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:22:24+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T16:20:50+00:00",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
-  },
-  {
-   "title": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T16:17:28+00:00",
-   "link": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T16:15:23+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss"
-  },
-  {
-   "title": "International coalition appeals to church leaders to act on Palestine",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T16:14:11+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss"
-  },
-  {
-   "title": "Israeli forces raid school, detain students in occupied West Bank",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T16:07:43+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss"
-  },
-  {
-   "title": "Jesus Ochoa charged with murdering Alex Pretti: What we know",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T16:02:28+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OMjVFMldKR3M1dGNkNnJISlNHbGlYRDF2NFhaTlpKeURnZ19hc0taR3hSRUxadHBiVUQ0TWVYVXpaWkZobTIyVWZNdVNFaHk2UEdMR3JRQ3Nfa3E3T2VwR05LQ0VkaG5qTTFVRjh6Y0dCc25jaDlBOERR?oc=5"
-  },
-  {
-   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T16:02:12+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Is Japan’s leader losing Trump's attention?",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T15:58:11+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OeGhwRG51RnhiQnR6TW53QXkwTVhsZ3VYRkdDTjUwTmdOOHJub0t6WEhzRzRRMzNKeHY1Qk10U0pCTXZzUVVUWXZtQWYtTm4yS0tKTVoyUHl3eEJ1ZmpFTUI5NElpX0xaSUdxdm5VeDVWRVluVUtYY3hqVWc?oc=5"
-  },
-  {
-   "title": "Jensen Huang told lawmakers he had sex with additional foreign nationals, sources say",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T15:56:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzRBV1hTUnZUVVVJaTBBRXphd2dJdVA0Tnp2S0NoMmhoclRqWERNallsQjhsLTIyeTlrMUFaU1BtSHFUR1NhWEVsMnBpZmJ0cG1LZl9TVUxqbUEyeHVSMldyN1k4Q0lYU1MtdzNRSWtESk5SSkxuY0k1Y0l0cjQtU21BM1FFdw?oc=5"
-  },
-  {
-   "title": "Jensen Huang told lawmakers he had sex with additional foreign women, sources say",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T15:56:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb3g3aEtDTDA4cFBVTlJFMFVtb0FuZk5ZT0dseW9OcGZobFFOM290TzBrN3pvekU1SGtsVnVnRFBXSFdtd0luQ3NpaU1SOUwyOXkyX3BvS05OV210ZlUzWHBJY2hBV1JBX2l3NVByOTJiOVNtV0hLR3NqWXNNaHZZZ3Z0ZTI?oc=5"
-  },
-  {
-   "title": "US states seek moratorium on AI development without safeguards",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T15:55:41+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"
-  },
-  {
-   "title": "Is Japan’s leader losing Trump’s attention?",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T15:55:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tQWFQdkh3SWIyeE1uZzQyM0c3RkVtdXh1bDl6SXF5cGdGaW1xVFdtOFVhblRLSnh4akswdzdzRWxwNmpPV3YyR3lDR0paeGFJbFZiWHhrOUdJWmNTWHA3dHRtczZ2QnlqLXpSVmhKX2dCbDQwNU9j?oc=5"
-  },
-  {
-   "title": "Le ministère de l'Education nationale prépare un décret pour modifier le cadre des conseils de discipline, trois mois après le début de la mobilisation lycéenne",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T15:53:24+00:00",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-ministere-de-l-education-nationale-prepare-un-decret-pour-modifier-le-cadre-des-conseils-de-discipline-trois-mois-apres-le-debut-de-la-mobilisation-lyceenne_8332098.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Beyond politics: Viral moments from this year’s G20 summit",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T15:47:14+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss"
-  },
-  {
-   "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-16T15:46:04+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Arrest warrant issued for U.S. border agent charged in Alex Pretti killing",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T15:43:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUoyOEpZWTkyc3RkZ1NORzF2amMyTkdWUGxhUFVuT01QeGFXdlpXOXJGZW1SMml0SEN1Nl9IeU10b1ZDMVA5b0R1M0RMcEljLWxISmdLNElpb2JOa2czNWtsMDEwR2NDSl8zSzJVR2tuVVVBY042VlRfMDhrU3VHWjhDZV9MWTlMd1hZZzc0eDc2cUlJTzhKQkpBMU16LUxjU09qZDhjMA?oc=5"
-  },
-  {
-   "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T15:42:52+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss"
-  },
-  {
-   "title": "Mobilisation du 19 décembre : le ministre de l'Intérieur demande aux préfets d'être \"très réactifs\" lors de cette journée \"à haut risque\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T15:34:19+00:00",
-   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-ministre-de-l-interieur-demande-aux-prefets-d-etre-tres-reactifs-face-a-une-journee-a-haut-risque_8331915.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain, malgré la présence du RN",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-16T15:32:00+00:00",
-   "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Gaza families struggle to survive winter as rain floods displacement tents",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T15:29:24+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss"
-  },
-  {
-   "title": "Khelif empowering a new generation of female boxers",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-16T15:25:20+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss"
-  },
-  {
-   "title": "Pet raccoon kills baby at unlicensed daycare",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T15:21:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb28yVEVJVzI0RF8yaDFDQ0VfUHN4WmVOYmNoMWRONW4yUjNYeVNZSG9RTjk1WkJmLTVqbURUdGNsZ1lJelhvRXdnOERBVlRjREpENU9JZlNnNXFoWWlFaF9zRTI4RkgtRENMNllWT21fdG9ybGIyTDJWNHhIeEdzb2ZaRGV0eWxoc004dzZQeGJGMkE?oc=5"
-  },
-  {
-   "title": "Israeli artillery fire kills four UN peacekeepers in Syria",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T15:14:07+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMmtmcmxOY0NiSVlUaUVsUkxLcmdEQ1Jfd3pVTEY4Y0NtbFAyeXM0OVNlUm5hNUN0Z2E4clF5N3BLOXVGZjZUR2FJMjNwUWpmM3V0WTZnRE1tX0V6RVBpYS1hNC1Ia0hIdndsSk1rQUdKQ3BJYW1uaWJuaG9VUXJJRg?oc=5"
-  },
-  {
-   "title": "CNN News Central",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-16T15:11:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtTDUxeWZVN3A5Sm9pQ2FzWXcyenlWU05iYWdXU1RlS0pMVDd4UmtxTlJFUUN1SnBoUkVRQUFfMEI0TGV4N3JQTG5zM3pRcDhobUMtdG11OUY0SC0zazB5Qzd1Q29jWGNPQVJ3eG1aUng?oc=5"
   }
  ]
 }
