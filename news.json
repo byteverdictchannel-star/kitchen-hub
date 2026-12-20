@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-20T17:57:20+00:00",
+ "updated": "2026-12-20T21:03:54+00:00",
  "items": [
   {
-   "title": "Democratic women have the yips about a White House run",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-20T17:30:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzY1VHRIWWUxek0tZkx6X3FxNU9KU1QtMjlHcGZZeE00NVRWc1JJNmJMdmNNZGxWbWg0bF9HZ3VxU19BMExwWGhMQUZuVml4Wm5YS2pYVHA5VUpBWjQxb1Rra3hDMW9xU1dmUG5zQS1XT3g0VkFRaVk1MTQybTNsMzA1LUlTQQ?oc=5"
-  },
-  {
-   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-20T17:12:28+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "title": "Local New York governments sue Trump over Lake Ontario name change",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-20T16:46:28+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+   "time": "2026-12-20T20:40:02+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss"
   },
   {
-   "title": "Leone nel quartiere bene di Roma, il benessere non è privilegio da difendere",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-20T16:20:07+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/leone-nel-quartiere-bene-di-roma-il-benessere-non-e-privilegio-da-difendere_500acf1d-b4a4-40b9-a24c-551a985a2990.html"
+   "title": "A Capitol Transition: Interviews and Reflections in Washington",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T20:13:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2U5MURwUFRlTVRRbl9mVzBlenZ5N2tvNV9wMGZvdEd1Vmh3aDl5NE1ZeUY2OUdvbHZTX2NPUkp1elZ5TFgwVW5SM243MHl5UC15ZWJNcmFLcS01emdiVGhOYzN2aUtaOThPa1l5dlB4enZkLXVVQWFQYTJmdWdKYkhwX2l2Qm1mSmxtclJlUENkT2lKS3N3VHdab1lEbVpKc1lrd2RJdTJGUWxlOEVYbHktY1JkLVU?oc=5"
+  },
+  {
+   "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T20:05:13+00:00",
+   "link": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-20T17:57:08+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "breaking": null,
@@ -45,24 +45,50 @@
    "channelId": "UC1mX9vuLOYf8fhaXS_KcDRg"
   }
  },
- "errors": [
-  "franceinfo: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "alerted": [],
  "phone": [
   {
-   "title": "Democratic women have the yips about a White House run",
-   "source": "CNN",
+   "title": "Local New York governments sue Trump over Lake Ontario name change",
+   "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-20T17:30:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzY1VHRIWWUxek0tZkx6X3FxNU9KU1QtMjlHcGZZeE00NVRWc1JJNmJMdmNNZGxWbWg0bF9HZ3VxU19BMExwWGhMQUZuVml4Wm5YS2pYVHA5VUpBWjQxb1Rra3hDMW9xU1dmUG5zQS1XT3g0VkFRaVk1MTQybTNsMzA1LUlTQQ?oc=5"
+   "time": "2026-12-20T20:40:02+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss"
   },
   {
-   "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T20:19:08+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
+  },
+  {
+   "title": "A Capitol Transition: Interviews and Reflections in Washington",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-20T17:25:06+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5"
+   "time": "2026-12-20T20:13:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2U5MURwUFRlTVRRbl9mVzBlenZ5N2tvNV9wMGZvdEd1Vmh3aDl5NE1ZeUY2OUdvbHZTX2NPUkp1elZ5TFgwVW5SM243MHl5UC15ZWJNcmFLcS01emdiVGhOYzN2aUtaOThPa1l5dlB4enZkLXVVQWFQYTJmdWdKYkhwX2l2Qm1mSmxtclJlUENkT2lKS3N3VHdab1lEbVpKc1lrd2RJdTJGUWxlOEVYbHktY1JkLVU?oc=5"
+  },
+  {
+   "title": "Sen. Andy Kim on Cuba: Trump has learned ‘zero lessons’ since midterm losses",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T19:15:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0k0OHJGY1lROEVxdXgzbmRrZUZPclRpUVVQQjNFVWtZeGZfWHctMjh2ZXpIS1RJR1FEUmdFNXE0emY0UnhONVY0ampaSktGMnB6cDdDRlR6UlRqTU9pdmRYVl9fUFZVdDZJaGttaDY2dUowbzJFWFZwdWc3cDR2UGtndXBDWThXV0J1S181X3FtY1E2bXN0WktXS1BzMlNueGJ0ZnloUG5tSENFZWl3QzViR1BhdVF0c3NlVFpWRUpZWVZU?oc=5"
+  },
+  {
+   "title": "- CNN",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T19:10:14+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Gd3NMZ29GWmFfTFY0b1E0VU1hdWhpNUxRVExJNkR3NlZpaHE5WGp3M0N4ZHlKT052cG9RdWppWFlhb290ZFlCUEhBTDREa2pna1k1NURvbUdlZjdSVGhQVnYyQ1VTdVF4NEVPVDdfSVBqYkU5U0lvdTRtUQ?oc=5"
+  },
+  {
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-20T17:57:08+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -72,39 +98,11 @@
    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Benihana is betting people want its food — without the show",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-20T17:00:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5"
-  },
-  {
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T16:46:28+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
-  },
-  {
-   "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T16:39:47+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss"
-  },
-  {
    "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
    "source": "BBC News",
    "lang": "en",
    "time": "2026-12-20T16:23:27+00:00",
    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-20T15:59:49+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -158,150 +156,141 @@
   }
  ],
  "overnight": {
-  "since": "2026-12-19T22:00+04:00",
+  "since": "2026-12-20T22:00+04:00",
   "items": [
    {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-    "source": "BBC News",
+    "title": "Local New York governments sue Trump over Lake Ontario name change",
+    "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T02:13:56+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+    "time": "2026-12-20T20:40:02+00:00",
     "sources": [
-     "Al Jazeera",
-     "BBC News"
+     "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+    "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+    "time": "2026-12-20T20:19:08+00:00",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "A Capitol Transition: Interviews and Reflections in Washington",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
-    "time": "2026-12-20T15:59:49+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2U5MURwUFRlTVRRbl9mVzBlenZ5N2tvNV9wMGZvdEd1Vmh3aDl5NE1ZeUY2OUdvbHZTX2NPUkp1elZ5TFgwVW5SM243MHl5UC15ZWJNcmFLcS01emdiVGhOYzN2aUtaOThPa1l5dlB4enZkLXVVQWFQYTJmdWdKYkhwX2l2Qm1mSmxtclJlUENkT2lKS3N3VHdab1lEbVpKc1lrd2RJdTJGUWxlOEVYbHktY1JkLVU?oc=5",
+    "time": "2026-12-20T20:13:02+00:00",
     "sources": [
-     "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Cyberattack hits Australia’s Home Affairs Department",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-    "time": "2026-12-20T03:55:02+00:00",
+    "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
+    "source": "franceinfo",
+    "lang": "fr",
+    "link": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-20T20:05:13+00:00",
     "sources": [
-     "Al Jazeera",
-     "BBC News"
+     "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "Mattarella a sorpresa alla messa del Papa, breve incontro con Leone",
+    "title": "Projet d'attaque terroriste : \"Certains jeunes n'ont plus besoin de justification idéologique pour recourir à la violence\", explique une psychologue",
+    "source": "franceinfo",
+    "lang": "fr",
+    "link": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-20T19:24:29+00:00",
+    "sources": [
+     "franceinfo"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "'Dunesday', Avengers e clan di Arrakis segnano record storico di 465 milioni in Usa",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_dc100c92-b0e1-490c-b377-34766784a022.html",
-    "time": "2026-12-20T15:46:29+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/dunesday-avengers-e-clan-di-arrakis-segnano-record-storico-di-465-milioni-in-usa_067d5b0e-48c4-4b15-b3c7-5be09a75a3b1.html",
+    "time": "2026-12-20T18:43:58+00:00",
     "sources": [
      "ANSA"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-20T09:00:52+00:00",
-    "sources": [
-     "franceinfo"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-20T06:24:41+00:00",
-    "sources": [
-     "franceinfo"
     ],
     "breaking": false
    }
   ]
  },
  "overnightEn": {
-  "since": "2026-12-19T22:00+04:00",
+  "since": "2026-12-20T22:00+04:00",
   "items": [
    {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T02:13:56+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
-    "time": "2026-12-20T15:59:49+00:00",
-    "sources": [
-     "BBC News",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Cyberattack hits Australia’s Home Affairs Department",
+    "title": "Local New York governments sue Trump over Lake Ontario name change",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-    "time": "2026-12-20T03:55:02+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+    "time": "2026-12-20T20:40:02+00:00",
     "sources": [
-     "Al Jazeera",
-     "BBC News"
+     "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say",
+    "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+    "time": "2026-12-20T20:19:08+00:00",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "A Capitol Transition: Interviews and Reflections in Washington",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWJ1YUZoSzJCZnBKdDM5SlA2U1dSbXB0V1N0ZnN3ei1TSkxzNFJQdkl6SXZFVGpjbGtBdzlTdV9ENzRpajZlVlNoX05iUnFZeTZvOEQtRDJxNGd3bTJqTTFidkgyRjZqRklkTnpOVTRBRl9xTzRwZ1k2OFR5UnE2Sy1nbw?oc=5",
-    "time": "2026-12-20T14:58:40+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2U5MURwUFRlTVRRbl9mVzBlenZ5N2tvNV9wMGZvdEd1Vmh3aDl5NE1ZeUY2OUdvbHZTX2NPUkp1elZ5TFgwVW5SM243MHl5UC15ZWJNcmFLcS01emdiVGhOYzN2aUtaOThPa1l5dlB4enZkLXVVQWFQYTJmdWdKYkhwX2l2Qm1mSmxtclJlUENkT2lKS3N3VHdab1lEbVpKc1lrd2RJdTJGUWxlOEVYbHktY1JkLVU?oc=5",
+    "time": "2026-12-20T20:13:02+00:00",
     "sources": [
-     "Al Jazeera",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Vance calls out hecklers as he's booed at conservative conference",
-    "source": "BBC News",
+    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+    "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T10:34:46+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+    "time": "2026-12-20T20:01:23+00:00",
     "sources": [
-     "Al Jazeera",
-     "BBC News"
+     "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
+    "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+    "time": "2026-12-20T19:32:57+00:00",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Sen. Andy Kim on Cuba: Trump has learned ‘zero lessons’ since midterm losses",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
-    "time": "2026-12-20T02:00:53+00:00",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0k0OHJGY1lROEVxdXgzbmRrZUZPclRpUVVQQjNFVWtZeGZfWHctMjh2ZXpIS1RJR1FEUmdFNXE0emY0UnhONVY0ampaSktGMnB6cDdDRlR6UlRqTU9pdmRYVl9fUFZVdDZJaGttaDY2dUowbzJFWFZwdWc3cDR2UGtndXBDWThXV0J1S181X3FtY1E2bXN0WktXS1BzMlNueGJ0ZnloUG5tSENFZWl3QzViR1BhdVF0c3NlVFpWRUpZWVZU?oc=5",
+    "time": "2026-12-20T19:15:28+00:00",
     "sources": [
-     "BBC News",
      "CNN"
     ],
     "breaking": false
@@ -311,6 +300,174 @@
  "breakingLog": [],
  "history": [
   {
+   "title": "Local New York governments sue Trump over Lake Ontario name change",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T20:40:02+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss"
+  },
+  {
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T20:19:08+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
+  },
+  {
+   "title": "A Capitol Transition: Interviews and Reflections in Washington",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T20:13:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2U5MURwUFRlTVRRbl9mVzBlenZ5N2tvNV9wMGZvdEd1Vmh3aDl5NE1ZeUY2OUdvbHZTX2NPUkp1elZ5TFgwVW5SM243MHl5UC15ZWJNcmFLcS01emdiVGhOYzN2aUtaOThPa1l5dlB4enZkLXVVQWFQYTJmdWdKYkhwX2l2Qm1mSmxtclJlUENkT2lKS3N3VHdab1lEbVpKc1lrd2RJdTJGUWxlOEVYbHktY1JkLVU?oc=5"
+  },
+  {
+   "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T20:05:13+00:00",
+   "link": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T20:01:23+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+  },
+  {
+   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T19:32:57+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
+  },
+  {
+   "title": "Projet d'attaque terroriste : \"Certains jeunes n'ont plus besoin de justification idéologique pour recourir à la violence\", explique une psychologue",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T19:24:29+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Rassemblement interdit, route bloquée : nouveaux incidents en Bretagne après le placement d'un enfant de la communauté des gens du voyage",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T19:18:24+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/rassemblement-interdit-route-bloquee-nouveaux-incidents-en-bretagne-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8337846.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Sen. Andy Kim on Cuba: Trump has learned ‘zero lessons’ since midterm losses",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T19:15:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0k0OHJGY1lROEVxdXgzbmRrZUZPclRpUVVQQjNFVWtZeGZfWHctMjh2ZXpIS1RJR1FEUmdFNXE0emY0UnhONVY0ampaSktGMnB6cDdDRlR6UlRqTU9pdmRYVl9fUFZVdDZJaGttaDY2dUowbzJFWFZwdWc3cDR2UGtndXBDWThXV0J1S181X3FtY1E2bXN0WktXS1BzMlNueGJ0ZnloUG5tSENFZWl3QzViR1BhdVF0c3NlVFpWRUpZWVZU?oc=5"
+  },
+  {
+   "title": "- CNN",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T19:10:14+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Gd3NMZ29GWmFfTFY0b1E0VU1hdWhpNUxRVExJNkR3NlZpaHE5WGp3M0N4ZHlKT052cG9RdWppWFlhb290ZFlCUEhBTDREa2pna1k1NURvbUdlZjdSVGhQVnYyQ1VTdVF4NEVPVDdfSVBqYkU5U0lvdTRtUQ?oc=5"
+  },
+  {
+   "title": "22 giftable candles we love that will leave their home smelling incredible beyond the holidays",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T19:06:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OLU5QYTNzN3lPNkRLOWlqazVyc2dpbDh1VU92al9QXzBxR1VLTUgwTHhYSU93MEpZNGd2QjJQa2NrTlpiUC03T1o2REVVUFFaRVBKeE55UlRIUUJJY3J4WE5xZzROUlBpZnc?oc=5"
+  },
+  {
+   "title": "The State of US Foreign Policy, Israel’s Next Steps, China’s View on Chips",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T18:57:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGZVU05KNnVYVnpRUlluYmd6bW52ekRGQ0pRRXVJWkpIWEk0MU16c0RXMWlfdEkwZHNqQktCcE1LczZrUUNGdy1DdENBX3k1MTZnUDZodEhlTUZYNDJaQmF4Q2Qzd1N5UktGQmFra2Vrb21OUFpLLVBPTDV3clpTaU1iV2pRSnp4UUQ5TTdFdGxtUFJvNUI3X253UHZaaHpN?oc=5"
+  },
+  {
+   "title": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T18:50:49+00:00",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T18:47:46+00:00",
+   "link": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "'Dunesday', Avengers e clan di Arrakis segnano record storico di 465 milioni in Usa",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-20T18:43:58+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/dunesday-avengers-e-clan-di-arrakis-segnano-record-storico-di-465-milioni-in-usa_067d5b0e-48c4-4b15-b3c7-5be09a75a3b1.html"
+  },
+  {
+   "title": "L'écrivain Pierre Lemaitre appelle les boomers à ne pas voter \"contre\" les jeunes à la présidentielle 2027",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T18:42:19+00:00",
+   "link": "https://www.franceinfo.fr/elections/l-ecrivain-pierre-lemaitre-appelle-les-boomers-a-ne-pas-voter-contre-les-jeunes-a-la-presidentielle-2027_8337825.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T18:37:44+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss"
+  },
+  {
+   "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T18:25:29+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss"
+  },
+  {
+   "title": "Chile suspends Anglo American copper mine after toxic river spill",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T18:09:55+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
+  },
+  {
+   "title": "A storm sweeping the country could disrupt Christmas travel",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T18:01:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5"
+  },
+  {
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-20T17:57:08+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T17:55:17+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss"
+  },
+  {
+   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T17:46:07+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss"
+  },
+  {
+   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-20T17:39:17+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss"
+  },
+  {
    "title": "Democratic women have the yips about a White House run",
    "source": "CNN",
    "lang": "en",
@@ -318,11 +475,32 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzY1VHRIWWUxek0tZkx6X3FxNU9KU1QtMjlHcGZZeE00NVRWc1JJNmJMdmNNZGxWbWg0bF9HZ3VxU19BMExwWGhMQUZuVml4Wm5YS2pYVHA5VUpBWjQxb1Rra3hDMW9xU1dmUG5zQS1XT3g0VkFRaVk1MTQybTNsMzA1LUlTQQ?oc=5"
   },
   {
+   "title": "How Padel went from niche pastime to global phenomenon",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T17:28:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oNDY2ZzZHRXFOdm53Ujk1YkxHeXN5OHRpbTVuREFUTVl6MXZPbnJiREVtblRmR2IwMU51aV9MR2N5QWE1Y18yaHRLaS1FUjd5VTJITjRkaXdCN3J1S2VFUUJfUDNuMmVzUjVQNXFwZ0RaUUJhN1hVZWdiS28?oc=5"
+  },
+  {
+   "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T17:25:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalp3MmY3WXVDVmR3Nm8tWHAtQ2hsSmwtY244eXcydWZORVN5MENBdFhjV2dtamRxbjBaeUt3dlNsNThqcU44Q1VRNmoxSGxDcHBXSWhkcmQ5RnA0TTY1OGtSelBrbkI0bV9aY0NQR29FR1ZNSkY2cUlnMmZFOTFzVUN0Q2Q?oc=5"
+  },
+  {
    "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-20T17:25:06+00:00",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5"
+  },
+  {
+   "title": "Quatre bébés sont morts de froid à Gaza depuis novembre, selon le ministère de la Santé palestinien",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T17:16:30+00:00",
+   "link": "https://www.franceinfo.fr/monde/palestine/gaza/quatre-bebes-sont-morts-de-froid-a-gaza-depuis-novembre-selon-le-ministere-de-la-sante-palestinien_8337738.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -339,6 +517,13 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5"
   },
   {
+   "title": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T17:00:04+00:00",
+   "link": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
    "source": "Al Jazeera",
    "lang": "en",
@@ -351,6 +536,13 @@
    "lang": "en",
    "time": "2026-12-20T16:39:47+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss"
+  },
+  {
+   "title": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T16:36:16+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
@@ -374,13 +566,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss"
   },
   {
-   "title": "- CNN",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-20T16:09:14+00:00",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Gd3NMZ29GWmFfTFY0b1E0VU1hdWhpNUxRVExJNkR3NlZpaHE5WGp3M0N4ZHlKT052cG9RdWppWFlhb290ZFlCUEhBTDREa2pna1k1NURvbUdlZjdSVGhQVnYyQ1VTdVF4NEVPVDdfSVBqYkU5U0lvdTRtUQ?oc=5"
-  },
-  {
    "title": "Mattarella a sorpresa alla messa del Papa, breve incontro con Leone",
    "source": "ANSA",
    "lang": "it",
@@ -395,6 +580,13 @@
    "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
   },
   {
+   "title": "En Ukraine, le maire de Sloviansk exhorte les familles à évacuer la ville pendant la trêve de Noël entre Kiev et Moscou",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T16:02:08+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "I tested the $300 Sony WH-1000XM4C headphones for a month. Are they a good deal?",
    "source": "CNN",
    "lang": "en",
@@ -407,13 +599,6 @@
    "lang": "en",
    "time": "2026-12-20T16:00:09+00:00",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5"
-  },
-  {
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-20T15:59:49+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Hidden In Plain Sight | True Crime Reports",
@@ -451,6 +636,13 @@
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa_e9aa9caf-c0ca-48db-935f-e06c027c7cb1.html"
   },
   {
+   "title": "Les causes de la mort d'un homme au commissariat de Saint-Ouen-sur-Seine ne sont \"pas encore déterminées\", selon le parquet de Bobigny",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T15:46:03+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/police/les-causes-de-la-mort-d-un-homme-au-commissariat-de-saint-ouen-sur-seine-ne-sont-pas-encore-determinees-selon-le-parquet-de-bobigny_8337678.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "Sen. Andy Kim on Commerce Secretary Lutnick: 'I hope he's out of that job before the start of the new year'",
    "source": "CNN",
    "lang": "en",
@@ -469,7 +661,7 @@
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-20T15:44:10+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6c2dSMEhZMW9FckVlLTZZTVVrbm04M2JNTldsS0Jfa1RfaTRrNkduN19hbDIyNlNlREV4eXlKSW91WjVJZUs0QmwybDduekZ3QmdjeVMxSUxXektJRE1Nc1dPRkdBcXVqajFGYTJ4Y3p0Y2Fm?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85TFpabERMODVRR19oOUpDTFFyRUllMjE4Sko5NlkzSXB6U1g2eEpxSk9BSHZyTFlXdXcxdmdaWDh2SE9FN1NCcENzZnVlckJIT3A4aTVHMHIyRmNDZS1rR09FMWNZcmd5TnR3N0k3WW1mM3F5VVhJS1J3?oc=5"
   },
   {
    "title": "Leonardo Maria Del Vecchio, sui conti di Lmdv Capital sensazionalismo spicciolo",
@@ -500,6 +692,13 @@
    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
   },
   {
+   "title": "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T15:19:00+00:00",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
    "source": "Al Jazeera",
    "lang": "en",
@@ -519,6 +718,13 @@
    "lang": "en",
    "time": "2026-12-20T15:03:17+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss"
+  },
+  {
+   "title": "En visite en Israël, Jean-Noël Barrot appelle au \"retrait des forces israéliennes\" du Liban",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T15:02:09+00:00",
+   "link": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Explosion near Tehran kills two in suspected assassination",
@@ -549,6 +755,34 @@
    "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxOeFV6VFFqbUlZYlJ2RXVSWGJDNVdDaHo5aUFPZ0s4OFZCTjVubDc4UDhpemVnWlJHSERoY2xYSlV0Nkp5bWgxTndGZWV0d0dUbmlNRU1NMTFWMjExNkhYOVdxRGkxRDdmQzJFb2w4RUVXX0FzVl9EZ2l2OC1rUFQyU0J2LVFXOGVxT1FvNE0wUXNqMXdOSGxYcmdfcWh1TGJzWUwwempvY3p6QTRzRFBkemhvdmRpR0ZHZlRTZ3dnV2FWMzBMelNnbmRsM0p6RzJDLXlXaGhzV1JQeVphWkc4QUI5eTVpTWFRUFNIRGt4emlKNU9LOXhvRVZ0a3pNd1lJaHdBOVN0OFNmOVhxdkpSU0pXdll5SlhUNU93WE1rbmtCbFltZ2RBVndXV2xkajhfYXhGazN4N0xTaU5hX3ZaMXlDckRhUE04ZG5ZMlZVRGtpU2NEMmtZVXB0cHpSd1VLSFBvRVRoM2pQR0o4Q21aalUtb0VQQVk3RTdtcWw2X0V4TURIZnZkMFUwdnM1TmU4VEtPVkN2bGgza0VsM0ZDREVQWFJ3cEsyNVp2VExuSWZ4WWZMalJzUHo5LV85b2xfemY2cjJXdWFWZU0yS3IzQkwxNktkdWxQMVZubEo3RmZ5QzdCbXc4YmZjYmdDbUZSRGlSVjBjYnJYYnlSZFJWVklaNC00SGFsbHZv?oc=5"
   },
   {
+   "title": "La décision sur les dates de l'élection présidentielle \"sera prise dans les jours qui viennent\", selon Laurent Nuñez",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T14:40:05+00:00",
+   "link": "https://www.franceinfo.fr/elections/la-decision-de-changer-les-dates-de-la-presidentielle-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_8337624.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T14:31:34+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "CNN HEALTH: Doctor Q&A",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T14:29:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtbHBpdWFuN0pTM05QVW16OUJnSUZ0ZHk1YzJVc0dickFBMHdiSmFrbFM4bXAzRGlDX1c4U1F1Q2FwaHVRdkxTRURvbjlVWktSc3ZkT0htSTVXOUdFbGh2QjYtYmcxNWlGdVJFX1F2NkZwSmNBcHFv?oc=5"
+  },
+  {
+   "title": "I tested 7 travel blankets. These 2 are warm and compact enough for camping or flying",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-20T14:07:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5reU9nVk5oT1Ezb24zRUc0VHoxVVJlY1RKR0ZNTGhfQXI4R0xrN1VsOUJlZ21UNG96dTZwRF9sSHJPTlB6OG1FV0E5bjNjTnBzX2VnNFJkY1pFclJRSjZsSFFfTjBOU2NwdXFhd1FLb3dSTEUyeHNYZWtGX3A?oc=5"
+  },
+  {
    "title": "Fire kills furniture factory workers in India",
    "source": "Al Jazeera",
    "lang": "en",
@@ -556,18 +790,18 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss"
   },
   {
-   "title": "I tested 7 travel blankets. These 2 are warm and compact enough for camping or flying",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-20T14:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90aGlleVJZNmk3YVNNdHZLcWQ5djI4QWQ4TlNWemNxZU41OXN4TUhmc3JOWkNqbjVlY3JVOWdkOHkyam1FamhEd2lsTWMzZUpib3VLYTNSZ0VrQVY1TzNrUkc1S1d3djVQV20tTGtfSUk4SmtxMkpz?oc=5"
-  },
-  {
    "title": "Filini (FdI), determinati a risolvere il caso Campania sul condono 2003",
    "source": "ANSA",
    "lang": "it",
    "time": "2026-12-20T13:43:56+00:00",
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/filini-fdi-determinati-a-risolvere-il-caso-campania-sul-condono-2003_635fa9bf-1ed3-47ff-afba-bd250cf8bbef.html"
+  },
+  {
+   "title": "Lycéen éborgné à Tours : les propos des policiers \"sont inappropriés, mais il y a des moments de décompensation dans l'action de la police\", estime Laurent Nuñez",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-20T13:40:26+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/lyceen-eborgne-a-tours-les-propos-des-policiers-sont-inappropries-mais-il-y-a-des-moments-de-decompensation-dans-l-action-de-la-police-estime-laurent-nunez_8337579.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "US border security chief vows to ramp up ICE arrests next year",
@@ -589,13 +823,6 @@
    "lang": "en",
    "time": "2026-12-20T13:27:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUxrM0ZjRjVaTl9BWEcxdmhYcHFBQWxiaGZKV3gwQ3ZYbHZMd19mbHFFUWNJSVRyby1KWUE1ZzJPSjFPN2tLTUltQUJ1bW5PYzVaNS11T2MwVmNGWVpKZmJSeTlCYmdxUEFoeXFydnlvVlhvcjA2Um5rYUI5UEJuVkhNaw?oc=5"
-  },
-  {
-   "title": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-20T13:24:17+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Iran bans GTA VI over drug use, sexual content and “unconventional relationships”",
@@ -924,7 +1151,7 @@
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-20T10:00:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHY1d3d4cC12QkwxaVpFUzJabTBUT21pWEZiSGpPTk1wSlNrWlVwbVNQX2wwU0tlRm41Q2hJNkltUTFVOXNYM3JGcTQ1NnFObWtvQ2kwRndzOE0xSEttVTVPSkQwMTZ3cDhCTDhXZTdjMnJWdjh6Q1Nab3FCbzlFSFpzSWJ0dw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUxhb3IyR2Q4b29ablpUUnZ0XzdQeG1wbEJHWWlNOC1BSmdSVTFwMFh0ZktZd2xnOEhsRWxzX1c4MUctaXR2LWtkSnBDY0hib2xxQ0lGelFGRVYtb2Q1WmdrTjZGWHY4Q2s2MG5wV1lmRGlIVHZLVElrMTYtR2ZkcjU5UUhhMnEwaEJn?oc=5"
   },
   {
    "title": "What women should do when bladder leaks interfere with exercise",
@@ -1070,8 +1297,8 @@
    "title": "Sen. Cornyn if he thinks he would have won midterm election over Talarico if he won primary",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-20T08:31:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcVduVWZJZFFSNlRJaV9yb3JPc0NvWi1rQTJIaHZhN3VrTDBrZTBFS0lyN0ZFeVYzbXZPVHk2OGZ2WmdhSHQ0bVNnT1haNlFtNmtnb2pqWmdnMHpEZnNBcnhQM3c2V2FEeVIwNk01Y2VmaVdHNkhvenFHOElNS1FBS3pXb25aUUlmckhXNlZILV9zUVBWVnlES2hnbW1mX0hLbEZ3WDhNYTVVYk1rU0hfbHpEa3NEQUdoc3F3YkN5M3VMYnp1X3pMWWFEVXhwdXZoenpMYnQwb3lReGMwck8zT0p2SWtWQzQ?oc=5"
+   "time": "2026-12-20T08:29:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOVQ1bXBQUk1IOFhpRWdGU1Ria0tZUWlPX3FTR1VpbDdnYjRUQWhLWEExbk9OeXNMLW85X2hyS2pDQ0hSZjFhZjdoX2ZrY3VtLWpXNFJXbDRtMnV4WUltRWpYTnFnSmpHV1dvNTFPUlRjYW96YTdDbnJQak5rSUFSRDV6cUpBUm15MTZyaHZ2a3FnNWkxQ2hQSTRHT01ueXdnU1oyU0VIekpYZWVHR1haeUdjckpjU2lzWkhIWlVaSXVOUmc5cnlpZFRPY1NTMXl0T2RUa2FQb191MHl5OWVfZkhR?oc=5"
   },
   {
    "title": "Pets: Food, Supplies and Products",
@@ -1226,118 +1453,6 @@
    "lang": "en",
    "time": "2026-12-20T05:17:46+00:00",
    "link": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss"
-  },
-  {
-   "title": "Sexual misconduct cases prompt call for staggered age of consent in Britain",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-20T05:01:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdmltZy11czlGNzBDRHUzNE45UFM3dDNDUjJOdmY0VWtCX2Q0Rkh4Ulh6UGwxeEQ2ZFhoSTRqb0dlSWhmaEpGQWlyVHN3SEp3WUozdURoY0treFdnUWNWaS04U1FsMzRWdWd4WFNnQ0FJVFBxSW5ZNXdyZ3NBd2JvblhXRHBCQ2pCS1Zham5vUjhOSzQ?oc=5"
-  },
-  {
-   "title": "\"Je ne vais pas casser des gueules toute ma vie !\" : Alban Lenoir, l'homme qui voulait semer son ombre, incarne Lucky Luke dans la série de France Télévisions",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-20T05:00:10+00:00",
-   "link": "https://www.franceinfo.fr/culture/series/portrait-je-ne-vais-pas-casser-des-gueules-toute-ma-vie-alban-lenoir-l-homme-qui-voulait-semer-son-ombre-incarne-lucky-luke-dans-la-serie-de-france-televisions_8325429.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "L'œil dans le rétro : 26 événements culturels qui ont marqué 2026",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-20T05:00:02+00:00",
-   "link": "https://www.franceinfo.fr/culture/l-il-dans-le-retro-26-evenements-culturels-qui-ont-marque-2026_8276321.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "US strike on alleged drug boat in Caribbean kills four",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T04:32:33+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
-  },
-  {
-   "title": "Australia’s Department of Home Affairs hit by cyberattack",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T03:55:02+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
-  },
-  {
-   "title": "US Vice President JD Vance jeered at conservative convention",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T03:47:48+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
-  },
-  {
-   "title": "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-20T03:46:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2lCSGVXMHBYYU43NW1tS3EzcThVRjdRcTdsa1kyODJsa18zMzlCbGdpNUt1VGhEMk9yN2RVb3dzeUFVdXRKcDRRbUJreThkNWc5SU9XX21DNjU5cGJ6Q3pnY3RYSmxVZ2RZLWpnc0FFOHdDN2U0anJUMWZ2SnhfS3F5RUJtaXZaZ3FWYXo5TQ?oc=5"
-  },
-  {
-   "title": "Thief robs Brazilian reporter live on air",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T03:41:10+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss"
-  },
-  {
-   "title": "Giordania, nove persone giustiziate per 'terrorismo'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-20T03:33:07+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_a1948456-7b43-4605-bc56-2f42bffefd39.html"
-  },
-  {
-   "title": "5.7 magnitude earthquake hits eastern Turkiye",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T03:32:09+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss"
-  },
-  {
-   "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T03:14:20+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss"
-  },
-  {
-   "title": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-20T02:56:29+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_13dbe2a8-048a-4e85-b0db-0d6cfd556500.html"
-  },
-  {
-   "title": "Consoles and Computer Gaming",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-20T02:56:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBicWtBZVlzNmxScFZXZ3RoVU9KN0h5LXAxbGNTdko3d3MxdGJmelhQdV85My1fd1NGMFp0Ni1LRE8wM0xGbmlZMDFQV0lUMkNKeHdCVTlFRWZLcDQ2ekdhTl8wRlpyOWljN2FIaHF6QzM1Mnph?oc=5"
-  },
-  {
-   "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T02:47:23+00:00",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss"
-  },
-  {
-   "title": "Dozens injured at Israel’s biggest protest yet against new government",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-20T02:13:56+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
-  },
-  {
-   "title": "Serbia seeks international help to investigate factory explosion",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-20T02:00:53+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
