@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-21T22:12:22+00:00",
+ "updated": "2026-12-22T03:20:55+00:00",
  "items": [
   {
-   "title": "Famine threatens South Sudan as millions face worsening hunger",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T21:41:29+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss"
-  },
-  {
-   "title": "Gary Sick on Iran: Lessons From History",
+   "title": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-21T21:31:33+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUk10ZndoeThhMEl2dG1ldUgza2xheGtQTlEwNHNXYllzNjZhVG9YcXVjM1NQMU1fcVc2SXFKTTM2SldMcVBiUHRDTFYwZlBmNGNCNUJpRC1WTkNMN0tEVXpKS3g3UFhpTzFfOWNkQzFRdmd0R2xQT19pcW1VWGJmZUNKaklTVWlJS0djYXk2WmtCNDQ?oc=5"
+   "time": "2026-12-22T02:42:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU1lRVpKXzBOblpBX1hCM29jeEpNTUNZVmFNNUJNNndTcG8yU3VRV0FQTWM4VnpOaW9JQmZORlpFaDg4Mmx6bUl6aU5GQzdfQl9pNjVpOW5nNU5aaHBfT1VrOHpMT1IzLWdZWWhJcDNpemExS3BiRkhlS09SSktaQ1VjRkVreVowWFotUENRX0JURTd5TjJERE5rQVYyaEh3cmc?oc=5"
   },
   {
-   "title": "\"Suffisamment d'argent liquide pour les urgences\" : face à la hausse des cyberattaques bancaires, la BCE conseille d'avoir des espèces chez soi",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T21:13:17+00:00",
-   "link": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-[lestitres]"
+   "title": "SpaceX catches Starship booster, part one of double catch",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T02:33:04+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
   },
   {
-   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-21T19:12:03+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-22T01:35:15+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-21T22:53:07+00:00",
+   "link": "https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html#xtor=RSS-3-[lestitres]"
   }
  ],
  "breaking": null,
@@ -49,60 +49,60 @@
  "alerted": [],
  "phone": [
   {
-   "title": "Famine threatens South Sudan as millions face worsening hunger",
+   "title": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T02:42:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU1lRVpKXzBOblpBX1hCM29jeEpNTUNZVmFNNUJNNndTcG8yU3VRV0FQTWM4VnpOaW9JQmZORlpFaDg4Mmx6bUl6aU5GQzdfQl9pNjVpOW5nNU5aaHBfT1VrOHpMT1IzLWdZWWhJcDNpemExS3BiRkhlS09SSktaQ1VjRkVreVowWFotUENRX0JURTd5TjJERE5rQVYyaEh3cmc?oc=5"
+  },
+  {
+   "title": "SpaceX catches Starship booster, part one of double catch",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-21T21:41:29+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss"
+   "time": "2026-12-22T02:33:04+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
   },
   {
-   "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+   "title": "Eisenkot leaves for first meeting with President Trump",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-21T21:37:11+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss"
+   "time": "2026-12-22T02:26:20+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
   },
   {
-   "title": "Gary Sick on Iran: Lessons From History",
+   "title": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-21T21:31:33+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUk10ZndoeThhMEl2dG1ldUgza2xheGtQTlEwNHNXYllzNjZhVG9YcXVjM1NQMU1fcVc2SXFKTTM2SldMcVBiUHRDTFYwZlBmNGNCNUJpRC1WTkNMN0tEVXpKS3g3UFhpTzFfOWNkQzFRdmd0R2xQT19pcW1VWGJmZUNKaklTVWlJS0djYXk2WmtCNDQ?oc=5"
+   "time": "2026-12-22T02:03:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5"
   },
   {
-   "title": "The Situation Room with Wolf Blitzer and Pamela Brown",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-22T01:35:15+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-21T21:15:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1ZDU196NnVYS0dxeGFNYldReDBWa2s4cS1aMTk4bFhRUUxVTmMySXVvelhRWG1KNVVMMEp0ZTdoWUZhUm55Slc0dzA5ZUM1Z0Q3aGhfZ3Fuak5ncDZkUU9tWDdvaF9XV1BYZEFSeUhzR25oLXdSVkkwVXZWNk5JLWJvSGgyZFp3b01xb1h0VHNCanJhRU03aDBIUzRCQ015YWl5RjdVVFZzTy1vVVFFWjZPbXV4Z3lNN1NjQXBqbnZzR1czMkhyR0Y3Mzcxc1U?oc=5"
+   "time": "2026-12-22T01:29:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjR6Zk9EbzIxS0ZuUmsxVXhMZU1mcGhWUFlwZDZWUkJTaThHazhFN0ZtbnNYTXB2NWtySjFTd2diQVBfMENCRVB0QUxpUko2ZzlWYndOV2Nxb3pMUWtUTHNsSllweXVYX1VoX1dhZGsxTFFTMFdhaWZLTGFTTHVMVXo0VnozWnpDSXhNQ1A0YmctM096dnNfVElXNXZxQWM?oc=5"
   },
   {
-   "title": "JD Vance Faces Growing Resistance From the Republican Base",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T21:03:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEhUcEdueE5CdU9QYUFQM2o2cDJ0a0ZnQ2tmNUQyeHlHUVFxaDZva1EzaXFNeWtVOXBPbXZKMDRLd3l0Q1dEMjRJeDNQTU9wN0REZTNEVEJSOElSMWRWRHhoaGlVZXVXeGtjd3FmelhyMjZSM2xvcm5pLXVDaFhrRXhGT2ZyNEtGYmNvYzc3R3R6Q3NfSEE1c0FzYVc?oc=5"
-  },
-  {
-   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-21T19:12:03+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-21T23:06:49+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "title": "Why Canada is asking citizens to keep cash on hand",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-21T18:58:37+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-21T18:35:49+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-21T23:02:47+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -159,6 +159,19 @@
   "since": "2026-12-21T22:00+04:00",
   "items": [
    {
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T21:36:41+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
     "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
     "source": "Al Jazeera",
     "lang": "en",
@@ -167,6 +180,17 @@
     "sources": [
      "Al Jazeera",
      "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+    "time": "2026-12-21T21:05:29+00:00",
+    "sources": [
+     "Al Jazeera"
     ],
     "breaking": false
    },
@@ -193,35 +217,13 @@
     "breaking": false
    },
    {
-    "title": "Vertici Ue, 'deploriamo l'adozione degli Usa del Match Act'",
+    "title": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/vertici-ue-deploriamo-ladozione-degli-usa-del-match-act_00c3bd72-832d-4a04-b8d1-d2064144ff2f.html",
-    "time": "2026-12-21T22:05:11+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_7b2fa639-d35a-4aa7-ac03-381c1c03f617.html",
+    "time": "2026-12-22T00:19:42+00:00",
     "sources": [
      "ANSA"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'",
-    "source": "ANSA",
-    "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_1b925992-0522-4c67-a2d0-119a7d4690d3.html",
-    "time": "2026-12-21T22:01:59+00:00",
-    "sources": [
-     "ANSA"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Famine threatens South Sudan as millions face worsening hunger",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-    "time": "2026-12-21T21:41:29+00:00",
-    "sources": [
-     "Al Jazeera"
     ],
     "breaking": false
    }
@@ -230,6 +232,19 @@
  "overnightEn": {
   "since": "2026-12-21T22:00+04:00",
   "items": [
+   {
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T21:36:41+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
    {
     "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
     "source": "Al Jazeera",
@@ -243,55 +258,44 @@
     "breaking": false
    },
    {
-    "title": "Famine threatens South Sudan as millions face worsening hunger",
+    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-    "time": "2026-12-21T21:41:29+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+    "time": "2026-12-21T21:05:29+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-    "time": "2026-12-21T21:37:11+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Gary Sick on Iran: Lessons From History",
+    "title": "Boebert resigns early from House after losing reelection",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUk10ZndoeThhMEl2dG1ldUgza2xheGtQTlEwNHNXYllzNjZhVG9YcXVjM1NQMU1fcVc2SXFKTTM2SldMcVBiUHRDTFYwZlBmNGNCNUJpRC1WTkNMN0tEVXpKS3g3UFhpTzFfOWNkQzFRdmd0R2xQT19pcW1VWGJmZUNKaklTVWlJS0djYXk2WmtCNDQ?oc=5",
-    "time": "2026-12-21T21:31:33+00:00",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSm1VQU44T2QyRTBPUW1mY0gxdGlWa3hiWFZDaTlyTmlDM3FHcGtmb1VQNnU3MG0wMUZhWS1OWTNLOUFUZkxjSzUwTW0yZkJPMzRtTkNrZnNKWWdqeUVLcWpuYk1fcWxhTUFRX05xNDJOSm82cUcyb0JYWlUtRVViUDB3UnVZcG5YYkdfNGdXdTZTc1pPTXJ0WmFBMA?oc=5",
+    "time": "2026-12-21T22:53:27+00:00",
     "sources": [
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-    "source": "Al Jazeera",
+    "title": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+    "source": "CNN",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-    "time": "2026-12-21T21:21:22+00:00",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjR6Zk9EbzIxS0ZuUmsxVXhMZU1mcGhWUFlwZDZWUkJTaThHazhFN0ZtbnNYTXB2NWtySjFTd2diQVBfMENCRVB0QUxpUko2ZzlWYndOV2Nxb3pMUWtUTHNsSllweXVYX1VoX1dhZGsxTFFTMFdhaWZLTGFTTHVMVXo0VnozWnpDSXhNQ1A0YmctM096dnNfVElXNXZxQWM?oc=5",
+    "time": "2026-12-21T22:15:06+00:00",
     "sources": [
-     "Al Jazeera"
+     "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "The Situation Room with Wolf Blitzer and Pamela Brown",
+    "title": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1ZDU196NnVYS0dxeGFNYldReDBWa2s4cS1aMTk4bFhRUUxVTmMySXVvelhRWG1KNVVMMEp0ZTdoWUZhUm55Slc0dzA5ZUM1Z0Q3aGhfZ3Fuak5ncDZkUU9tWDdvaF9XV1BYZEFSeUhzR25oLXdSVkkwVXZWNk5JLWJvSGgyZFp3b01xb1h0VHNCanJhRU03aDBIUzRCQ015YWl5RjdVVFZzTy1vVVFFWjZPbXV4Z3lNN1NjQXBqbnZzR1czMkhyR0Y3Mzcxc1U?oc=5",
-    "time": "2026-12-21T21:15:32+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU1lRVpKXzBOblpBX1hCM29jeEpNTUNZVmFNNUJNNndTcG8yU3VRV0FQTWM4VnpOaW9JQmZORlpFaDg4Mmx6bUl6aU5GQzdfQl9pNjVpOW5nNU5aaHBfT1VrOHpMT1IzLWdZWWhJcDNpemExS3BiRkhlS09SSktaQ1VjRkVreVowWFotUENRX0JURTd5TjJERE5rQVYyaEh3cmc?oc=5",
+    "time": "2026-12-22T02:42:04+00:00",
     "sources": [
      "CNN"
     ],
@@ -302,11 +306,298 @@
  "breakingLog": [],
  "history": [
   {
+   "title": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T02:42:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU1lRVpKXzBOblpBX1hCM29jeEpNTUNZVmFNNUJNNndTcG8yU3VRV0FQTWM4VnpOaW9JQmZORlpFaDg4Mmx6bUl6aU5GQzdfQl9pNjVpOW5nNU5aaHBfT1VrOHpMT1IzLWdZWWhJcDNpemExS3BiRkhlS09SSktaQ1VjRkVreVowWFotUENRX0JURTd5TjJERE5rQVYyaEh3cmc?oc=5"
+  },
+  {
+   "title": "SpaceX catches Starship booster, part one of double catch",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T02:33:04+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
+  },
+  {
+   "title": "Eisenkot leaves for first meeting with President Trump",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T02:26:20+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+  },
+  {
+   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T02:17:27+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss"
+  },
+  {
+   "title": "Speaker Johnson takes Jake Tapper on historic Capitol tour",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T02:03:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHBMbXVpak1NM1hsZ3ZIQjA0ZlcwYnVoU28wY0lIaVZnMEFtV0NxMktUR0QwQlRWQThvbnM0cTg3dnBucGVqN19Ea0RJZmtuay15SVl4RTBBQURGVzVuc3B3NHR6QTlwUWlHQWpaNktzRERSVmoyMXlUU2E3cjhCVm9BQTBYaE9IOFdQeHV2TUNRR00xblBvUmVwOA?oc=5"
+  },
+  {
+   "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T02:00:14+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
+  },
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-22T01:35:15+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Six-storey building collapses in Konya, Turkiye",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T01:31:01+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
+  },
+  {
+   "title": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T01:29:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjR6Zk9EbzIxS0ZuUmsxVXhMZU1mcGhWUFlwZDZWUkJTaThHazhFN0ZtbnNYTXB2NWtySjFTd2diQVBfMENCRVB0QUxpUko2ZzlWYndOV2Nxb3pMUWtUTHNsSllweXVYX1VoX1dhZGsxTFFTMFdhaWZLTGFTTHVMVXo0VnozWnpDSXhNQ1A0YmctM096dnNfVElXNXZxQWM?oc=5"
+  },
+  {
+   "title": "Poland detains four suspected of Russia-linked arson plots",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T01:12:23+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss"
+  },
+  {
+   "title": "- CNN",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T01:09:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWg4STdZaEFOY2Q0Mlc1anFNZU15bFEyMWVIdG0wclpCQV9TeG5rcTVTMWtpeXFoZ08tMjdDeDZEWF9LT0t5ZHZnX3FoV2lpOFpzWDVudW9CN1VsVVVFaXNnNFBHemhpMkEzQTZKdktOUmtPaTJ5d2FUNm1ST3haZVZIN2FacnV5RVczTEJKLUZWdw?oc=5"
+  },
+  {
+   "title": "Buffalo grocery store shooter convicted in federal racial hate crimes",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T00:53:25+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMTBLRVdYM0xYRVg1ZUxrRU9kM3BOSXhTeGtqY1ZpdmJ4b1NoeEZOTHQwUW5vY3VpNUVENmNjZHYtMmItODhNVERQMkdpdkRsWWtjbko1c3JyR0pVX056SnRiTE1IeXRfb1czYWQzZndCVEVLWTVoQnhzcFlmd3ZVQzIwUDVnVTVId3ZSQlFvbGZydVFqV09LVmE1UXc1MHpKN1JaYWIxT2l4eTlWR2JvMEEyS2t4ZjQ?oc=5"
+  },
+  {
+   "title": "Boebert resigns early from House after losing reelection",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T00:52:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSm1VQU44T2QyRTBPUW1mY0gxdGlWa3hiWFZDaTlyTmlDM3FHcGtmb1VQNnU3MG0wMUZhWS1OWTNLOUFUZkxjSzUwTW0yZkJPMzRtTkNrZnNKWWdqeUVLcWpuYk1fcWxhTUFRX05xNDJOSm82cUcyb0JYWlUtRVViUDB3UnVZcG5YYkdfNGdXdTZTc1pPTXJ0WmFBMA?oc=5"
+  },
+  {
+   "title": "How Agustín Tapia became the world’s best padel player",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T00:31:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04U3RYdHZDWU94TkthajBnTmZxaWEyV0g0NGJJV1kwOWFnYkVpRlRLYXhpTzFBRXJUZTB4TXoxODYxd0tjMDZvSlBjTElGS052R3hwMF9EUFFUZEFOMGRCY3NCVVRyLU5BV3BWSFoxV1lTZHlycFhIa05TR190UQ?oc=5"
+  },
+  {
+   "title": "How Trump’s former body man became a far-right foe of JD Vance",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T00:29:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTG5wNDFsTHhVWUJwQkVuZ1pGRzgxMi02UU5nODY0WFV3R19GVVFfc1N1THFmN0tXRTdBc1hRRzd5dDkwVGJWYmFYb01oYkZHMUx2a3BLeC15UXlKSnNGQ1lQOG1hQVpSSlY0bWFyUWtaVXNIZHVqN1JxN01laWhGbnZ3VlNRZw?oc=5"
+  },
+  {
+   "title": "Sirens sound as Kuwait comes under Iranian attack",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T00:20:07+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss"
+  },
+  {
+   "title": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-22T00:19:42+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_7b2fa639-d35a-4aa7-ac03-381c1c03f617.html"
+  },
+  {
+   "title": "What is the biggest revelation from Lutnick’s testimony?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-22T00:14:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTI1eUZFX21SWnhzVUxfQlNjeENiazJYQVNsc01lc0lPZm80RFVmQ1g3Mm1UQnlzMWhOX0hXUjMxb3pNSHNncTNtOHk1VEdLb1FBRE5VTEtnb0JyVVp1eUdwWG5oeDVrc2tVVER5WUlPM1N4SmZhaHg2UlFlaHZlWWg2UWJIVnBZT1ZqZmlFOHk5Skx1bXF4R08zcHF0aHhVUll2Vw?oc=5"
+  },
+  {
+   "title": "Neymar rinnova il suo contratto con il Santos fino al 2027",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-22T00:10:53+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/neymar-rinnova-il-suo-contratto-con-il-santos-fino-al-2027_eda0d738-0f03-4c1f-97bc-940fbbebd9d9.html"
+  },
+  {
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-22T00:00:00+00:00",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+  },
+  {
+   "title": "House Foreign Relations Chair on whether the U.S. faces an imminent threat from Cuba",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T23:53:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDZlemJONFA2NEpIdExkMFlITm9uTVlrWmpSdmhsS2xocXI5MXozY1d3blJVNklaNXRuenJvem9oTFlUSklONmVtLVJzNzl2WUJnZEF2bUo0Wm1sU25QR2dFWnhJZFZLN19JS0hqMGxvSFNjcC1wUTdoZXQ2OW8xejRDWFNSQXRnVnZkR1RxQ3VmdmNxcDNoZ1lwdUNXMzhwT3RSdG5XMVh4MjhKQ3dzTnptZkRnMjczNXNwVTkzOGVPUnFuOEpWSA?oc=5"
+  },
+  {
+   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-21T23:43:42+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss"
+  },
+  {
+   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-21T23:42:12+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss"
+  },
+  {
+   "title": "Iraq condemns drone strike amid suspicion of assassination",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-21T23:38:01+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
+  },
+  {
+   "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-21T23:35:31+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss"
+  },
+  {
+   "title": "House Passes Bill to Crack Down on AI Chip Smuggling - The Arena with Kasie Hunt - Podcast on CNN Podcasts",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T23:13:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZHU1pBdXNteUZGMGczcW94SUJlcEdMUW1fNWdWbTJRaHl2TjRFTU1xa3p6c2ctSks4aUp5TF9JVnR4SkYycGkxcHpLazJTSTVsODRzTUo5c3hxTFZsNHVWZy1NSXVYdkg5Uk1rdV80NlpMSDZtdWN0Q3Z3Q3pMX1E0ZWZCNzZaRjkxOWNKWHZCUGdzTVFkNXRDVzBTYVRMN25FbUcxYTVkUQ?oc=5"
+  },
+  {
+   "title": "CNN News Central",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T23:12:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTZE9GZkc5YlJPaWRJdkdUdGJuT0hKMXVNZnlpT09CQzRKOXBMLU1JVmVRZXNMbmZENG45ekVTZ1NVcklfbWVab0k1cExtd0xheWhOa3NqY2JwTWwwdkIxQUhucnRIRXYtRGZJbFFXaWQ?oc=5"
+  },
+  {
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-21T23:06:49+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Why Canada is asking citizens to keep cash on hand",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-21T23:02:47+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Lauren Boebert resigns early from House after losing reelection",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T22:53:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XczBnT1NnYkVaT3I3X21JVWo1M1cybGY4QXI3N1ZVZGEwVS1yc04xM2gzRGVBWHU0ZjNTLXNVNkZQT2F3LXVmN05DWC15VU5pUVNXcnVvZ1JRc08wQU9YS0dYY1kyMVlUUnZLS1NnR0NZb1dtU0hz?oc=5"
+  },
+  {
+   "title": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-21T22:53:07+00:00",
+   "link": "https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-21T22:46:57+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-21T22:44:35+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Trump administration proposes subsidy for married stay-at-home parents",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T22:38:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTlF0Z2ZsNnM2bnM5TC1KVERqWW1iZmpJU251SmpGSDlXbDZlckJtVHJjcmVXWE9CcmhqR1A3VkNJMThnUThzdzg4ZWM2eDNkUWtTOGRyck9RWXR2Wk1zUFlOWEJobXhfTHlhNk5TdjNoLWNDT0JkSXlzMmc?oc=5"
+  },
+  {
+   "title": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-21T22:29:15+00:00",
+   "link": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-l-archeveque-de-paris_8339111.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Elon Musk and SpaceX deposit shares in Trump Accounts",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T22:15:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50QzU4SjdNTEwtZE9xcW1YcEN6bGxvRm5ETG1nMmk3Wkk5YXdiX2Z2VlIwcEthRi0tRWJGaVVRSzMtTGlFTmZoa0FJQlpfbFRndmo1WXFxblVlNUZ5S01HdXlVRlM4R1lLS3JJRV9ycGxXWDZLYVh1b2VwWQ?oc=5"
+  },
+  {
+   "title": "Welcome to the AI Wedding of the Year",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T22:14:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbU1LR0J1RnZzTFktb1JlUnB2UDNDVTRmN2IxaTVEcVBxSlNhNUhSX1dicV9OcExPdWYzVHVqSDY2LUxyZVFtSFJ0Q0tENjZ4UFNUU2c4VXA2dktpYmZucm9hampuZ2VtYlhDNHJLZkg4bTlxMXRub21QMkZNb0Z5ZVhFYTkzN2NPYnV0TDhxOVFDSXc?oc=5"
+  },
+  {
+   "title": "Amid UN turmoil, US will enter 2027 with top jobs unfilled",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T22:13:33+00:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVNEhuakZSdW15YkxXcHZyS2J3X3NzWlpEcjJidjlJaHg1MGJFcjJMbDZ2SnVmU1pTenpvNnk4QkIxMlhybkFSSy0yb1loZFBTcGdWR2Z1V2l0LVZ3OXlxNjg4TWFJbHU1SGJzeGsxN3RQZG8?oc=5"
+  },
+  {
+   "title": "\"Une découverte magnifique\" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-21T22:09:40+00:00",
+   "link": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-21T22:07:32+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss"
+  },
+  {
    "title": "Vertici Ue, 'deploriamo l'adozione degli Usa del Match Act'",
    "source": "ANSA",
    "lang": "it",
    "time": "2026-12-21T22:05:11+00:00",
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/vertici-ue-deploriamo-ladozione-degli-usa-del-match-act_00c3bd72-832d-4a04-b8d1-d2064144ff2f.html"
+  },
+  {
+   "title": "La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-21T22:03:13+00:00",
+   "link": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'",
@@ -323,6 +614,13 @@
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-congresso-usa-approva-i-controlli-per-lexport-di-chip-per-lia_2111258d-ec1c-40f1-87d6-cdfed4974a27.html"
   },
   {
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-21T21:55:59+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+  },
+  {
    "title": "Famine threatens South Sudan as millions face worsening hunger",
    "source": "Al Jazeera",
    "lang": "en",
@@ -335,6 +633,13 @@
    "lang": "en",
    "time": "2026-12-21T21:37:11+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss"
+  },
+  {
+   "title": "House approves bill to crack down on chip smuggling amid Nvidia probe",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T21:36:41+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZaEZnLUhJcEl3N1pNREJURXlyeUVxZWk0eENjUzBpeTY5YUxpNHR0a1hJWWU4MHVQcnhXUC01YkpTQWtvYnhDdmwxT1pkX3FLdVBuR21XX095dlZ5VUFrbnFpcmoySUY1NHFZOS1fai1lUFVf?oc=5"
   },
   {
    "title": "Lanciato lo Starship di Musk",
@@ -435,13 +740,6 @@
    "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/au-liban-les-casques-bleus-francais-preparent-leur-retrait_8339105.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T20:31:21+00:00",
-   "link": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-l-archeveque-de-paris_8339111.html#xtor=RSS-3-[lestitres]"
-  },
-  {
    "title": "Le PSG victime d'une cyberattaque, des données d'abonnés potentiellement exposées en ligne",
    "source": "franceinfo",
    "lang": "fr",
@@ -531,13 +829,6 @@
    "lang": "en",
    "time": "2026-12-21T19:12:03+00:00",
    "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "- CNN",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T19:05:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWg4STdZaEFOY2Q0Mlc1anFNZU15bFEyMWVIdG0wclpCQV9TeG5rcTVTMWtpeXFoZ08tMjdDeDZEWF9LT0t5ZHZnX3FoV2lpOFpzWDVudW9CN1VsVVVFaXNnNFBHemhpMkEzQTZKdktOUmtPaTJ5d2FUNm1ST3haZVZIN2FacnV5RVczTEJKLUZWdw?oc=5"
   },
   {
    "title": "Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban",
@@ -638,13 +929,6 @@
    "link": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "How Agustín Tapia became the world’s best padel player",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T17:43:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04U3RYdHZDWU94TkthajBnTmZxaWEyV0g0NGJJV1kwOWFnYkVpRlRLYXhpTzFBRXJUZTB4TXoxODYxd0tjMDZvSlBjTElGS052R3hwMF9EUFFUZEFOMGRCY3NCVVRyLU5BV3BWSFoxV1lTZHlycFhIa05TR190UQ?oc=5"
-  },
-  {
    "title": "\"On ne peut pas les obliger à rester loin d'un ordinateur\" : entre prévention et sanction, la France tente d'empêcher les mineurs de basculer dans la cybercriminalité",
    "source": "franceinfo",
    "lang": "fr",
@@ -692,6 +976,13 @@
    "lang": "en",
    "time": "2026-12-21T17:01:36+00:00",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNmNka3BLZzNndXRtN0dKZVBCZTJ5OXBZcEx3NmJuQUJMNG1PUW10OFZkcmtHTC0zNDNEWW1TOUROSTE2UzBuZ1Robm1DdlNGYXFYNzlZY2tVS0trWmJoQ3FXMHNaVGpYQ3BHbFR0b3d6QQ?oc=5"
+  },
+  {
+   "title": "CNN.com - Transcripts",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T17:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dlhfTDc4MUhmMm5aQ3JKODFxUV9HV25BaF80S1pNYk5UMUkzbGxLelp6aDRabEE1TTRUaDNzSXJMOUF0VGdzcFNlWDZxV1ZQTW56dlU5b24xdTBpMldrSFlmbGpDb2hiNDJBV2VTaw?oc=5"
   },
   {
    "title": "Rory Stewart: The United States may no longer be on our side",
@@ -806,6 +1097,13 @@
    "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss"
   },
   {
+   "title": "CNN Newsroom",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T16:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnNUJxc1hJMVNnRWVkSFJMZi1rY05uTXRTQldHSzlua1JDbDdCOEpBWHVvclBQYVBNUkRuVHJtYnVIX3MtQldtMUNPTEliQ25tdGhpbmRBMXYxR1dCai1nOTZxZHNnRFdVNGR5S0E4bEg?oc=5"
+  },
+  {
    "title": "\"Ce qui va se passer demain, on n'en sait rien\" : au Sud-Liban, le départ des Casques bleus en 2027 inquiète la population",
    "source": "franceinfo",
    "lang": "fr",
@@ -909,13 +1207,6 @@
    "lang": "en",
    "time": "2026-12-21T14:55:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzlZS3BlRUZSeTM1ZVlhRG55dkVyRHp0NFJmeFVSNjZLZkp5VF92dW11bW9jbTM1ZmhURXk1cXd3aURWYVFLX2xkaVpkMG15RlhsQkNxaExGOEViNlgzRXg5eWJySXFPUS1yNy1ndmNiUHBrRXdTMGJyMF8xcFEydExPcw?oc=5"
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-21T14:53:39+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "US military acquired Chinese-made software with serious security flaw, researchers say",
@@ -1093,13 +1384,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "CNN News Central",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T13:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wY0FERnRaZU5BdG1PWWVUYWNCWDVRWW05UWlQQURLQTRxSGtXb2xiM2ZrM0ZHcmJHWWZhajlmNVM5dDRwTDdybHp2UXBmOWhTTF9KN2R0LWtVR0xpbHN2X1BuU1Fod0xVaHE0NV9NREo?oc=5"
-  },
-  {
    "title": "La Commission de la carte de presse victime d'un vol de données touchant les informations \"personnelles\" de \"dizaines de milliers de journalistes\"",
    "source": "franceinfo",
    "lang": "fr",
@@ -1184,6 +1468,13 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss"
   },
   {
+   "title": "Investigation Into Megaspeed Ramps Up",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-21T12:12:38+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOF9mNHFESi1LVFp1a0RpXzhFUERMRDVUNFBWUGFiNHhfRzU2TU5jdjdNN0pXVGhBekJDSExVeXhlQjJ5dE9VanJDUnBVaFZPam8tU3ZldVFscDJKYmg2RW9KU2tRbEw5dGM4cVIxZjRLdUZpR1c4SzBmZDlRcHlsRlBKN1pFVDVZQVBfQWxHZVR1RmZsSzQyeQ?oc=5"
+  },
+  {
    "title": "French FM enters Gaza, calls on Israel to lift blockade",
    "source": "Al Jazeera",
    "lang": "en",
@@ -1252,363 +1543,6 @@
    "lang": "en",
    "time": "2026-12-21T11:25:43+00:00",
    "link": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss"
-  },
-  {
-   "title": "Mort de Frankie Valli : quatre titres inoubliables du crooner des Four Seasons",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T11:15:45+00:00",
-   "link": "https://www.franceinfo.fr/culture/musique/mort-de-frankie-valli-quatre-titres-inoubliables-du-crooner-des-four-seasons_8338323.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "L'option pour \"exclure totalement la musique générée par IA\" est désormais disponible sur l'application Deezer",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T11:03:55+00:00",
-   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-option-pour-exclure-totalement-la-musique-generee-par-ia-est-desormais-disponible-sur-l-application-deezer_8338505.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "How a Supreme Court argument came down to a coin toss",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T11:03:53+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNSYTNDeWFZWTU3MVFkVkh3bEY4MDhWekZ1SVJfRVZxZlhBamU2OFl5SVZFcVhnRUtaZ0hmemtqYmNaNFRFUUEwTFNoVkIyY0hCQ1RnbG5qdFpkcWo0SmNyM2M5Y0IxSnFrcnVFZ2tiV2pscmFrSjAwLXpNcW9Bb2pkMGg4Y19PaWZEeks1V2xBdjlTMkpSNXFpdHk4MFlBa1MzSldNNmdTWllUZGc?oc=5"
-  },
-  {
-   "title": "MAGA’s sharpest legal tool is now in Democratic hands",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T11:00:26+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT3dWMWR4NHEtb1VQNUdnTXYyZnZ6Mm9ta1ZWcGp2emxxWTl2bUxXejViUG5iX0Q5STJaNjhUSUQyaEFaNi1XNXRqMFVHRWp5U05TTm5fOEp4YnRjSEY5MTZ1MkptM0ppMm1nX016Y1JmMDl1MkVwUVIwSUo5d056UTVqSjM?oc=5"
-  },
-  {
-   "title": "Trump made it easier for staffers to cash in as lobbyists in second term",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T11:00:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVVQX2V2Rmo3a1ctRXRxSWRXTklVYW5lOXM0SUZsTUV4T19tZzJ4eXZqSXU3aEFHYWtsVHRLYllqdnJZQnhNTHZwaWhSNHBDUnpSUHZadVNLQXlDclExU1h3QW81MkF0S0JnS0laT1NNN1ctZS1pZWdlQk1vT0dZYWhmSHUtaHV3LVJZTA?oc=5"
-  },
-  {
-   "title": "Norovirus is here for the holidays. Here’s how to avoid it — and what to do if you get sick",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T11:00:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFJHOTJVdEhLRjNvM0tEeUsxREJ0Q0NzRUFvMk1qWi1vYThQU0tiUGt4bkc2S0Vid1hOM0dKRkx6SUN5aHAzWnc3ZjVkVm9aLWxWQWc4SlV6WERyWjd4cjdXLWJfZG1GR0N4REo3WnV4LXM5ZTVNNms0WjBQRi02VA?oc=5"
-  },
-  {
-   "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T10:51:04+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss"
-  },
-  {
-   "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-21T10:43:28+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T10:43:05+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"
-  },
-  {
-   "title": "Pope Leo makes new call for Vatican leaders to address abuse with transparency",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T10:39:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RTURHMWozQ0VnaU9pRE9rOWRKaGd3SlJhS0xZZk5fTTN0VURzWWRLVk5tTEVUakt4dHd1am9WZTlQQ2hXdUN4LVNhV2VCQlNvTGE3WWdqME1ZWmhTdE1vVVN4Yy13bWhVcmZxd0VHREU4Zw?oc=5"
-  },
-  {
-   "title": "Passengers stuck on tarmac at Seattle airport for over 8 hours",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T10:37:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnIxRkpqSHNDeWRyMHFQMW1uTzhmdURXWnY0MG93bVlrc2NnTUdibjZqSHRPczhQNVJUS01ES2I2NUlhUG5YVTV2YkljNHZPRmVib0kzcy1PNHU0cHR6MkdLZW5LYlMyQlZvOUIyTnhEMTJnXzFFRzJhS0g3OWZhRGVQdTA5WnZVZkozMFo1cV96d25mMTl6Q3JMU1FmUDRJV1F1WUFRTG1mNUxrblE?oc=5"
-  },
-  {
-   "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T10:35:35+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss"
-  },
-  {
-   "title": "American artist paints baby Jesus in Palestinian Keffiyeh in Bethlehem",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T10:32:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNTRPWlZFQmlWdnEzaXJ4dFU1cHNhYm9QSmM1ajlqdmViOGJ3eXVLM19jWmlCckhXRXplY2hVcGN4dElncERuVVljUlJxdWN3RHViLUp5eUZ6RldKNU4wVHE3MmVJRUhVWjF6LWZNM3dsRWpCLW0tR2daWWRXMWg5dERvVG8wazNQYWRoR3d3aGtmeGpuejBQMGxOdDNSZUM2WXBmZ1FhZFB4Z0pab1lSMU1tVHZFZWw3b1FQcXJ1YkQ4QQ?oc=5"
-  },
-  {
-   "title": "Frankie Valli, The Four Seasons frontman and ‘Jersey Boys’ inspiration, dies at 92",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T10:25:01+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFVlLUhITFQySWYyLWFmTG9HWmVtbGV2ZTJGb1oyT2pOTWFkZXVoeDYybEVzcTBUZEJsRl91anI4cXItdDlBamtpU0lGUEZLYkVkcjRDSUx3c09ZYWI1QkZRWVNld3lUMzlDdWU1eFRUcGxxWl9fRW9iQlNDZ0d2N3lQLUhZSXFycDZaR1kzMnNSbnNkQ3hOaF9XZ3djRFNjSXU1WUhlM2xJczQwV2RsWmNXaEVpc0hBRXRaM2JBMGlMdlE?oc=5"
-  },
-  {
-   "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T10:11:01+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss"
-  },
-  {
-   "title": "How Padel went from niche pastime to global phenomenon",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T10:10:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oNDY2ZzZHRXFOdm53Ujk1YkxHeXN5OHRpbTVuREFUTVl6MXZPbnJiREVtblRmR2IwMU51aV9MR2N5QWE1Y18yaHRLaS1FUjd5VTJITjRkaXdCN3J1S2VFUUJfUDNuMmVzUjVQNXFwZ0RaUUJhN1hVZWdiS28?oc=5"
-  },
-  {
-   "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T10:09:12+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss"
-  },
-  {
-   "title": "Advent everything: The countdown calendar moves far, far beyond chocolate",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T10:02:38+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OdE1ULXlfYlR2RDRBRXdEYTdXZEdmRWR0NVU0VFFMT25PSmRpRXpMNFdBVEZ3ak9IaUZvZ3lGblN2RlJIamtiRjNkZDU4SWJ5TGtmR0pPRURmQThUY3FuUm8zR05xVlZ1ZGNsd3FOaWJha3ZGaEE?oc=5"
-  },
-  {
-   "title": "FBI workers rush to redact troves of documents headed to Congress",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T10:00:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rTENvWlhWZEpQVzlXd1hQUWxNa0h5ZENJQkRXdGFyOUdNSHBDSE1WaDdRS0xKMjMyZkZjTl9VcllCNTBUOUp6OGZhRUhqdGgzQVo3b3U1SjJOYUJlX09NLXFnZ2lGOUU1Yk5sUV8zM1RvTWxtTFB3eFVEeHplT0E?oc=5"
-  },
-  {
-   "title": "Republican Sen. Joni Ernst says GOP ‘got what we deserved’ in midterms",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T10:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE1Kc051clZtQXk3QTJ4akd0bVVLT01ybDRycWNxVlM5X0pUR3ZEQ01LRmduRFpuVjM2RDhQNFFMSURsNUJRbzVjRExHRnZkZ3FZN25WQkYyRTI0dUNDX2V6eDY5dzZFZk05QV9jNE1wdUxaNGF5TW00Y1JuVkw1U0dsaDNGRE5JWGIzNTEtSVpZRFdjR2c?oc=5"
-  },
-  {
-   "title": "La circulation ferroviaire sur le pont de Crimée a été rétablie, au lendemain d'une nouvelle attaque ukrainienne",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T09:59:56+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/la-circulation-ferroviaire-sur-le-pont-de-crimee-a-ete-retablie-au-lendemain-d-une-attaque-ukrainienne_8338395.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Avengers Doomsday et Dune 3 ont dépassé les 2,5 millions d’entrées en France",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T09:52:50+00:00",
-   "link": "https://www.franceinfo.fr/culture/cinema/avengers-doomsday-et-dune-3-ont-depasse-les-2-5-millions-d-entrees-en-france_8338412.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T09:49:48+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T09:47:43+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss"
-  },
-  {
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-21T09:41:29+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "CNN Transcripts for December 21, 2026",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:41:27+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rM1FhVHFwdFd2VXh6T2RGbWxiY0FZbFdnc3F3eVlkSVUzUHpoT3NaSEFETV9XbkFfVHdNZTJFcFBGaV9WNGE5RUxvQ1V0RTJVZTkyeml3?oc=5"
-  },
-  {
-   "title": "Why you don’t need to go to things. Really",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:31:38+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaE13WmJ3VnJRWU1MUjdUejZ0NGpDX0hEMWtRQ0VVWEk2SmdKN2RWV1NpdFpSWmQ4XzgzN3JDWWI1MHdPbVpvTXRtTnNvbHRFWHdkT2VXMTlLZmZ2eGU5NkY0SDFDdkZ1VGxhX1Z5R2RaLWViS3FSR2RrSF9aclBnSjZ5OUtyM3BZQk5uR21IUDUwdzJyTlNSMUxpWklhMmM?oc=5"
-  },
-  {
-   "title": "CNN Newsroom",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWVmRLQUJDR2g0dkhpNmk0eGctVlhKZVRZR3d1ZmJZd3hzSmtQRnVmanFQOTBNeE1Ybkh2U2huZTF3ZUxzak1PNmhxY19WeGI3dTV4bW04cHk2RzV5bUlyQ0UxTW0xMUxuZTlVeGtOR0o?oc=5"
-  },
-  {
-   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-21T09:28:34+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:18:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2RaMm96N3ByNzl1Ql9TWWFvYzY1czl6WmhRY2NjTzJiaVNLeFpkRXFjaGlISmVmWkphek1vWHRrb0d2TWpJQTlCZVl3VWwzY3hHV2o0WEE3YmRiMmFidzdyc3dEOG03b0FiQ1pBZk5KNThWZFlNclFuZ0x5SkhyV1pB?oc=5"
-  },
-  {
-   "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T09:02:05+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss"
-  },
-  {
-   "title": "In Puerto Rico’s dry southwest, a $2 billion resort plan fuels a fight over water",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:00:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamd3ZkNTYTdGVXFqVXJ2OFlveHVnRjcxUUxkc0czYl9jRGhVa0pKYmpPQ3VJdjZ2eFhlVFlYY3czVFZXVGlrSHhPSzk5VERGWnNCTXFPNlloR25QeWRjMU1qeXEyX01GcjBCTHZDeXdwQktQWi1Yckp3c1JCMGdLLWhHc0hEdw?oc=5"
-  },
-  {
-   "title": "These are the places you can’t visit in 2027",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:00:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSdmU5cmE5eFdNVERUVnBWR2FTVmw5TkR4M3FRVklucVFXMVRreGpDT1o5RjNONjVDUVh4Z0hEVmE3U0ZKWUo2Q25nbmN3NnhPRVFSS1VkN1A4cVBkNEFERVdXUV82cmthM3c?oc=5"
-  },
-  {
-   "title": "Inside the rough and tumble world of the Supreme Court bar",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:00:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTU14NFJ4US1NZUgyTTA4OUNMZG5zanV3NnFuUWU3cVEzS2NIMS1yTWxKcGR1bjg5dUI2Rmtjb2Y4R3hhNHZXSk9Rc25ZUTY4RF8tWHo4U3RKVU0wNTZGdjM4VjZiOFhBUjMyUmlvaEhpaWpIU0pFLTdpNENaTmJjS2I2MGtMOE94VnlR?oc=5"
-  },
-  {
-   "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:00:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn?oc=5"
-  },
-  {
-   "title": "People pleasing is draining. Here’s how to put you first",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T09:00:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jU2J4dVFhSHE4VXl1VTZIOW1YekR6N3lUM1lnOHVsOUpTUGFhT3FJeGI2MkZhYzZIeDRYLXRIQlFkLThyR1ZOQjE1ZG1tRXhTa0lIU0VSOFh5a1ZJUlhEdTMyYjZEMGVTalk0blBYZk9UN0R3cFFz?oc=5"
-  },
-  {
-   "title": "Guilty verdict in hate crime killing of Black people at a Buffalo supermarket may lead to execution",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T08:49:01+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmlLYmpfWGlhWF96eFZpX3R0RXVUSXFEMzBFNXF6R0NLb0tabjRzR3h1Y1I5ak44X3FQZl9wZTk5U0NqX3Vwc1NEN3BZLWNFRE1ybWdVZFJsQUY5R1k5cGNpY2dxUUwwRnlHZXBlTWxxMDUxOVdWOVEtQVdhWVl6aGRTTzNOdU1INm1tSA?oc=5"
-  },
-  {
-   "title": "Closing arguments expected in trial for gunman of racist mass shooting at Buffalo supermarket",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T08:49:01+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmlLYmpfWGlhWF96eFZpX3R0RXVUSXFEMzBFNXF6R0NLb0tabjRzR3h1Y1I5ak44X3FQZl9wZTk5U0NqX3Vwc1NEN3BZLWNFRE1ybWdVZFJsQUY5R1k5cGNpY2dxUUwwRnlHZXBlTWxxMDUxOVdWOVEtQVdhWVl6aGRTTzNOdU1INm1tSA?oc=5"
-  },
-  {
-   "title": "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T08:41:12+00:00",
-   "link": "https://www.franceinfo.fr/economie/emploi/le-secteur-du-batiment-a-perdu-20-000-postes-salaries-et-interimaires-en-2026_8338314.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T08:37:50+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
-  },
-  {
-   "title": "Deep inside Turkey’s ancient underground city",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T08:34:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckNpQ3MyTTVWeFhraWthYzdxR2ZwYUtXMEJsY0xvaEthYnVqMWd1UFdmTTdCbGZ5eDJNb1FReDE3OW0tZi1Pa2Y2RFE5X0tMM2Z4c3hNelc4dnBGNDlfWXFxOEhvWmM4VVFtazhFak0yNDIyR1ZfWnRHR3NaZUVwdERzcjRMQk1zTmdfbnJvTXRPQQ?oc=5"
-  },
-  {
-   "title": "Probe into Beirut blast arrests former military officials",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-21T08:28:59+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss"
-  },
-  {
-   "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T08:19:48+00:00",
-   "link": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trump, the midterms, artificial intelligence: Amanpour & Company co-hosts on the big stories of our time",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T08:14:06+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EOTZLak0wTzdZU2lwUm84NHBlbmtPUWEwNWUtNTFHRVlMZUtFUHlKc1pETnluMGxwUTlTWDdUb1dXeHBsWEVLRVVzN3h5YjhMZ1llSXVBRWNTMnlpbFdkZ0hHMm9FcFVKSUVLeVFrdUlsek52Tk5sVWF3?oc=5"
-  },
-  {
-   "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T08:00:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LdVd1TmZhNkM0REtnVXl5VUhnZk5obUg4MFJ2N3FhN295eTRpZ285ZnFGaVlKNWRjZWU3OUtUZFJYdnBhSEJVdHcyWkRLc2M5eHRXSWpxazR2clBmTGNLLVNrM2Z1VFFUbnkxZDVVNG9WbkxfVnc?oc=5"
-  },
-  {
-   "title": "\"Tout ce qui est autour de nous a été détruit\" : au Sud Liban, au cœur d'une zone dévastée, avec les soldats français de la Finul",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T07:44:38+00:00",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/reportage-tout-ce-qui-est-autour-de-nous-a-ete-detruit-au-sud-liban-au-c-ur-d-une-zone-devastee-avec-les-soldats-francais-de-la-finul_8338221.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Le projet d'attentat visant notamment LFI n'était pas \"imminent\", mais \"envisageable à relativement court terme\", selon le procureur national antiterroriste",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-21T07:42:53+00:00",
-   "link": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "‘This is a house of cards’: Experts say the US health care system is not prepared for a major calamity",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T07:27:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS3l3UWgzckdFTTl2d3dueV9MU0xaRzg4NV8tb0N2cUlnX0xCTjRNRU92UjhHY3N1Qi1XdUc5VVhaUVBTNkRxZ1c1SGJwZUhGaUJKamNjdGloYm1HYURyWG94MktPVmRTWnF5Vmk3N3pnRFdqb3NHeGVYZkFFNHJIVVRDT2c4TkpTaGVmcXFUeFh6Y00wWF9iXzBOUmcxVHhISXV5Q25Camd0RzBJMVQ0UTg1RUpVOTBRa0hJR016QmxJdG5rVnNNenl3TW5UUVoxUGt4cUxxLVlNSXZPWlQ1RUhrdDNKanhJUFdSb1NHU3JYU0UyX19J?oc=5"
-  },
-  {
-   "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-21T07:25:04+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Santa Claus takes Christmas cheer to new heights in Seoul",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-21T06:50:37+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXc5RkJjbFJiSk9vWHJlQVVFTzZPNHdnMzVSM3h1ekxPMHlhcXVENlI2X29nc2RyWDZwRmJNM1ZYekoxcmFBc2ZVUDJ1MUtad2hoOGttTU93TUFobHU5LUJ2V1ZIUUx2TndjWGoxX3hCeWlFSWNSb0MyN3RRSjJ6OThiTU9NNDdkTURaQm8wQU5CVlpmbzVSTV93NkhfNFUzNy03WmJ4NVNnSC1JaU9BQ3pNbVNncUk?oc=5"
-  },
-  {
-   "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-21T06:24:40+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
