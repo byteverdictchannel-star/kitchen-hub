@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-25T14:49:29+00:00",
+ "updated": "2026-12-25T20:16:12+00:00",
  "items": [
   {
-   "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T14:37:43+00:00",
-   "link": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]"
+   "title": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T19:56:51+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_86ce5ce6-1512-4b6e-92c4-9421e6bba49d.html"
   },
   {
-   "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-25T14:15:09+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss"
+   "time": "2026-12-25T19:45:43+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
   },
   {
-   "title": "Cubans face anxious Christmas amid US pressure",
+   "title": "China - Taiwan - CNN",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-25T14:09:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01?oc=5"
+   "time": "2026-12-25T19:13:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5"
   },
   {
-   "title": "China warns of global economic chaos over US chip law",
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-25T14:01:20+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-25T17:30:13+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
   }
  ],
  "breaking": null,
@@ -45,64 +45,66 @@
    "channelId": "UC1mX9vuLOYf8fhaXS_KcDRg"
   }
  },
- "errors": [],
+ "errors": [
+  "franceinfo: HTTP Error 403: Forbidden"
+ ],
  "alerted": [],
  "phone": [
   {
-   "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-25T14:15:09+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss"
+   "time": "2026-12-25T19:45:43+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
   },
   {
-   "title": "Cubans face anxious Christmas amid US pressure",
+   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T19:15:44+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
+  },
+  {
+   "title": "China - Taiwan - CNN",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-25T14:09:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01?oc=5"
+   "time": "2026-12-25T19:13:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5"
   },
   {
-   "title": "China warns of global economic chaos over US chip law",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-25T14:01:20+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "How much should you actually put down on a house? Here’s what to consider.",
+   "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-25T14:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SbG56eHZGM3RwT0NTclVPdmVrNm5uaEhyNzFGODduUDlqN1p6V0QwdEtDSVhleVJRRW9uSUo3YVFFdTNUQVFMREp6N1Myb1YtWGEtSEZkOVh6bXB3Ni10bGNIR2syZC0zd1VsUTdmWjJ0SmNu?oc=5"
+   "time": "2026-12-25T19:00:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTllxLUFPcjUtdUlfdHkyenVkdzBwRVd2Nk9NRThjb3hQSkxzSFRRYmt6R2dLdHhWYkI2U2pUMlhhM0lrTzBUUFRoMjVDeG83S21xWTlNamZ6T0xEOVNyWmJGamVnYTNZS2xOVHVFMzNEOExCOGFZZ0FNejlqTDZsVlg3VElZMmlEN0l5WU1nbWhhT1VnR3c?oc=5"
   },
   {
-   "title": "Members of the British royal family leave church after attending the Christmas service on Friday",
+   "title": "Meet the new generation of Mexico’s criminal underworld",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-25T13:49:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSHUtRUkzNVhTUXYyOFZ0UXVtNHRwMEFiWTFMTXZZdjlBWEgtSG85MkJ5bE9tV2dfZk43ck1nRnVBMFpjYU9SdE1kcGlYazRrM2NBRnpJZXc3S1NPZmhpakViamp3LTN2YnB3Q0pia2ZuQzkxTF9lM0JDWjZWMVV3ejVET01td2llVWgzUnMxT2c0a3N6dnotcndydGRSZEVXVEhQZA?oc=5"
+   "time": "2026-12-25T18:14:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlA3SmJhTFZ0OHd1QlNMTEloT3hjN2FUWjU1ellpNjd1LUtnMHgtQkRNVVdiM19VUHpyb2ZNa2I3LV9sOXFQOXFwZDVXVkZBX2FTOFNtSFhBOGNpZW5TRm1UeExiRVF2WXNDMGpCMlN5aS1rNkx5Yl9YVkQ4ZFFDOVpUUktSeEo3d0cyR0t3?oc=5"
   },
   {
    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-25T13:26:26+00:00",
+   "time": "2026-12-25T17:30:13+00:00",
    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Russia says ceasefire holding as both sides report thousands of violations",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T13:23:27+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
-  },
-  {
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-25T13:03:48+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-25T16:09:00+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-25T14:55:53+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -156,72 +158,58 @@
   }
  ],
  "overnight": {
-  "since": "2026-12-24T22:00+04:00",
+  "since": "2026-12-25T22:00+04:00",
   "items": [
    {
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T03:58:01+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T12:38:55+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+    "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-    "time": "2026-12-25T01:52:00+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+    "time": "2026-12-25T18:23:08+00:00",
     "sources": [
-     "Al Jazeera",
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
+    "source": "ANSA",
+    "lang": "it",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_86ce5ce6-1512-4b6e-92c4-9421e6bba49d.html",
+    "time": "2026-12-25T19:56:51+00:00",
+    "sources": [
+     "ANSA"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Israeli strikes leave widespread destruction across Gaza",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+    "time": "2026-12-25T19:15:44+00:00",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "China - Taiwan - CNN",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5",
+    "time": "2026-12-25T19:13:35+00:00",
+    "sources": [
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-25T11:23:38+00:00",
-    "sources": [
-     "franceinfo"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-25T05:57:40+00:00",
-    "sources": [
-     "franceinfo"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Putin firma un decreto sulla coscrizione militare nel 2027",
+    "title": "Bonucci rifiuta la panchina del Lecce e resta in Nazionale",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/putin-firma-un-decreto-sulla-coscrizione-militare-nel-2027_98b138ae-951a-4b2e-a4f5-d06081e14df9.html",
-    "time": "2026-12-25T13:23:13+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_3ecd6a0e-3ecf-4f4b-a790-cca86ba89483.html",
+    "time": "2026-12-25T18:21:42+00:00",
     "sources": [
      "ANSA"
     ],
@@ -230,76 +218,71 @@
   ]
  },
  "overnightEn": {
-  "since": "2026-12-24T22:00+04:00",
+  "since": "2026-12-25T22:00+04:00",
   "items": [
    {
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T03:58:01+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T12:38:55+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+    "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-    "time": "2026-12-25T01:52:00+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+    "time": "2026-12-25T18:23:08+00:00",
     "sources": [
-     "Al Jazeera",
-     "CNN"
+     "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+    "title": "Israeli strikes leave widespread destruction across Gaza",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-    "time": "2026-12-24T23:14:26+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+    "time": "2026-12-25T19:15:44+00:00",
     "sources": [
-     "Al Jazeera",
-     "BBC News"
+     "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Listen to Trump’s phone calls with kids on Christmas Eve",
+    "title": "China - Taiwan - CNN",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUwREFhNVQ4T29reEd4a2V0dkxERDVzcldCSnlLMWtzU2lNVXNINWw4UlcwVlREMXdRbEpLOV85ZHlQamRlSFdJaVhHc3NtWnJQSWdraTVUeXBfVTdEQW5wRlJ2YTd1QWxYSWtQb05ac2wtcFdmeXNRRklNUmJnZ3hINTlqVHZ6LTlGc2VobXEyaHFmXzZVeVNR?oc=5",
-    "time": "2026-12-24T22:55:49+00:00",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5",
+    "time": "2026-12-25T19:13:35+00:00",
     "sources": [
-     "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Members of the British royal family leave church after attending the Christmas service on Friday",
+    "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+    "time": "2026-12-25T19:12:43+00:00",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSHUtRUkzNVhTUXYyOFZ0UXVtNHRwMEFiWTFMTXZZdjlBWEgtSG85MkJ5bE9tV2dfZk43ck1nRnVBMFpjYU9SdE1kcGlYazRrM2NBRnpJZXc3S1NPZmhpakViamp3LTN2YnB3Q0pia2ZuQzkxTF9lM0JDWjZWMVV3ejVET01td2llVWgzUnMxT2c0a3N6dnotcndydGRSZEVXVEhQZA?oc=5",
-    "time": "2026-12-25T11:18:14+00:00",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTllxLUFPcjUtdUlfdHkyenVkdzBwRVd2Nk9NRThjb3hQSkxzSFRRYmt6R2dLdHhWYkI2U2pUMlhhM0lrTzBUUFRoMjVDeG83S21xWTlNamZ6T0xEOVNyWmJGamVnYTNZS2xOVHVFMzNEOExCOGFZZ0FNejlqTDZsVlg3VElZMmlEN0l5WU1nbWhhT1VnR3c?oc=5",
+    "time": "2026-12-25T19:00:08+00:00",
     "sources": [
      "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+    "time": "2026-12-25T18:45:31+00:00",
+    "sources": [
+     "Al Jazeera"
     ],
     "breaking": false
    }
@@ -307,6 +290,223 @@
  },
  "breakingLog": [],
  "history": [
+  {
+   "title": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T19:56:51+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_86ce5ce6-1512-4b6e-92c4-9421e6bba49d.html"
+  },
+  {
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T19:45:43+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+  },
+  {
+   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T19:15:44+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
+  },
+  {
+   "title": "China - Taiwan - CNN",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T19:13:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5"
+  },
+  {
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T19:12:43+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss"
+  },
+  {
+   "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T19:00:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTllxLUFPcjUtdUlfdHkyenVkdzBwRVd2Nk9NRThjb3hQSkxzSFRRYmt6R2dLdHhWYkI2U2pUMlhhM0lrTzBUUFRoMjVDeG83S21xWTlNamZ6T0xEOVNyWmJGamVnYTNZS2xOVHVFMzNEOExCOGFZZ0FNejlqTDZsVlg3VElZMmlEN0l5WU1nbWhhT1VnR3c?oc=5"
+  },
+  {
+   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T18:45:31+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss"
+  },
+  {
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T18:23:08+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss"
+  },
+  {
+   "title": "Bonucci rifiuta la panchina del Lecce e resta in Nazionale",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T18:21:42+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_3ecd6a0e-3ecf-4f4b-a790-cca86ba89483.html"
+  },
+  {
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T18:18:20+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+  },
+  {
+   "title": "Meet the new generation of Mexico’s criminal underworld",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T18:14:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlA3SmJhTFZ0OHd1QlNMTEloT3hjN2FUWjU1ellpNjd1LUtnMHgtQkRNVVdiM19VUHpyb2ZNa2I3LV9sOXFQOXFwZDVXVkZBX2FTOFNtSFhBOGNpZW5TRm1UeExiRVF2WXNDMGpCMlN5aS1rNkx5Yl9YVkQ4ZFFDOVpUUktSeEo3d0cyR0t3?oc=5"
+  },
+  {
+   "title": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T18:00:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVdfb2VxaVNrb09FNVlHNDRzQW1kbDE5V0NjeHFfVy1WUTdLRWp5WVNFN0x3WERmMTdWZFE2T0ZTX1BHcjRqeDB0eXp1aFFQSjRmY0RfYVR2TDA1Ukc4Z2dLUC15TnF6YWwxdkdkMFhsQ2p2SzlHQmt4dlllQ0JJUUFUU0pWYW9OVEFldzV1WGdrZVBFMnc?oc=5"
+  },
+  {
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T17:57:12+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
+  },
+  {
+   "title": "Air attack kills two at Yemen fuel port",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T17:51:58+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
+  },
+  {
+   "title": "She couldn’t ask for help. This signal spoke for her",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T17:44:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkVRMUJmSHJ6Mkw0TGFldjlPcmNMQ2pDckduVXdodGdSXzRkX1lObE02ODJQYTJPZm9hS3JCc2l5R21nMVBGYVhVZHNRUFh6Y3cyV0VCVUxtTXZvVDMzQmVYUE8zN3ZCTjZqV25wOXhrZFF4UEd1RlB2UUpYeVFLRGJNZldqb1N6?oc=5"
+  },
+  {
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-25T17:30:13+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Family seeks answers after Oregon police officer fatally shoots a young woman",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T17:25:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LNjRmZ3FJRWwxd3c2Z3pVc1hPd1luTEdxaGFMcGtjcXdoWTJIVXBubTRILVZrVnlwUTlzUXNCNWZqTWQwRi1LTWpBUEV6dGdmenBFTkdELXNidUZpUDJwWGFZdU9fMk0?oc=5"
+  },
+  {
+   "title": "Trump, 'auguri di Buon Natale a tutti, tranne che ai ladri e agli assassini'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T17:20:32+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-auguri-di-buon-natale-a-tutti-tranne-che-ai-ladri-e-agli-assassini_be47931e-aec2-49e9-9434-a6fbc1c9b457.html"
+  },
+  {
+   "title": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T16:17:20+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_ddeb8b12-3544-47a8-a579-f3be946a2a32.html"
+  },
+  {
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T16:09:27+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+  },
+  {
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-25T16:09:00+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T15:56:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSzVGQXY4RWN2WjVENFJaYnYxRWlGajVnM2c2SmVmVUt0RXJsZzRXNEt1U0lSWmtlTnMwN3BQZWlncTRmb0w0bFFGd2tnbEtzR0R6YncwMUZKRXNObDlTMEUxVFVaYnFzellKNHB3eWtJaS1iV0VKZG5PdWczeFBIeTg4NjNKSUFQTnBHdTJ6VExtQ3d3TTJWZW5DMHBkYU92S1k1WEM3UUlsOERRR0tIRVlFcW5zanA2Z184dHlOSkQ2MENGamZESDltaGZDTTJzb3pYZnlIUmlsZ3pGTFB0WnJkNWE0d1pZbkduWW1BcVlLbUpYUE1xUnpTMG1DU1hOTkd2UWV3VkI?oc=5"
+  },
+  {
+   "title": "UN peacekeepers are leaving Lebanon after nearly half a century. What happens next?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T15:44:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZjRVaXhsSC1jeTQ3U1JSY1JPc0p5bDJub1RsdUEzTmU3N1hZLXBiTzY4aE9oaEpRZ2gtaGlobUtKSUplTk5BM0FYaW96QTZBLUJPeHM3ZW8zOVZPdzV1OFpTbUlBcHptR1lQLWlLM3NQa09KTTdVYUEtTWFVR3c5bkRjaC1lZXZm?oc=5"
+  },
+  {
+   "title": "Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T15:23:31+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_a365e657-3dcd-4e77-bcd3-2a3803445aaa.html"
+  },
+  {
+   "title": "Europe’s far right says it is saving Christmas; but from whom?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T15:11:51+00:00",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss"
+  },
+  {
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T15:10:00+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+  },
+  {
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T15:02:20+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+  },
+  {
+   "title": "Neve, vento e piogge torrenziali, il maltempo si abbatte sugli Stati Uniti a Natale",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T15:02:04+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-stati-uniti-a-natale_e96e4fd1-4777-41f2-83df-0bcfb92e6ce4.html"
+  },
+  {
+   "title": "Cubans face anxious Christmas amid US pressure",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T15:02:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01?oc=5"
+  },
+  {
+   "title": "Christmas Day brings action, inspiration, and horror to theaters",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T15:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbllyTHJTejc2dk1LZ0dBNE1XaTBBZ3FJUDJtdlZ0ZzVSRERRQ0VwRG5kNWF1NHQwT2w0VFZoNy00Qkd5eWcyQlhyZWtTTDI5NG1vQkNnXzExR3NEZkQySnFNVE5vVHNnOHZxYllNdGk4STlpMm9qeld0MDBuUVJHY3QxalVQblFGaXdyUzZxbGYzVDcwaXNfVW5LR3VRWWJYUEJmVl9lVnR1UUpoZnBBc3A3UHlNald2LUo5dlM5aFhlTlpWcjlaOXJPU1c4dzNmSU1MOHlxM3AtbExva1E?oc=5"
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-25T14:55:53+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+  },
   {
    "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
    "source": "franceinfo",
@@ -327,6 +527,20 @@
    "lang": "fr",
    "time": "2026-12-25T14:34:38+00:00",
    "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T14:29:32+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+  },
+  {
+   "title": "China launches remote-sensing satellites",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T14:28:11+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss"
   },
   {
    "title": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
@@ -371,13 +585,6 @@
    "link": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "Cubans face anxious Christmas amid US pressure",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T14:09:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaS1ja2RNbGF2clk2Y3VBVmFrQUtlcWVBYm9EQXFVck5yY2ttaVlaWnVSbDZ0NUNtNU1Da1RnZnljdnJVMlhFUVlWMHpqVG10M25HektVZmsyTjdjd0NOY3JoN2NsclJFSmtXUGdhVGc5enRnY3RyenJucTNHYm91Z0tHZE5SVk01?oc=5"
-  },
-  {
    "title": "China warns of global economic chaos over US chip law",
    "source": "BBC News",
    "lang": "en",
@@ -413,13 +620,6 @@
    "link": "https://www.franceinfo.fr/culture/patrimoine/reportage-cette-uvre-unique-aura-un-protocole-unique-l-operation-de-restauration-de-la-tenture-de-l-apocalypse-commence_8344238.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-25T13:26:26+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Russia says ceasefire holding as both sides report thousands of violations",
    "source": "Al Jazeera",
    "lang": "en",
@@ -453,13 +653,6 @@
    "lang": "en",
    "time": "2026-12-25T13:00:16+00:00",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaXBlWnRwaEVBQU55a0RVS2NsNWtwN3F0emQtb0VlMFV5dGJHeHlaLW9PUTBDaDhESlNmYU9Yd2xQVHpjY3k2ZTFMclBwQ3JTcXJHaHNZbWpfLWJPcFE5RXctdFlQdkNiZkZmQUhzaUlUemdNQzNLVVREVF83NzJIaFU0bXIzXzNuaWxBV3ZfLXQtWGhKSG5KREJzbzhDNHdHb2MyakxLVWhPdGtDR1RZNlp5cU1mZEZoY2RPemc5cnppbHFQekl2VkJEaDVNYWpHd1JKQ1N3X2plc0Z4VUVReW5DbHFrRFAzLTJnV0hidmlZVllzdEMyakJCLWRjWlI3NmNIQw?oc=5"
-  },
-  {
-   "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T12:53:34+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5"
   },
   {
    "title": "Emportés par une avalanche, deux jeunes sauvent la vie de skieurs",
@@ -525,6 +718,13 @@
    "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "symbol__ Stock Quote Price and Forecast",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T11:47:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45TnREUlBqSDRIbFhYWi1VOUZ0NUZnLW1INTJWaDlfVTUzWFFtSEpUOVlxQ0ozZ3BORTNYWE9Send1bnhrV3FaMWN3YW9FUVQ3?oc=5"
+  },
+  {
    "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
    "source": "Al Jazeera",
    "lang": "en",
@@ -550,7 +750,7 @@
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-25T11:18:14+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbE56eHdQaXZtakVub3RwZXJRQ0FUcG14OW00d3QzaldFQms0aDRvOGJSOGwzZkpxVF9rMzRMdzM0UDlabmtuN2h1M0ZVZzlhMFRGMm9hV3R0bXJ5X3pHbFUzbkZzTklJYkxhYVpHcEUzd2FLQXNnQV9IUjN3RFJJbm0wNkpDVmVJdDVzaHU0bmEtb01XWExJNVZ6bm9mZlJVZG9Ma2o3SGp2OXo4Y0RhcQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3hERkkzT2R2c0VTbVNsVVJncEl0dHdnckl3MVNMNzIxd3B2U2NtcktGNi14bHVSZ1RLN3NMajB6QVhnbTF3bmZIa05Od2Frc1BscU9IaGxWSTQwMTktSlpTOEFfTXdNMFVOQ0ZnU2VfNWdDNjRkVWQ0QXVRYklCM256ekswSWdTdi1haWhTWGZ3NGJjRXNUOWRCMGxIV05KbkJkX1ktMVFpUlU?oc=5"
   },
   {
    "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
@@ -607,6 +807,13 @@
    "lang": "en",
    "time": "2026-12-25T10:48:41+00:00",
    "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+  },
+  {
+   "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T10:48:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeGFHOEdCbTU4UGJ6VEJLMC1qTmhOYjNUcmktX1ZoQWQ5VGJvZjBsazJqZDMzREtodFpDT1VOQ0t0Um9ZY0p2R2V1SkxqbDFIaS1CZ3dUTHAyeUhMc1FtX09PT1MtcXlrSlZNVndMaHZxV1BQUlRCZHVqbl9GYUhsYktlUzBKclozc2NHM0x0MXM1Ukk0VVJqU3JLSWVIWGM1OTRGZVdUUEVvV09IRkd2TEtUNTNDUExkTDlmZFlmZFZ5ajVMcWNNRkEwdG9vZllHLUI5RnhNeExVUzd6d2pIQXRwMlNIQ0Y0UFBrejVUaGhFLTMzUnhwWg?oc=5"
   },
   {
    "title": "Un réseau de prostitution démantelé à Lyon, quatre personnes écrouées",
@@ -672,6 +879,13 @@
    "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
   },
   {
+   "title": "CNN Transcripts for December 25, 2026",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T09:41:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56UWZRVEItRzdlUzRiQXh1OHVGVVRBUDNka2sxdE9uMEowdmZDZEE5bEhRVURvTC1Qb3I1WHBpRjhmSGVGR0lvNFY3YktRVm5QNEZnMDVn?oc=5"
+  },
+  {
    "title": "Mosca, 'oltre 3.000 violazioni del cessate il fuoco da parte ucraina'",
    "source": "ANSA",
    "lang": "it",
@@ -711,7 +925,7 @@
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-25T09:00:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNT2luQk4wcm43dVhDcFdkZTd3a0hKdVFpbmtCR1F0T3p6VHdzSTF0Mk9RNWk4NXdCMWZSOUJLT0pxZ2laODlPSEI0d1RQanItczJqQktXM2dScVhJeEF6cGNGUjBsVTd0QWx1TFBIZHd2dXRWWHF1RlgyZjBBQQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lRVV6d3lUWFoyQlFlQ2RRekc4SlNBV3hzZTdSRXpIQm9zaWdxVG40RExlNzc5VG4tRGRBSzI1Y2dReFozcXpKeEVjTnlmdDZlZ2pyamVOR2FGRUx3eDZORnVubS1vZFZaRFBHOWVrODV3dnZEdUhZeQ?oc=5"
   },
   {
    "title": "How to incorporate more outdoor time into your daily routine — even during winter",
@@ -719,6 +933,13 @@
    "lang": "en",
    "time": "2026-12-25T09:00:23+00:00",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVFjTFVSaW1Cak9wc3E0czcwS1dMOHROeXRHV21abTlIUk80SktrQVJDd3Z1QkxSWmxSODNhcWRUcGtLS193aDcybVhZdXdIQVNVT0RHVWJnV0lqMDJycUVWTXhZMFNVUDJQZ1FHYkE3SC1FRWVxdnk4UEdGZHlDUGlmUDVZUkpNb1V6YQ?oc=5"
+  },
+  {
+   "title": "‘Home Alone 2’ will tug on the heartstrings a little more this year",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T09:00:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDNyaGlkdTEwN1F2S2lyZUFody1QZlM1VzZZd056d1VfNnd2RmRvRnpiTGphYWx1djdWeTNTR0xJdmhweWRDTDJOX2tkNnEwNEs3WmxkNGx5Nm5yc01FeENVNWhoTjBWQ29TZUp4X25TcnJGWUJhUGNhYlBnRVl3ZzJrb3lfTS00ZEFR?oc=5"
   },
   {
    "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
@@ -740,13 +961,6 @@
    "lang": "en",
    "time": "2026-12-25T08:46:24+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss"
-  },
-  {
-   "title": "symbol__ Stock Quote Price and Forecast",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T08:40:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWUHJlT211TG5rakNBY0pXYkQwMFJfOTdrRzFYQ0trZTlvRHc0MW1mbE5RR2ZlMGZuYkF3ZERFRXU4NTBtM3JrRDRZaHo5UQ?oc=5"
   },
   {
    "title": "- CNN",
@@ -999,223 +1213,6 @@
    "lang": "en",
    "time": "2026-12-25T04:16:29+00:00",
    "link": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss"
-  },
-  {
-   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T03:58:01+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss"
-  },
-  {
-   "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T03:45:37+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss"
-  },
-  {
-   "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T03:31:33+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss"
-  },
-  {
-   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T03:07:41+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss"
-  },
-  {
-   "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T02:37:00+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss"
-  },
-  {
-   "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T02:30:55+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss"
-  },
-  {
-   "title": "Can Libya overcome its divisions and build a unified army?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T02:30:16+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss"
-  },
-  {
-   "title": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T02:24:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5"
-  },
-  {
-   "title": "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T01:58:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93TnNzcFlDb1M5LWQ1al9yTThGZU92dUFBeDlubGxwemd5Wm1oTktEMUpGeHZhWjV4c004T2tfOFpfYUZUSjVXNi1TZ0VDYWtxV0E1Y3FCVXlsN2dkUEluUmF5bXFkWWdEcXlWQjR3?oc=5"
-  },
-  {
-   "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T01:52:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jTkF3RlB2aE5nS0tKdldnSk1rYmFLTVliOXBIQUVBQlduby03aGZFNU5ObzlkQUF2YnRmQVR3WS1MbE9pVXhnTnNmM09ObmtacTFXRmFDa3QzYXg3QVA1NThDUWRWUUs5OHJheVN2dVh5YXROWEwyN2x6LXd6VG8?oc=5"
-  },
-  {
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-25T01:21:15+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T01:19:07+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss"
-  },
-  {
-   "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T01:15:21+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"
-  },
-  {
-   "title": "Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T01:08:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xY3UzakpGZ2tPc3kyeDItbjNxa3JyWllUczdTbldzYVcwN2dzdXJBcHpRU0xCNmZ2NTIxVm0xWVFVNTNUY0U4YTJuckhwWXUxN0tEU3ZzcXZMWk5sRVhzdTRReDB0aGZjdXl2THF3?oc=5"
-  },
-  {
-   "title": "Content",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T01:00:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTk9QbXExeUdURlBobWNOMXVnMkI5RnRKbUtfTzJhdnlWN1lQc0lXTGhSdXVtWUptQ0dpZWg1QnJKNEZLbEFlV2x1RHpnQ2o1WFpnV3ZaV1g5b0Z2cEV4NUlpVW1HbDF3ckxJTVQ1QVhjbDktSTdNWHMwbFFfSUc3Qk5OZ3FwOGVPZGFlV2JLQVptbFhPdkZYYk5tbHE?oc=5"
-  },
-  {
-   "title": "Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-25T00:47:53+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_294f572d-3070-4974-a4f9-a5d80b925606.html"
-  },
-  {
-   "title": "Listen to Trump’s phone calls with kids on Christmas Eve",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T00:45:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUwREFhNVQ4T29reEd4a2V0dkxERDVzcldCSnlLMWtzU2lNVXNINWw4UlcwVlREMXdRbEpLOV85ZHlQamRlSFdJaVhHc3NtWnJQSWdraTVUeXBfVTdEQW5wRlJ2YTd1QWxYSWtQb05ac2wtcFdmeXNRRklNUmJnZ3hINTlqVHZ6LTlGc2VobXEyaHFmXzZVeVNR?oc=5"
-  },
-  {
-   "title": "A Christmas message from the International Space Station",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T00:36:09+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss"
-  },
-  {
-   "title": "L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-25T00:28:21+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/lavana-trump-noi-siamo-pronti-ad-affrontarlo-nessuno-pensa-a-scappare_f7939be5-02ba-4346-b234-c2d7fcb0496c.html"
-  },
-  {
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-25T00:22:28+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T00:21:25+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
-  },
-  {
-   "title": "The Nairobi roundabout home to 50 churches",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-25T00:09:13+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T00:00:00+00:00",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
-  },
-  {
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-24T23:45:25+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-24T23:37:00+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-  },
-  {
-   "title": "Libya’s eastern commander hands military command to son in succession move",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-24T23:28:18+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
-  },
-  {
-   "title": "Venezuelans still serach for remains of victims six months afterdouble earthquake",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-24T23:17:01+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMTNXaXJpRDIwNnc4S0lFZlR0U0I2VUZZTGo0V1FnaUI1aS1IeTBhU3BwYUZHRlRrRzNqazVXU3pMQi1BUHp6V2h3RlRNNjBLVWxJWFdKdkhFYlMzMk5NQUI2dHZSTHBja3lkWmpMelpLaXQtZE9QcGhSZjdQc1ppUUh0bmtrNFVfWDVFZi1nNHhUVmYzc1lkejM1aEdCTENpSFJaUGZzY20?oc=5"
-  },
-  {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-24T23:14:29+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "DR Congo floods kill at least 115 in Kinshasa",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-24T23:14:26+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-24T22:55:49+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "CNN.com - CNN Presents",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-24T22:52:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZE9feWpWMEluT2JPQkRuR0w2NmxLWnpCczd1RDNkd09qY3FYMER2cEFVejFGak1TM1Rick5KeXlkd0FVTG51N1BadW5JdUtUbkZIQy1HSVBVeFFvWmFnQ2xiOWNSOTZjT0FpYXVROWRINEx4TUxfUG1nOHd1S0dhOHU1Z1dLaDlTRWxUQTNtVkMwbjQwWHNzelRoVGxuYUlyWnlrZ1hKaXo?oc=5"
   }
  ]
 }
