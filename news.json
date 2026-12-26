@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-25T20:16:12+00:00",
+ "updated": "2026-12-26T00:06:48+00:00",
  "items": [
   {
-   "title": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-25T19:56:51+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_86ce5ce6-1512-4b6e-92c4-9421e6bba49d.html"
-  },
-  {
-   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-25T19:45:43+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+   "time": "2026-12-25T23:50:58+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
   },
   {
-   "title": "China - Taiwan - CNN",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T19:13:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5"
-  },
-  {
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-25T17:30:13+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-25T23:21:36+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "How Ukrainians celebrated Christmas during brief ceasefire",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T22:40:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0NqZmRDbkI1d29FbHBjUzc4d0xDMDNoRHRGUkNTX0RIMkdwdDdidGRkUUVla0hKNlFNaFVWZFNlVlJHeDNpSml1VlZvRm5NdGZPSTdQSVpzVGtLUzkzdmtmcWZ5eHJsdFhBRjBaR2hiU3luMmptYVpzVk93ZGd1dEF3SmJscUE?oc=5"
+  },
+  {
+   "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T21:52:01+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]"
   }
  ],
  "breaking": null,
@@ -45,24 +45,50 @@
    "channelId": "UC1mX9vuLOYf8fhaXS_KcDRg"
   }
  },
- "errors": [
-  "franceinfo: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "alerted": [],
  "phone": [
   {
-   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-25T19:45:43+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+   "time": "2026-12-25T23:50:58+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
   },
   {
-   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "title": "AI Disaster Deadlines",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-25T19:15:44+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
+   "time": "2026-12-25T23:31:32+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss"
+  },
+  {
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-25T23:21:36+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "How Ukrainians celebrated Christmas during brief ceasefire",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T22:40:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0NqZmRDbkI1d29FbHBjUzc4d0xDMDNoRHRGUkNTX0RIMkdwdDdidGRkUUVla0hKNlFNaFVWZFNlVlJHeDNpSml1VlZvRm5NdGZPSTdQSVpzVGtLUzkzdmtmcWZ5eHJsdFhBRjBaR2hiU3luMmptYVpzVk93ZGd1dEF3SmJscUE?oc=5"
+  },
+  {
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-25T21:15:05+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "She couldn’t ask for help. This signal spoke for her",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T20:53:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkVRMUJmSHJ6Mkw0TGFldjlPcmNMQ2pDckduVXdodGdSXzRkX1lObE02ODJQYTJPZm9hS3JCc2l5R21nMVBGYVhVZHNRUFh6Y3cyV0VCVUxtTXZvVDMzQmVYUE8zN3ZCTjZqV25wOXhrZFF4UEd1RlB2UUpYeVFLRGJNZldqb1N6?oc=5"
   },
   {
    "title": "China - Taiwan - CNN",
@@ -72,39 +98,11 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5"
   },
   {
-   "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T19:00:08+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTllxLUFPcjUtdUlfdHkyenVkdzBwRVd2Nk9NRThjb3hQSkxzSFRRYmt6R2dLdHhWYkI2U2pUMlhhM0lrTzBUUFRoMjVDeG83S21xWTlNamZ6T0xEOVNyWmJGamVnYTNZS2xOVHVFMzNEOExCOGFZZ0FNejlqTDZsVlg3VElZMmlEN0l5WU1nbWhhT1VnR3c?oc=5"
-  },
-  {
-   "title": "Meet the new generation of Mexico’s criminal underworld",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T18:14:19+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlA3SmJhTFZ0OHd1QlNMTEloT3hjN2FUWjU1ellpNjd1LUtnMHgtQkRNVVdiM19VUHpyb2ZNa2I3LV9sOXFQOXFwZDVXVkZBX2FTOFNtSFhBOGNpZW5TRm1UeExiRVF2WXNDMGpCMlN5aS1rNkx5Yl9YVkQ4ZFFDOVpUUktSeEo3d0cyR0t3?oc=5"
-  },
-  {
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-25T17:30:13+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
    "source": "BBC News",
    "lang": "en",
    "time": "2026-12-25T16:09:00+00:00",
    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-25T14:55:53+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -161,10 +159,22 @@
   "since": "2026-12-25T22:00+04:00",
   "items": [
    {
-    "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+    "title": "How Ukrainians celebrated Christmas during brief ceasefire",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0NqZmRDbkI1d29FbHBjUzc4d0xDMDNoRHRGUkNTX0RIMkdwdDdidGRkUUVla0hKNlFNaFVWZFNlVlJHeDNpSml1VlZvRm5NdGZPSTdQSVpzVGtLUzkzdmtmcWZ5eHJsdFhBRjBaR2hiU3luMmptYVpzVk93ZGd1dEF3SmJscUE?oc=5",
+    "time": "2026-12-25T20:18:38+00:00",
+    "sources": [
+     "Al Jazeera",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Analyst criticises closure of Al Jazeera in Pakistan",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
     "time": "2026-12-25T18:23:08+00:00",
     "sources": [
      "Al Jazeera"
@@ -172,46 +182,46 @@
     "breaking": false
    },
    {
-    "title": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
-    "source": "ANSA",
-    "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_86ce5ce6-1512-4b6e-92c4-9421e6bba49d.html",
-    "time": "2026-12-25T19:56:51+00:00",
-    "sources": [
-     "ANSA"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Israeli strikes leave widespread destruction across Gaza",
+    "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-    "time": "2026-12-25T19:15:44+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+    "time": "2026-12-25T20:12:52+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "China - Taiwan - CNN",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5",
-    "time": "2026-12-25T19:13:35+00:00",
+    "title": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
+    "source": "ANSA",
+    "lang": "it",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_b3f2d89b-730f-473c-9cb2-28d016c45e3d.html",
+    "time": "2026-12-25T23:59:20+00:00",
     "sources": [
-     "CNN"
+     "ANSA"
     ],
     "breaking": false
    },
    {
-    "title": "Bonucci rifiuta la panchina del Lecce e resta in Nazionale",
+    "title": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_3ecd6a0e-3ecf-4f4b-a790-cca86ba89483.html",
-    "time": "2026-12-25T18:21:42+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_4974950c-f318-4ce8-91fa-6eabcc12893b.html",
+    "time": "2026-12-25T22:44:48+00:00",
     "sources": [
      "ANSA"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
+    "source": "franceinfo",
+    "lang": "fr",
+    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-25T21:52:01+00:00",
+    "sources": [
+     "franceinfo"
     ],
     "breaking": false
    }
@@ -221,10 +231,22 @@
   "since": "2026-12-25T22:00+04:00",
   "items": [
    {
-    "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+    "title": "How Ukrainians celebrated Christmas during brief ceasefire",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0NqZmRDbkI1d29FbHBjUzc4d0xDMDNoRHRGUkNTX0RIMkdwdDdidGRkUUVla0hKNlFNaFVWZFNlVlJHeDNpSml1VlZvRm5NdGZPSTdQSVpzVGtLUzkzdmtmcWZ5eHJsdFhBRjBaR2hiU3luMmptYVpzVk93ZGd1dEF3SmJscUE?oc=5",
+    "time": "2026-12-25T20:18:38+00:00",
+    "sources": [
+     "Al Jazeera",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Analyst criticises closure of Al Jazeera in Pakistan",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
     "time": "2026-12-25T18:23:08+00:00",
     "sources": [
      "Al Jazeera"
@@ -232,57 +254,46 @@
     "breaking": false
    },
    {
-    "title": "Israeli strikes leave widespread destruction across Gaza",
+    "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-    "time": "2026-12-25T19:15:44+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+    "time": "2026-12-25T20:12:52+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "China - Taiwan - CNN",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zRklqLUo2cVlCb1VVVjByamtaZkp4dmIzZ3psc2VWempfRDUzZXV0b2h4WW0yamZORV9rZl8tcE1iSEZ4QUFBbVI3aDY2a0hpdU92VTBwanRfaXA5aGdMWE5iUWRNel9QZV9faWxKaWlDXzN2Nnl2bmFCSQ?oc=5",
-    "time": "2026-12-25T19:13:35+00:00",
-    "sources": [
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+    "title": "Pro-unification parties agree to form Northern Cyprus government",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-    "time": "2026-12-25T19:12:43+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+    "time": "2026-12-25T23:50:58+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-    "source": "CNN",
+    "title": "AI Disaster Deadlines",
+    "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTllxLUFPcjUtdUlfdHkyenVkdzBwRVd2Nk9NRThjb3hQSkxzSFRRYmt6R2dLdHhWYkI2U2pUMlhhM0lrTzBUUFRoMjVDeG83S21xWTlNamZ6T0xEOVNyWmJGamVnYTNZS2xOVHVFMzNEOExCOGFZZ0FNejlqTDZsVlg3VElZMmlEN0l5WU1nbWhhT1VnR3c?oc=5",
-    "time": "2026-12-25T19:00:08+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+    "time": "2026-12-25T23:31:32+00:00",
     "sources": [
-     "CNN"
+     "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-    "source": "Al Jazeera",
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "source": "BBC News",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-    "time": "2026-12-25T18:45:31+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T23:21:36+00:00",
     "sources": [
-     "Al Jazeera"
+     "BBC News"
     ],
     "breaking": false
    }
@@ -290,6 +301,146 @@
  },
  "breakingLog": [],
  "history": [
+  {
+   "title": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T23:59:20+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_b3f2d89b-730f-473c-9cb2-28d016c45e3d.html"
+  },
+  {
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T23:50:58+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
+  },
+  {
+   "title": "AI Disaster Deadlines",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T23:31:32+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss"
+  },
+  {
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-25T23:21:36+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T23:08:46+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss"
+  },
+  {
+   "title": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T22:44:48+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_4974950c-f318-4ce8-91fa-6eabcc12893b.html"
+  },
+  {
+   "title": "How Ukrainians celebrated Christmas during brief ceasefire",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T22:40:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0NqZmRDbkI1d29FbHBjUzc4d0xDMDNoRHRGUkNTX0RIMkdwdDdidGRkUUVla0hKNlFNaFVWZFNlVlJHeDNpSml1VlZvRm5NdGZPSTdQSVpzVGtLUzkzdmtmcWZ5eHJsdFhBRjBaR2hiU3luMmptYVpzVk93ZGd1dEF3SmJscUE?oc=5"
+  },
+  {
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T22:13:39+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+  },
+  {
+   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T21:58:09+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss"
+  },
+  {
+   "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T21:52:01+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-25T21:15:05+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T21:11:26+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Conclusa la tregua natalizia tra Russia e Ucraina",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T21:10:12+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/conclusa-la-tregua-natalizia-tra-russia-e-ucraina_7d6a4d71-c271-4556-b80b-74efa4e8ca58.html"
+  },
+  {
+   "title": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T21:06:07+00:00",
+   "link": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Helsinki, aereo militare russo sospettato di aver violato spazio aereo stasera",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-25T20:58:38+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/helsinki-aereo-militare-russo-sospettato-di-aver-violato-spazio-aereo-stasera_2be23f2c-f575-4d57-a3fa-34e1bb25f537.html"
+  },
+  {
+   "title": "UK homeless remain on streets despite PM’s festive pledge",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T20:56:10+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
+  },
+  {
+   "title": "She couldn’t ask for help. This signal spoke for her",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T20:53:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkVRMUJmSHJ6Mkw0TGFldjlPcmNMQ2pDckduVXdodGdSXzRkX1lObE02ODJQYTJPZm9hS3JCc2l5R21nMVBGYVhVZHNRUFh6Y3cyV0VCVUxtTXZvVDMzQmVYUE8zN3ZCTjZqV25wOXhrZFF4UEd1RlB2UUpYeVFLRGJNZldqb1N6?oc=5"
+  },
+  {
+   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T20:51:52+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss"
+  },
+  {
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T20:18:38+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+  },
+  {
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-25T20:12:52+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+  },
   {
    "title": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
    "source": "ANSA",
@@ -324,6 +475,20 @@
    "lang": "en",
    "time": "2026-12-25T19:12:43+00:00",
    "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss"
+  },
+  {
+   "title": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T19:09:32+00:00",
+   "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "- CNN",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T19:08:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1dCem9TTEI1OFdWY3VDN3loaGFNTS05bF9CemMxMzlYNl9KdGE5cG1Xc1hOM2g1VERBLXJPSGZwaFVxT01JSW9semlrVUZ0alE5N2R3SHhwSmZMNzFVTUVucFRXTUNSY21GRzNKWjh0V0p6TnZ3bmtoaWhnWWVxazNmaDRubW9nX0JJcg?oc=5"
   },
   {
    "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
@@ -368,11 +533,25 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlA3SmJhTFZ0OHd1QlNMTEloT3hjN2FUWjU1ellpNjd1LUtnMHgtQkRNVVdiM19VUHpyb2ZNa2I3LV9sOXFQOXFwZDVXVkZBX2FTOFNtSFhBOGNpZW5TRm1UeExiRVF2WXNDMGpCMlN5aS1rNkx5Yl9YVkQ4ZFFDOVpUUktSeEo3d0cyR0t3?oc=5"
   },
   {
+   "title": "Un homme d'une soixantaine d'années meurt après une avalanche alors qu'il pratiquait le ski de randonnée, seul, dans le massif de Belledonne",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T18:06:03+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-soixantaine-d-annees-meurt-apres-une-avalanche-alors-qu-il-pratiquait-le-ski-de-randonnee-seul-dans-le-massif-de-belledonne_8344580.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-25T18:00:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVdfb2VxaVNrb09FNVlHNDRzQW1kbDE5V0NjeHFfVy1WUTdLRWp5WVNFN0x3WERmMTdWZFE2T0ZTX1BHcjRqeDB0eXp1aFFQSjRmY0RfYVR2TDA1Ukc4Z2dLUC15TnF6YWwxdkdkMFhsQ2p2SzlHQmt4dlllQ0JJUUFUU0pWYW9OVEFldzV1WGdrZVBFMnc?oc=5"
+  },
+  {
+   "title": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T17:59:52+00:00",
+   "link": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Stampede at Nigeria Christmas charity event kills 19",
@@ -382,18 +561,18 @@
    "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
   },
   {
-   "title": "Air attack kills two at Yemen fuel port",
+   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
    "source": "Al Jazeera",
    "lang": "en",
    "time": "2026-12-25T17:51:58+00:00",
    "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
   },
   {
-   "title": "She couldn’t ask for help. This signal spoke for her",
-   "source": "CNN",
+   "title": "Air attack kills two at Yemen fuel port",
+   "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-25T17:44:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkVRMUJmSHJ6Mkw0TGFldjlPcmNMQ2pDckduVXdodGdSXzRkX1lObE02ODJQYTJPZm9hS3JCc2l5R21nMVBGYVhVZHNRUFh6Y3cyV0VCVUxtTXZvVDMzQmVYUE8zN3ZCTjZqV25wOXhrZFF4UEd1RlB2UUpYeVFLRGJNZldqb1N6?oc=5"
+   "time": "2026-12-25T17:51:58+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
   },
   {
    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
@@ -410,11 +589,32 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LNjRmZ3FJRWwxd3c2Z3pVc1hPd1luTEdxaGFMcGtjcXdoWTJIVXBubTRILVZrVnlwUTlzUXNCNWZqTWQwRi1LTWpBUEV6dGdmenBFTkdELXNidUZpUDJwWGFZdU9fMk0?oc=5"
   },
   {
+   "title": "Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T17:23:47+00:00",
+   "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "Trump, 'auguri di Buon Natale a tutti, tranne che ai ladri e agli assassini'",
    "source": "ANSA",
    "lang": "it",
    "time": "2026-12-25T17:20:32+00:00",
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-auguri-di-buon-natale-a-tutti-tranne-che-ai-ladri-e-agli-assassini_be47931e-aec2-49e9-9434-a6fbc1c9b457.html"
+  },
+  {
+   "title": "\"Nous sommes dans un pays où l'on finit par légitimer les discours racistes\", regrette Lilian Thuram, présent à la \"Marche pour le vivre ensemble\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T17:02:51+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/nous-sommes-dans-un-pays-ou-l-on-finit-par-legitimer-les-discours-racistes-regrette-lilian-thuram-present-a-la-marche-pour-le-vivre-ensemble_8344535.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "CNN.com - Transcripts",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T17:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91SlFqV3hfdGQ5NzVuMEJ4cWxYcUxST080a0R2VnMzVXJKUnBnZzhjemVBMV9vUFpsUVhWdTdnODA2cFJEeWw5ekpJVjUyNEt1WnVDU0JMZGV3dG1mb2QyMHFWSXFkZDlxN3VWRE9TOA?oc=5"
   },
   {
    "title": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
@@ -438,11 +638,18 @@
    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T15:56:01+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSzVGQXY4RWN2WjVENFJaYnYxRWlGajVnM2c2SmVmVUt0RXJsZzRXNEt1U0lSWmtlTnMwN3BQZWlncTRmb0w0bFFGd2tnbEtzR0R6YncwMUZKRXNObDlTMEUxVFVaYnFzellKNHB3eWtJaS1iV0VKZG5PdWczeFBIeTg4NjNKSUFQTnBHdTJ6VExtQ3d3TTJWZW5DMHBkYU92S1k1WEM3UUlsOERRR0tIRVlFcW5zanA2Z184dHlOSkQ2MENGamZESDltaGZDTTJzb3pYZnlIUmlsZ3pGTFB0WnJkNWE0d1pZbkduWW1BcVlLbUpYUE1xUnpTMG1DU1hOTkd2UWV3VkI?oc=5"
+   "title": "Les lunettes connectées Meta dans le viseur des justices européennes",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T15:52:20+00:00",
+   "link": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T15:47:33+00:00",
+   "link": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "UN peacekeepers are leaving Lebanon after nearly half a century. What happens next?",
@@ -452,11 +659,25 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZjRVaXhsSC1jeTQ3U1JSY1JPc0p5bDJub1RsdUEzTmU3N1hZLXBiTzY4aE9oaEpRZ2gtaGlobUtKSUplTk5BM0FYaW96QTZBLUJPeHM3ZW8zOVZPdzV1OFpTbUlBcHptR1lQLWlLM3NQa09KTTdVYUEtTWFVR3c5bkRjaC1lZXZm?oc=5"
   },
   {
+   "title": "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T15:25:02+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'",
    "source": "ANSA",
    "lang": "it",
    "time": "2026-12-25T15:23:31+00:00",
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_a365e657-3dcd-4e77-bcd3-2a3803445aaa.html"
+  },
+  {
+   "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T15:21:04+00:00",
+   "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Europe’s far right says it is saving Christmas; but from whom?",
@@ -471,6 +692,13 @@
    "lang": "en",
    "time": "2026-12-25T15:10:00+00:00",
    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+  },
+  {
+   "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T15:03:04+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Supply chain ‘chaos’: China warns US against signing export bill",
@@ -508,6 +736,13 @@
    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
   },
   {
+   "title": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est une \"avancée majeure\", souligne une oncologue",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T14:47:58+00:00",
+   "link": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
    "source": "franceinfo",
    "lang": "fr",
@@ -520,13 +755,6 @@
    "lang": "fr",
    "time": "2026-12-25T14:35:13+00:00",
    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T14:34:38+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
@@ -576,13 +804,6 @@
    "lang": "fr",
    "time": "2026-12-25T14:14:36+00:00",
    "link": "https://la1ere.franceinfo.fr/guadeloupe/sainte-rose-un-homme-de-29-ans-tue-par-des-gendarmes-lors-d-une-tentative-de-braquage-1770524.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T14:10:33+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "China warns of global economic chaos over US chip law",
@@ -655,6 +876,13 @@
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaXBlWnRwaEVBQU55a0RVS2NsNWtwN3F0emQtb0VlMFV5dGJHeHlaLW9PUTBDaDhESlNmYU9Yd2xQVHpjY3k2ZTFMclBwQ3JTcXJHaHNZbWpfLWJPcFE5RXctdFlQdkNiZkZmQUhzaUlUemdNQzNLVVREVF83NzJIaFU0bXIzXzNuaWxBV3ZfLXQtWGhKSG5KREJzbzhDNHdHb2MyakxLVWhPdGtDR1RZNlp5cU1mZEZoY2RPemc5cnppbHFQekl2VkJEaDVNYWpHd1JKQ1N3X2plc0Z4VUVReW5DbHFrRFAzLTJnV0hidmlZVllzdEMyakJCLWRjWlI3NmNIQw?oc=5"
   },
   {
+   "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T12:53:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5"
+  },
+  {
    "title": "Emportés par une avalanche, deux jeunes sauvent la vie de skieurs",
    "source": "franceinfo",
    "lang": "fr",
@@ -709,13 +937,6 @@
    "lang": "en",
    "time": "2026-12-25T12:05:27+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
-  },
-  {
-   "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T11:57:53+00:00",
-   "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "symbol__ Stock Quote Price and Forecast",
@@ -837,11 +1058,25 @@
    "link": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "\"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T10:29:43+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
    "source": "franceinfo",
    "lang": "fr",
    "time": "2026-12-25T10:24:52+00:00",
    "link": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Fermeture définitive et plus rapide que prévue des BHV à Paris et des Yvelines, on vous explique pourquoi",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T10:15:39+00:00",
+   "link": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/fermeture-definitive-et-plus-rapide-que-prevue-des-bhv-a-paris-et-des-yvelines-on-vous-explique-pourquoi-3471500.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
@@ -907,6 +1142,20 @@
    "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss"
   },
   {
+   "title": "\"Le plus beau cadeau de Noël que j'aie pu recevoir\", réagit Valérie Paecht, atteinte d'un cancer du pancréas, après l'annonce de l'accès accéléré au Rasonque",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-25T09:26:16+00:00",
+   "link": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-25T09:20:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUNVBzdUlTTExCS3Boc0dsQWV5cXFwMjFUOXd2YWVaaEM3LVI1TXJpbTZRR050YTI1RmU4ci1lUV9yWVg2TTdsckozSjBMOFZDYmNWR2Vla2owQ1lPS3FqRjF6LUVsTGQ4Y253enFYcWxuVDVVSTk0?oc=5"
+  },
+  {
    "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
    "source": "ANSA",
    "lang": "it",
@@ -921,11 +1170,11 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss"
   },
   {
-   "title": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
+   "title": "‘Home Alone 2’ will tug on the heartstrings a little more this year",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-25T09:00:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lRVV6d3lUWFoyQlFlQ2RRekc4SlNBV3hzZTdSRXpIQm9zaWdxVG40RExlNzc5VG4tRGRBSzI1Y2dReFozcXpKeEVjTnlmdDZlZ2pyamVOR2FGRUx3eDZORnVubS1vZFZaRFBHOWVrODV3dnZEdUhZeQ?oc=5"
+   "time": "2026-12-25T09:00:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDNyaGlkdTEwN1F2S2lyZUFody1QZlM1VzZZd056d1VfNnd2RmRvRnpiTGphYWx1djdWeTNTR0xJdmhweWRDTDJOX2tkNnEwNEs3WmxkNGx5Nm5yc01FeENVNWhoTjBWQ29TZUp4X25TcnJGWUJhUGNhYlBnRVl3ZzJrb3lfTS00ZEFR?oc=5"
   },
   {
    "title": "How to incorporate more outdoor time into your daily routine — even during winter",
@@ -933,13 +1182,6 @@
    "lang": "en",
    "time": "2026-12-25T09:00:23+00:00",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVFjTFVSaW1Cak9wc3E0czcwS1dMOHROeXRHV21abTlIUk80SktrQVJDd3Z1QkxSWmxSODNhcWRUcGtLS193aDcybVhZdXdIQVNVT0RHVWJnV0lqMDJycUVWTXhZMFNVUDJQZ1FHYkE3SC1FRWVxdnk4UEdGZHlDUGlmUDVZUkpNb1V6YQ?oc=5"
-  },
-  {
-   "title": "‘Home Alone 2’ will tug on the heartstrings a little more this year",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T09:00:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDNyaGlkdTEwN1F2S2lyZUFody1QZlM1VzZZd056d1VfNnd2RmRvRnpiTGphYWx1djdWeTNTR0xJdmhweWRDTDJOX2tkNnEwNEs3WmxkNGx5Nm5yc01FeENVNWhoTjBWQ29TZUp4X25TcnJGWUJhUGNhYlBnRVl3ZzJrb3lfTS00ZEFR?oc=5"
   },
   {
    "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
@@ -963,13 +1205,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss"
   },
   {
-   "title": "- CNN",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T08:37:14+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaW9JQ0p1N3Z2bnp3MmpYdTh2NUwyQWpfb3VOV25aaV9uQkoyb0xoOHV2amJyYTdyVDZQYUo0VzZCSlZKRHZ6TV82a0lZcmZXSlJGN0dCdDJNZmFZcUFTdUpULVhDQkk?oc=5"
-  },
-  {
    "title": "Scontro tra due automobili nel Trevigiano, due morti e due feriti",
    "source": "ANSA",
    "lang": "it",
@@ -982,237 +1217,6 @@
    "lang": "en",
    "time": "2026-12-25T08:15:01+00:00",
    "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss"
-  },
-  {
-   "title": "Christmas is becoming a luxury for too many Africans",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T08:06:18+00:00",
-   "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss"
-  },
-  {
-   "title": "Pechino agli Usa, 'cessi le minacce di ricorso alla forza contro Cuba'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-25T07:59:16+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_1aec36ca-5443-43fc-8cbd-18dec5ea0e36.html"
-  },
-  {
-   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T07:47:58+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss"
-  },
-  {
-   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T07:26:31+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
-  },
-  {
-   "title": "Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T07:18:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVDYzSE1kRFZKMzBUTHREMWRCZWFDdXBXVEFvdG1ncGJkSnlwaVNsR1lfRE5GWHZVaVQ3X29XaG02RE9RRmZHOUhibEpibF9sZjJ4V3BBN05HZ3ZpMzJzQVZlS2Q2OVFVc29lc1ZSWTFkY1dMNHY0dTd0Sm5uSFEzeU9fU1pob0ZIY0E?oc=5"
-  },
-  {
-   "title": "Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T07:08:50+00:00",
-   "link": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T07:05:48+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T06:55:02+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
-  },
-  {
-   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T06:47:54+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss"
-  },
-  {
-   "title": "Iraq’s prime minister says army to be deployed across country",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T06:40:04+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss"
-  },
-  {
-   "title": "\"On l'a vécu comme une trahison\" : face aux positions transphobes de J.K. Rowling, le dilemme des fans d'Harry Potter",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T06:32:08+00:00",
-   "link": "https://www.franceinfo.fr/culture/livres/harry-potter/on-l-a-vecu-comme-une-trahison-face-aux-positions-transphobes-de-j-k-rowling-le-dilemme-des-fans-d-harry-potter_8341307.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Moment building collapses in Egypt’s Assiut governorate",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T06:17:18+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss"
-  },
-  {
-   "title": "Pope Leo calls for ‘strands of hope’ amid world’s tangled troubles",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T06:12:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQk5SVVl2Y3hJdFF5WmFRNWtiVjFBNkx6YS11SncxVmp4UXFURUpYWHVoUmU4YTBNdkRuRW5tcndqVy03NnAzUUNSX2xlNTNFZ0t5d2dkVzhMMl95bVAyT2ZPZTZ4QUZ2VlZVRnh0ZGRpd0dCRjR0anJTbE4xX2VEMVFxTHVRS1NNdkw1NkV1QzJxZXN4NVgxWXFCbi1aYTVfRzZ6VjVGbHlRQzRXVDFjT0wzOUZWamlVWjl1ZklVVQ?oc=5"
-  },
-  {
-   "title": "Périscolaire parisien : \"C'est difficile à digérer\", réagit le père d'un élève après la remise en liberté d'un animateur accusé de viol",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T06:09:57+00:00",
-   "link": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-parisien-c-est-difficile-a-digerer-reagit-le-pere-d-un-eleve-apres-la-remise-en-liberte-d-un-animateur-accuse-de-viol_8343941.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Revente de cadeaux de Noël sur Leboncoin : \"Plus d'un million de nouvelles annonces chaque année au moment des fêtes\", selon une étude",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T06:08:38+00:00",
-   "link": "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Comment Benyamin Nétanyahou, \"affaibli, aux abois et déstabilisé\", utilise la rue en Israël pour faire pression sur le nouveau gouvernement de Gadi Eisenkot",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T05:59:03+00:00",
-   "link": "https://www.franceinfo.fr/monde/israel/comment-benyamin-netanyahou-affaibli-aux-abois-et-destabilise-utilise-la-rue-en-israel-pour-faire-pression-sur-le-nouveau-gouvernement-de-gadi-eisenkot_8341220.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Vous recevez ou offrez des objets connectés à Noël ? Voici sept conseils pour limiter les risques de cyberattaques",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T05:58:13+00:00",
-   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/vous-recevez-ou-offrez-des-objets-connectes-a-noel-voici-sept-conseils-pour-limiter-les-risques-de-cyberattaques_8340368.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"Quelque chose de spectaculaire et positif va se produire\" : comment l'éventualité d'une intervention des Etats-Unis à Cuba a pris de l'épaisseur",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T05:57:40+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"Harry Potter\", \"A l'est d'Eden\", \"Lucky Luke\" : pourquoi l'adaptation d'œuvres littéraires en séries a autant la cote ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T05:56:52+00:00",
-   "link": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-25T05:56:40+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Chocolats, crustacés, mollusques, abats… Quand le cadmium s'invite sur la table du réveillon de Noël",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T05:55:46+00:00",
-   "link": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Lisieux : une manifestation contre le racisme organisée le 7 janvier après la plainte d'une famille contre un automobiliste",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T05:52:49+00:00",
-   "link": "https://www.franceinfo.fr/societe/racisme/lisieux-une-manifestation-contre-le-racisme-organisee-le-7-janvier-apres-la-plainte-d-une-famille-contre-un-automobiliste_8343965.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "A Ukrainian soldier prays for peace on Christmas",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T05:47:58+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss"
-  },
-  {
-   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T05:28:55+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss"
-  },
-  {
-   "title": "Achat en ligne ou en magasin, produits spécifiques… Pouvez-vous toujours faire rembourser un cadeau ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T05:25:06+00:00",
-   "link": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"I Play Rocky\", \"\"Roma Elastica\", \"Une Famille de Singapour\" : quels sont les films à voir (ou pas) cette semaine au cinéma ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-25T05:05:02+00:00",
-   "link": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-roma-elastica-une-famille-de-singapour-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8338460.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T04:58:44+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss"
-  },
-  {
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T04:52:42+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
-  },
-  {
-   "title": "Japan to boost support for US military bases by 50%",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-25T04:52:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGpfRWptQnNvc2w0eFE2VW5ITlhBenNsQnFTNnFBeGlVUENDNzg0T1JUeWpoQS1aS3FyYzJXUG1CSS0yT0JaV1FUdHNXYk9XeEZiNlhWZFhJU1l3U0F4RkVzb1BFNHowMUl1eVcycEViNUlnZGo0Qk1pNUxGcVBKTA?oc=5"
-  },
-  {
-   "title": "Christmas Eve flooding hits California’s Bay Area",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T04:23:51+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss"
-  },
-  {
-   "title": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-25T04:22:46+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_ac10a20e-79ba-461e-b24e-b66e4edee602.html"
-  },
-  {
-   "title": "Trump, 'Cuba non deve avere armi, nulla che possa minacciare minimamente gli Usa'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-25T04:20:44+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-cuba-non-deve-avere-armi-nulla-che-possa-minacciare_16a91f87-e196-48ad-a537-63af44721421.html"
-  },
-  {
-   "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-25T04:16:29+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss"
   }
  ]
 }
