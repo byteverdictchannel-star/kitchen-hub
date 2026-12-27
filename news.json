@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-27T13:49:49+00:00",
+ "updated": "2026-12-27T18:37:13+00:00",
  "items": [
   {
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-27T13:34:38+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Nouvelle sortie spatiale de deux astronautes de l'ISS pour effectuer une réparation du système de refroidissement",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-27T13:26:48+00:00",
-   "link": "https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Israeli forces bombard several areas of southern Syria",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-27T13:09:16+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
-  },
-  {
-   "title": "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
+   "title": "Video captures landslide in Indonesia",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-27T12:43:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0hkSXVlNFYtRUtaVW1zQnFZb2FvZ0R1WGhJa0IxWkxQZGE3TVNnOGtZVjNvX3VNY200bUNfVG1EUExwb3EwSjZHR1VOeHNEaFFxVjlzbVJVQ2R6eHVJQmEyZDJxQXRYSmtmendreENrV3pTb2RDSVFmeXVJNWhZeU5hVHdEbGFmQ2xtY3Jja2xCZFFIM18yWVM4WDFVMXhOUFZjWGlFdTlTc0QwY0tPMVNTd0ZLSUkxMThqZ0pzWmZ1ekxvZ3c?oc=5"
+   "time": "2026-12-27T18:23:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5"
+  },
+  {
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-27T18:18:37+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T18:04:36+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
+  },
+  {
+   "title": "Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T18:03:59+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]"
   }
  ],
  "breaking": null,
@@ -49,60 +49,60 @@
  "alerted": [],
  "phone": [
   {
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "title": "Video captures landslide in Indonesia",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T18:23:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5"
+  },
+  {
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-27T13:34:38+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-27T18:18:37+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Israeli forces bombard several areas of southern Syria",
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-27T13:09:16+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
+   "time": "2026-12-27T18:04:36+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
   },
   {
-   "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+   "title": "Ebola cases soar to 14,000 in DR Congo",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-27T13:07:15+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss"
+   "time": "2026-12-27T18:01:45+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
   },
   {
-   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "title": "Farewell to the Trailblazers: Women Shaping U.S. Politics",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T18:00:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGppVjNyczItMmx4SUFVNU8xRkxuYVNpc08yaGdacHUtRkM4aDNsMkhnVHJWMTEtSHNIZ1hqR25HYlNfTDgxeWNrMFVrc19saUZyZmVhaEpJOFNzN05yQmdnME5xSWhUb2FlWGZZZ1FOY3hoR0VTbU5fNy1lVXZSR28tRnBqY200UEhMSTZvbGRGVnJkRkZFVTE3UEFZSURXa3djaC13SWFXNzVucC1VNWdHcGhiRzA?oc=5"
+  },
+  {
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-27T12:53:59+00:00",
+   "time": "2026-12-27T17:51:10+00:00",
    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
+   "title": "CNN International",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-27T12:43:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0hkSXVlNFYtRUtaVW1zQnFZb2FvZ0R1WGhJa0IxWkxQZGE3TVNnOGtZVjNvX3VNY200bUNfVG1EUExwb3EwSjZHR1VOeHNEaFFxVjlzbVJVQ2R6eHVJQmEyZDJxQXRYSmtmendreENrV3pTb2RDSVFmeXVJNWhZeU5hVHdEbGFmQ2xtY3Jja2xCZFFIM18yWVM4WDFVMXhOUFZjWGlFdTlTc0QwY0tPMVNTd0ZLSUkxMThqZ0pzWmZ1ekxvZ3c?oc=5"
+   "time": "2026-12-27T17:28:17+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JNWtQT1J2cVRvUGtpd0RzdXk3VjFvQ1FJeUMzckxSMlN3RkpvWlVwMV9NTEh6VEs3bkh3dHl1WXRzdHNSV2Z0S2JXT1VQdV9Yb3J6TlNnUi1yWHVJRk1fcHJwZkdQdw?oc=5"
   },
   {
-   "title": "Several killed in crowd crush ahead of French rapper Tiakola’s concert in Cameroon",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-27T12:21:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5"
-  },
-  {
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-27T12:01:12+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Getting stronger doesn’t require an all-out finish",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-27T10:00:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUF5aFFabVA0VVlIQTVySG1pOUpiVFlzYlZLUmE5SGZkYzBTX0p0WWhEUHJmLVV5YzdhYVZwbHRWZW5lZ1NDZS1iajdCaVRNMWlKSHQ2ZlMzUGxtVk93Y2JIM0VtNXplYWpKdkNvOHRyUXpYalU5QThmazlmcWd4OTlIMWlEbHM?oc=5"
+   "time": "2026-12-27T16:40:24+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -156,72 +156,69 @@
   }
  ],
  "overnight": {
-  "since": "2026-12-26T22:00+04:00",
+  "since": "2026-12-27T22:00+04:00",
   "items": [
    {
-    "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T00:00:00+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Several killed in crowd crush ahead of French rapper Tiakola’s concert in Cameroon",
+    "title": "Video captures landslide in Indonesia",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
-    "time": "2026-12-27T05:20:03+00:00",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5",
+    "time": "2026-12-27T18:23:00+00:00",
     "sources": [
-     "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Beirut flights to resume after street protests stopped air travel",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T23:03:13+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
+    "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_e5f97cd4-3b08-4a45-adc7-d083768a263f.html",
-    "time": "2026-12-26T21:50:16+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_c0780a7b-39a6-4bf8-8512-8efa8a3056d2.html",
+    "time": "2026-12-27T18:21:22+00:00",
     "sources": [
      "ANSA"
     ],
     "breaking": false
    },
    {
-    "title": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-27T10:15:16+00:00",
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T18:18:37+00:00",
     "sources": [
-     "franceinfo"
+     "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
+    "title": "Grande folla a Beirut ai funerali del comandante militare di Hezbollah Abu Issa",
+    "source": "ANSA",
+    "lang": "it",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/grande-folla-a-beirut-ai-funerali-del-comandante-militare-di-hezbollah-abu-issa_8e40457a-50f3-461b-a824-01e282259e1b.html",
+    "time": "2026-12-27T18:12:21+00:00",
+    "sources": [
+     "ANSA"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+    "time": "2026-12-27T18:04:36+00:00",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-27T06:14:53+00:00",
+    "link": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-27T18:03:59+00:00",
     "sources": [
      "franceinfo"
     ],
@@ -230,75 +227,60 @@
   ]
  },
  "overnightEn": {
-  "since": "2026-12-26T22:00+04:00",
+  "since": "2026-12-27T22:00+04:00",
   "items": [
    {
-    "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T00:00:00+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Several killed in crowd crush ahead of French rapper Tiakola’s concert in Cameroon",
+    "title": "Video captures landslide in Indonesia",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
-    "time": "2026-12-27T05:20:03+00:00",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5",
+    "time": "2026-12-27T18:23:00+00:00",
     "sources": [
-     "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Beirut flights to resume after street protests stopped air travel",
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
     "source": "BBC News",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T23:03:13+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T18:18:37+00:00",
     "sources": [
-     "Al Jazeera",
      "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2RfU05kRVJ5ZG1SVXZHUUpveDdRVU1COWswbHRpRGZ1TS03QVB3d1djZ0dPUFVmdkhsNzZFRjVNMWRzTjRYMHZVUW5rbjBURnM3ZWp4UXNFZXFiUWxVNVFuQ3Q3RFE4Z0F1LUdHOEppbHphWG1seXJQUm1ZN2l1RGdVSlpuT3VFRjY0M3hwOFBiMzAyTTJlMkdiVEFfSXJQ?oc=5",
-    "time": "2026-12-27T03:55:34+00:00",
-    "sources": [
-     "Al Jazeera",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+    "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-    "time": "2026-12-26T23:53:03+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+    "time": "2026-12-27T18:04:36+00:00",
     "sources": [
      "Al Jazeera"
     ],
     "breaking": false
    },
    {
-    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-    "source": "BBC News",
+    "title": "Ebola cases soar to 14,000 in DR Congo",
+    "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T23:50:12+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+    "time": "2026-12-27T18:01:45+00:00",
     "sources": [
-     "BBC News"
+     "Al Jazeera"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Farewell to the Trailblazers: Women Shaping U.S. Politics",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGppVjNyczItMmx4SUFVNU8xRkxuYVNpc08yaGdacHUtRkM4aDNsMkhnVHJWMTEtSHNIZ1hqR25HYlNfTDgxeWNrMFVrc19saUZyZmVhaEpJOFNzN05yQmdnME5xSWhUb2FlWGZZZ1FOY3hoR0VTbU5fNy1lVXZSR28tRnBqY200UEhMSTZvbGRGVnJkRkZFVTE3UEFZSURXa3djaC13SWFXNzVucC1VNWdHcGhiRzA?oc=5",
+    "time": "2026-12-27T18:00:35+00:00",
+    "sources": [
+     "CNN"
     ],
     "breaking": false
    }
@@ -307,18 +289,389 @@
  "breakingLog": [],
  "history": [
   {
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "title": "Video captures landslide in Indonesia",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T18:23:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5"
+  },
+  {
+   "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-27T18:21:22+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_c0780a7b-39a6-4bf8-8512-8efa8a3056d2.html"
+  },
+  {
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-27T13:34:38+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-27T18:18:37+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Grande folla a Beirut ai funerali del comandante militare di Hezbollah Abu Issa",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-27T18:12:21+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/grande-folla-a-beirut-ai-funerali-del-comandante-militare-di-hezbollah-abu-issa_8e40457a-50f3-461b-a824-01e282259e1b.html"
+  },
+  {
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T18:04:36+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
+  },
+  {
+   "title": "Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T18:03:59+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T18:01:45+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
+  },
+  {
+   "title": "Farewell to the Trailblazers: Women Shaping U.S. Politics",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T18:00:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGppVjNyczItMmx4SUFVNU8xRkxuYVNpc08yaGdacHUtRkM4aDNsMkhnVHJWMTEtSHNIZ1hqR25HYlNfTDgxeWNrMFVrc19saUZyZmVhaEpJOFNzN05yQmdnME5xSWhUb2FlWGZZZ1FOY3hoR0VTbU5fNy1lVXZSR28tRnBqY200UEhMSTZvbGRGVnJkRkZFVTE3UEFZSURXa3djaC13SWFXNzVucC1VNWdHcGhiRzA?oc=5"
+  },
+  {
+   "title": "Helicopter crash in Nepal kills all four on board",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T17:59:10+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss"
+  },
+  {
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-27T17:51:10+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "CNN International",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T17:28:17+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JNWtQT1J2cVRvUGtpd0RzdXk3VjFvQ1FJeUMzckxSMlN3RkpvWlVwMV9NTEh6VEs3bkh3dHl1WXRzdHNSV2Z0S2JXT1VQdV9Yb3J6TlNnUi1yWHVJRk1fcHJwZkdQdw?oc=5"
+  },
+  {
+   "title": "Navigating Capitol Hill's New Dynamics - Inside Politics with Dana Bash and Manu Raju - Podcast on CNN Podcasts",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T17:26:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmNnbTA1WWU3V281T0lKNGdfQUF2eXVBMUh6U2kxbExESFpBSERJNl9XSlRKbUlfTUdsZUFGVUhPa2x6ZnpUOFZ1UGxNVjZzei1JcTNxTlZQUVN2Sm1uUHBCOXZGUU04YXV5M3F4UFIybG9OaXpXdmkwandSS1VXSWprR1p2R2lTM2lqeFJkSlV4Wk1Cbi1aNV9VWWc?oc=5"
+  },
+  {
+   "title": "“Chaque jour compte” : contre son cancer du pancréas, Sarah lance une cagnotte pour obtenir le Rasonque",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T17:22:49+00:00",
+   "link": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T17:15:04+00:00",
+   "link": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T17:13:50+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T17:10:16+00:00",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T17:06:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5"
+  },
+  {
+   "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T17:00:00+00:00",
+   "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss"
+  },
+  {
+   "title": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:59:02+00:00",
+   "link": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Valérie Lemercier prépare une nouvelle série pour Netflix",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:56:17+00:00",
+   "link": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Frappes israéliennes au Liban : le Hezbollah promet que la mort de son chef militaire aura de \"dangereuses conséquences\" pour la région",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:46:08+00:00",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Un homme meurt dans l'incendie de sa cellule à la maison d'arrêt de Nice",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:42:19+00:00",
+   "link": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/un-homme-meurt-dans-l-incendie-de-sa-cellule-a-la-maison-d-arret-de-nice-3472127.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-27T16:40:24+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T16:36:01+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss"
+  },
+  {
+   "title": "Tiakola, \"profondément bouleversé\" par la bousculade meurtrière avant son concert au Cameroun, annonce l'annulation de sa tournée en Afrique",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:32:04+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/tiakola-profondement-bouleverse-par-la-bousculade-meurtriere-avant-son-concert-au-cameroun-annonce-l-annulation-de-sa-tournee-en-afrique_8346185.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Gaza’s displaced children share their wishes for 2027",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T16:31:03+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss"
+  },
+  {
+   "title": "Russian attacks kill at least 12 across Ukraine",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T16:30:35+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+  },
+  {
+   "title": "Il Papa, adulti offrano ai giovani modelli di vita solidi e affidabili",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-27T16:24:41+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/il-papa-adulti-offrano-ai-giovani-modelli-di-vita-solidi-e-affidabili_11a587f3-fcd7-4e73-a5ea-4b5c08590bc8.html"
+  },
+  {
+   "title": "A Lisieux, un homme en garde à vue pour avoir fait des saluts nazis et proféré des menaces d’attentat",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:19:09+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/un-homme-en-garde-a-vue-a-lisieux-pour-avoir-fait-des-saluts-nazis-et-profere-des-menaces-d-attentat_8346116.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T16:17:30+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
+  },
+  {
+   "title": "Jean-Luc Mélenchon dénonce la préparation d'une \"invasion violente et destructrice\" de Cuba par les États-Unis",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:12:18+00:00",
+   "link": "https://www.franceinfo.fr/elections/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis_8346146.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-27T16:09:39+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Canal vidé, téléphone retrouvé, thèse de l'accident privilégiée... Ce que l'on sait de la disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:05:27+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T16:05:11+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "I’m a beauty editor. These are the 3 top beauty trends I’m taking into 2027",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T16:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vSHRPaUpTYWpCSWFaRUQ5WUdnLTczQm9xS3BQYmI4RkNBUERvMUtfeWdiSnR2Q0c3VS04S1h0UzJTeDRsRlB1eEhKa0JPcUx3SWE3SVVrcmNHeFdSN2R0T2FZek1ZUzFnZkl3SExRU3RReFRJ?oc=5"
+  },
+  {
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-27T15:37:15+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Klobuchar says she’ll both ‘stand up’ and ‘work with’ President Trump as Minnesota governor",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T15:36:38+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU1FBU2ZSbHlQUFRHYnlhUzdPeXl2MUoyZGZTOGRNbmtmYXlBVmF3aWJzZUk1MWZyMV9DWHBfSzNQaEFHUWtBb3NaaC1fY04zTkM4WW5Sb056cVI5enFCWFNDazR6TjM0VktWNmJKSnhySFAwQXY3b0ltandEVTh3NmRSbjBLMzNnRXZsMmh4ZFBIY3llM2ZHV19BS1YxamtTS2h3Mm1Ga1EtVVFxTzdPVlYwY3R0aHZWY00xakc3bHN3YjhQUVJTS2pFUlI?oc=5"
+  },
+  {
+   "title": "How will Jeffries, Jordan navigate new era in the House? Two advisers weigh in.",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T15:33:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSzh1OS1xb3hOOVE1ZUMteXZRYldtbUpyeWx4VzNtQ2kwbEpNVnhaZ3V6WFJ6aWRIeGJwMDB2YTRXVnI5QWcza0kxUjJvSUFPT0ZzY2lWNUkwLWtPLWZtUFpfOHhmVmZoaHJlMk9tTExQa1dmUDYwWFdXTkktUGJDMkFpNmd4Z19HWXdNXzdUTy1PaVBUN1V4X09STDFFN3BGZkFNTDNqQ3hSdEh6ZmkxaUNFYkNHZlBBOWlCWmZzbm5EZVJL?oc=5"
+  },
+  {
+   "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T15:23:21+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+  },
+  {
+   "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T15:23:16+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss"
+  },
+  {
+   "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T15:21:37+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+  },
+  {
+   "title": "From woks to water filters, these are the kitchen tools our editors loved most this year",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T15:06:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1VjdVQyb0xUVlpMUkpwQ0FoY3l1VkVOdFJXU1pQNWFOYXFaV1FVQ3FxWkdJcVdIeXZpTUlFOUxsTkRlSzAtckd1eW1NdXVkRDJVaFl5RTMwMUJVWnhyUlZhLURlX3BIV3U3V0w4Z0dnaTRXLWxsMkd0aFF0aERzTGtBbGl2MlhWRmc?oc=5"
+  },
+  {
+   "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T15:06:02+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+  },
+  {
+   "title": "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T15:01:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3dnUVBZUlpUU2RQSVU1dGdzTTdsODk1VG9TSzYtRnc2UUFBSnNMYkh2el9Ta1RlaTlxTWpXa0dSbXRtcmQ1ekllb2lXYmE5LVlvM2xrd3BROVNvUVBUdnN1SGNQbVc3QWxraEZ6c0RvUWZoT09meUJYZ1JIdm0zb0hEblAtcTEwLUlMTTYzcDFqamdXdzVVXzhiVDF1MkxHcXZjZXBNNFBqWjVjT29wajBjYWdPUzlSOUtXRFkxNE1LVWhl?oc=5"
+  },
+  {
+   "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T15:00:43+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+  },
+  {
+   "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T14:54:31+00:00",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss"
+  },
+  {
+   "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T14:50:32+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss"
+  },
+  {
+   "title": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T14:41:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5"
+  },
+  {
+   "title": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T14:35:01+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Nouvelle sortie spatiale de deux astronautes de l'ISS pour effectuer une réparation du système de refroidissement",
    "source": "franceinfo",
    "lang": "fr",
-   "time": "2026-12-27T13:26:48+00:00",
+   "time": "2026-12-27T14:24:01+00:00",
    "link": "https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Tracking the US warship spotted off Cuba",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-27T14:02:39+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+  },
+  {
+   "title": "Au théâtre, Caroline Vigneaux dépoussière \"Le Cid\", de Corneille, pour les jeunes",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T14:00:02+00:00",
+   "link": "https://www.franceinfo.fr/replay-radio/france-info-junior/au-theatre-caroline-vigneaux-depoussiere-le-cid-de-corneille-pour-les-jeunes_8305221.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Francis Huster : \"Comme Edmond Dantes, je ne cède jamais quand je suis passionné\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T14:00:02+00:00",
+   "link": "https://www.franceinfo.fr/replay-radio/l-invite-culture/francis-huster-comme-edmond-dantes-je-ne-cede-jamais-quand-je-suis-passionne_8305233.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "What is monoculture and did 2026 bring it back?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T14:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONmpJc2xPYlQ0UjVoamxqRVlZQjNPbnA2LVlJQndMT3FGQkthV1ZBZm9PSXFDNGJGaWh5eHhuUy1jdUlTQWp1X291MHBob0pBU2ptQTFKV0hVRFVhQmlyT3UxMmRSY2hFUTlDZ1NjM2ZfTzVuajQtaTM2S1Nfdkx0RjY0RG50Zw?oc=5"
+  },
+  {
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-27T13:34:38+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "\"La France n'est pas si divisée que ça\" : la marche contre le racisme arrive à son terme après 800 km",
@@ -377,11 +730,11 @@
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_768bffb2-72eb-4c3a-8b1a-4357520ff6b4.html"
   },
   {
-   "title": "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-27T12:43:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0hkSXVlNFYtRUtaVW1zQnFZb2FvZ0R1WGhJa0IxWkxQZGE3TVNnOGtZVjNvX3VNY200bUNfVG1EUExwb3EwSjZHR1VOeHNEaFFxVjlzbVJVQ2R6eHVJQmEyZDJxQXRYSmtmendreENrV3pTb2RDSVFmeXVJNWhZeU5hVHdEbGFmQ2xtY3Jja2xCZFFIM18yWVM4WDFVMXhOUFZjWGlFdTlTc0QwY0tPMVNTd0ZLSUkxMThqZ0pzWmZ1ekxvZ3c?oc=5"
+   "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-27T12:41:58+00:00",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
@@ -396,6 +749,13 @@
    "lang": "it",
    "time": "2026-12-27T12:35:29+00:00",
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html"
+  },
+  {
+   "title": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T12:21:24+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5"
   },
   {
    "title": "Several killed in crowd crush ahead of French rapper Tiakola’s concert in Cameroon",
@@ -447,13 +807,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
   },
   {
-   "title": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-27T11:31:17+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]"
-  },
-  {
    "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
    "source": "Al Jazeera",
    "lang": "en",
@@ -496,11 +849,11 @@
    "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss"
   },
   {
-   "title": "Canal vidé, téléphone retrouvé, thèse de l'accident privilégiée... Ce que l'on sait de la disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
+   "title": "Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille",
    "source": "franceinfo",
    "lang": "fr",
-   "time": "2026-12-27T11:03:55+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]"
+   "time": "2026-12-27T10:42:00+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
@@ -564,6 +917,13 @@
    "lang": "fr",
    "time": "2026-12-27T09:41:51+00:00",
    "link": "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "CNN Transcripts for December 27, 2026",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T09:41:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52ajhsSkJHalp1M1BrMk9tcUN4dTZUV1hNWE0yTXVkTm0wWElzNUxxY1FQVEFKS3ZUVUIxWXNpWU9aZTFLc3VkdTNBT3BRaFBKYnZWdXlB?oc=5"
   },
   {
    "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
@@ -685,6 +1045,13 @@
    "link": "https://www.franceinfo.fr/replay-radio/livre-actu/prendre-les-series-au-serieux-hommage-aux-series-qui-changent-notre-regard-sur-le-monde_8305236.html#xtor=RSS-3-[lestitres]"
   },
   {
+   "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-27T07:58:57+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
    "source": "CNN",
    "lang": "en",
@@ -727,18 +1094,18 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss"
   },
   {
+   "title": "Holidays & Special Occasions",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T06:58:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOE9rc2YzOHMzQ3JuVkVBT1lBRWF2SnFYNmh5VmdUeEhKUGNsbnJZdFJTTlZEM0RuVUtGWlVtQWhIZm1fNzdhaHMzOVUtMURQTlk5RmppanN6amhWRDd0LTJJU2JFWTZydjlXdW9JaThjakE1dVFHM3R5THV3a3dVcg?oc=5"
+  },
+  {
    "title": "Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
    "source": "franceinfo",
    "lang": "fr",
    "time": "2026-12-27T06:41:52+00:00",
    "link": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Holidays & Special Occasions",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-27T06:41:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNjVueG91TF9mQW16Z1ZUVFdhb2stNTc5cDBJVVhydEo0eGZoWDlndkE0SXVId2M5ZUtPLV9odFVkbFJoemN0ci0yS1luY2NWbVlXa3lqUlQ0SWJLTDNKZ05EZkQzT0xDNlRGRHNPbk05VEw5VWtZM09nTHkxRVJNd1pzWUVtQQ?oc=5"
   },
   {
    "title": "Le Hezbollah lève le blocage de l'aéroport de Beyrouth après la mort de son chef militaire",
@@ -790,18 +1157,18 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
   },
   {
+   "title": "Japan’s yakuza are dying out. What replaces them could be far scarier",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T05:02:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2MwcmV6cW5laVdXNzNGeDE1Z1lueDJrWTN2SjdIR2dyV0p1RUdFVkpVemtXTjdZRFRjMFFadzh1emtESHh3Um9jQlVoa1RfZE9ZUFFQS0lxcy1hcUZjS21FX3lYUWhwWWoxNE1yU21zN3BlLUlpemRLN0cxN3BRT1V3?oc=5"
+  },
+  {
    "title": "How the Gulf’s big bet on Trump turned into a costly gamble",
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-27T05:01:22+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91eWdrZThOMWRmUlc3VkdyNEVObTBWaWd2ZUVrbW5TUnVxQk9jc3R5TGp4RmNnNGJtdElsUWRxb20tTVJjYlVMbDhsM1VFX0ZFdU53eFVFVmRtalRNSVVTOHhoNTF1akN1cmhNWVFvcWllc2FYa1Fv?oc=5"
-  },
-  {
-   "title": "Japan’s yakuza are dying out. What replaces them could be far scarier",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-27T05:00:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DVklUbXR0VG9WZm1HendxNUV0dkk4N1VOTnFSdE53eU40THJEZGdiZU9FdDExVTVQYy1VbktJdEl6anQycUx0RzZMV09VcW5MZlo1YWJqWVMyNUgybkZMU1lCeFVKUWFyTmFxMlh0MFZIZHZ0VGRHcHlJTQ?oc=5"
   },
   {
    "title": "- CNN",
@@ -832,6 +1199,13 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss"
   },
   {
+   "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-27T03:35:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVEh6aHBMQlVYOTFVUTFFd3Z3X29iNjROZkV1U2hJWUQ1Q1lCTFI3VXN5aE4yZzFlT1JUS2VpUXlEeUZkeWZ0MGJ2Um9HVU9sUkNkSE5ld2plQmRGYnEtVEE1dk9JSHN0SmpXS2RZQks1NTN6Sk5ERm8zbmNaRHVPRlhaeWlyVW92UngydEVNMGVPazQ0WDZSd19CWWJnSXNsWTNXWjRLbEtsZGY3U1RhV3VYTQ?oc=5"
+  },
+  {
    "title": "Israel protest turns violent as new prime minister warns against incitement",
    "source": "CNN",
    "lang": "en",
@@ -851,160 +1225,6 @@
    "lang": "en",
    "time": "2026-12-27T03:11:59+00:00",
    "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
-  },
-  {
-   "title": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-27T01:56:02+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_fd29c1fb-1f55-49f1-9e4e-9b6ee420599d.html"
-  },
-  {
-   "title": "First responders find multiple stabbing victims in Florida apartment",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-27T01:55:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSk5OOWxIN2xqY0NBZ0g3Wk5WUkZuMmVpel93TEZiamFMRkVZSXhsMWV4SjdoNURrZXRaUGNCZzN5QjVkaTNmYmdSaEUtNC0xbnk4bnp0S29WLWZCUnd4WVdvaW1vaTJHVExDSGY4T2ZzaGp6OTI5ZWkyZmtLcUxYUUJZc2NlUjJvVHVZbmNWaDBHdHJ1QW42UUNtNC1pRE83NW1VS2JHdmNGUEpOMlQ0VnBZMk9QcTNGdnRvSQ?oc=5"
-  },
-  {
-   "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-27T01:53:44+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
-  },
-  {
-   "title": "Clashes erupt at anti-government protests in Israel",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-27T01:37:04+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
-  },
-  {
-   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-27T00:40:13+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Arab bus driver attacked by group of yeshiva Jews",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-27T00:12:17+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss"
-  },
-  {
-   "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-27T00:03:03+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-27T00:00:02+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
-  },
-  {
-   "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-27T00:00:00+00:00",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
-  },
-  {
-   "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-27T00:00:00+00:00",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
-  },
-  {
-   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-26T23:53:03+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
-  },
-  {
-   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-26T23:50:12+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-26T23:26:07+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
-  },
-  {
-   "title": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-26T23:21:20+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html"
-  },
-  {
-   "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-26T23:06:43+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Korean food is having a global moment - but is struggling at home",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-26T23:05:52+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "How Europe’s security organisation narrowly avoided a breakdown",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-26T23:05:52+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss"
-  },
-  {
-   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-26T23:03:13+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-26T22:28:44+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-26T22:20:03+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_a39d5645-2930-4015-bedb-cedcdd6bb1e4.html"
-  },
-  {
-   "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-26T22:07:30+00:00",
-   "link": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-26T21:50:16+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_bb4dc41e-884e-43d9-9497-b53ed0b15895.html"
   }
  ]
 }
