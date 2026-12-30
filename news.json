@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-30T04:49:42+00:00",
+ "updated": "2026-12-30T12:21:01+00:00",
  "items": [
   {
-   "title": "CNN International",
+   "title": "President Trump Defends U.S. Attack on Cuba",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-30T04:40:14+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JNWtQT1J2cVRvUGtpd0RzdXk3VjFvQ1FJeUMzckxSMlN3RkpvWlVwMV9NTEh6VEs3bkh3dHl1WXRzdHNSV2Z0S2JXT1VQdV9Yb3J6TlNnUi1yWHVJRk1fcHJwZkdQdw?oc=5"
+   "time": "2026-12-30T12:19:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzNhTDFTLWhEZ2FFeUx0bWEzMENONWpPaW10eHREblJsX3cyaEoyWU9lNEllUEQ5VnJhLWRSN2Fsc3l3T0NYYUI2Tkh2TFg2UmdGM1dHMk9pdjhVWkRlcmdYcVhmcE14dGRZc1RFMXB4bFZ5VW9wVHhGMUF6NW5CSFJPZEY2Sm1YSnVkZzFEUHp0TGRHN3gxVA?oc=5"
   },
   {
-   "title": "At least 41 killed in truck crash in central Nigeria",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T04:05:12+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss"
-  },
-  {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-30T03:43:45+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-30T12:01:59+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+   "title": "Giant hailstones pelt Argentina during severe storm",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T11:59:18+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss"
+  },
+  {
+   "title": "\"C'est une vraie avancée\" : la loi contre la déforestation importée dans l'UE est saluée par les ONG, même si elle reste \"incomplète\"",
    "source": "franceinfo",
    "lang": "fr",
-   "time": "2026-12-29T22:55:45+00:00",
-   "link": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]"
+   "time": "2026-12-30T11:51:35+00:00",
+   "link": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html#xtor=RSS-3-[lestitres]"
   }
  ],
  "breaking": null,
@@ -49,60 +49,60 @@
  "alerted": [],
  "phone": [
   {
+   "title": "President Trump Defends U.S. Attack on Cuba",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T12:19:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzNhTDFTLWhEZ2FFeUx0bWEzMENONWpPaW10eHREblJsX3cyaEoyWU9lNEllUEQ5VnJhLWRSN2Fsc3l3T0NYYUI2Tkh2TFg2UmdGM1dHMk9pdjhVWkRlcmdYcVhmcE14dGRZc1RFMXB4bFZ5VW9wVHhGMUF6NW5CSFJPZEY2Sm1YSnVkZzFEUHp0TGRHN3gxVA?oc=5"
+  },
+  {
+   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T12:01:59+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Giant hailstones pelt Argentina during severe storm",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T11:59:18+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss"
+  },
+  {
+   "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T11:56:25+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T11:51:06+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss"
+  },
+  {
+   "title": "Corsican crime figure shot dead in French Riviera",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T11:50:23+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "CNN International",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-30T04:40:14+00:00",
+   "time": "2026-12-30T11:35:51+00:00",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JNWtQT1J2cVRvUGtpd0RzdXk3VjFvQ1FJeUMzckxSMlN3RkpvWlVwMV9NTEh6VEs3bkh3dHl1WXRzdHNSV2Z0S2JXT1VQdV9Yb3J6TlNnUi1yWHVJRk1fcHJwZkdQdw?oc=5"
   },
   {
-   "title": "CNN NewsNight with Abby Phillip",
+   "title": "Cubans react to ongoing tension between US and Cuba",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-30T04:37:07+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ053bGtVVnB2amY0ZnBHdHdMR3BKVXFFYlozNHBJNE1IMVlmWS0zTVVDZlhielNLYWdFRndYYUZoRGxWUFFwclIzRVNsUjJJWjFsSU1LYzZBNTVPMUxneEZ3RkZvaDEyZjNmTWgyR3U2UWNtUVFQaVN5LTF0R2UtX1V2blVidndmU3kzdWxyUl9FeDd1bEVzaXJTQWtpVURSRnUtNDlCRzB5RnZOcVpwRUZXSko2LUU?oc=5"
-  },
-  {
-   "title": "At least 41 killed in truck crash in central Nigeria",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T04:05:12+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss"
-  },
-  {
-   "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T04:01:48+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss"
-  },
-  {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T03:43:45+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Americans stranded in Cuba describe moment they learned about strike",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T03:32:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUkllRk9EdWg1cGNjQnJRZHYtaFVkNzlmaVVQM0VTZnJxNTQ5Yk1wak5PQUVvbXprOExYb0NOTlFxMl9peUV4WW8yWnlIZWU4MUJaZDJrZjdXYnpUR2dqbDdLMS1qN1NtdmpjUTBsa0NxNnl6Q1lFcGtsWHgzSXozcmF0dGdfZw?oc=5"
-  },
-  {
-   "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T03:31:51+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T02:28:36+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-30T11:02:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDYyZE5UWEdrWll2TnJqZS1UQ0Rfd3QtS3ZpZnRiNlBXMlY0VHptb3JtSHFnVFRxOWdZNG1jVFItSElEVjRwd1BLNVFkRVhobHM5UVdsaWJHSHhfbjJqVW1faXVhOTFobWY2Um5QQ2FxOURSc1hvNWo1NHEwZFVFZnNlV0Y?oc=5"
   }
  ],
  "podcasts": [
@@ -159,57 +159,58 @@
   "since": "2026-12-29T22:00+04:00",
   "items": [
    {
-    "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-    "source": "Al Jazeera",
+    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+    "source": "BBC News",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T20:42:46+00:00",
     "sources": [
      "Al Jazeera",
+     "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-    "time": "2026-12-29T22:45:27+00:00",
-    "sources": [
-     "Al Jazeera",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "How allies and adversaries view the U.S. strikes on Cuba",
+    "title": "President Trump Defends U.S. Attack on Cuba",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTlJVlVJV3JhM3hHZVE0OWM5VEkxb0pkbkVKZ1luVmlnMXB3czU3NVZMM0Y3VllHTkFhb2tabU85dk9UUDVaVjg4YU1wLUlHQ01aZm5QVWxEa3lJd3paYXlJX2RnYjY0dWpGcjdiNWJQQmR3SFVDNTBCNU1zTTBkYi1R?oc=5",
-    "time": "2026-12-29T20:01:36+00:00",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzNhTDFTLWhEZ2FFeUx0bWEzMENONWpPaW10eHREblJsX3cyaEoyWU9lNEllUEQ5VnJhLWRSN2Fsc3l3T0NYYUI2Tkh2TFg2UmdGM1dHMk9pdjhVWkRlcmdYcVhmcE14dGRZc1RFMXB4bFZ5VW9wVHhGMUF6NW5CSFJPZEY2Sm1YSnVkZzFEUHp0TGRHN3gxVA?oc=5",
+    "time": "2026-12-29T20:40:00+00:00",
     "sources": [
-     "Al Jazeera",
+     "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Après les frappes américaines, Cuba tourne au ralenti",
+    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T07:28:32+00:00",
+    "sources": [
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux pays",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-29T18:15:07+00:00",
+    "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-29T22:12:42+00:00",
     "sources": [
      "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+    "title": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]",
+    "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-[lestitres]",
     "time": "2026-12-29T21:39:08+00:00",
     "sources": [
      "franceinfo"
@@ -217,11 +218,11 @@
     "breaking": false
    },
    {
-    "title": "Raid russi nella notte su Kiev, un morto e quattro feriti",
+    "title": "Nel 2026 la capitalizzazione di Piazza Affari cresce ancora a 1.181 miliardi",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_a4649a70-e309-434c-9a09-90e9e6d6ce2a.html",
-    "time": "2026-12-30T04:01:16+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/nel-2026-la-capitalizzazione-di-piazza-affari-cresce-ancora-a-1.181-miliardi_a2c24850-41ca-43d2-a305-14593c262afa.html",
+    "time": "2026-12-30T12:10:55+00:00",
     "sources": [
      "ANSA"
     ],
@@ -233,14 +234,51 @@
   "since": "2026-12-29T22:00+04:00",
   "items": [
    {
-    "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-    "source": "Al Jazeera",
+    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+    "source": "BBC News",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T20:42:46+00:00",
     "sources": [
      "Al Jazeera",
+     "BBC News",
      "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "President Trump Defends U.S. Attack on Cuba",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzNhTDFTLWhEZ2FFeUx0bWEzMENONWpPaW10eHREblJsX3cyaEoyWU9lNEllUEQ5VnJhLWRSN2Fsc3l3T0NYYUI2Tkh2TFg2UmdGM1dHMk9pdjhVWkRlcmdYcVhmcE14dGRZc1RFMXB4bFZ5VW9wVHhGMUF6NW5CSFJPZEY2Sm1YSnVkZzFEUHp0TGRHN3gxVA?oc=5",
+    "time": "2026-12-29T20:40:00+00:00",
+    "sources": [
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T07:28:32+00:00",
+    "sources": [
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+    "time": "2026-12-30T02:07:07+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News"
     ],
     "breaking": false
    },
@@ -257,49 +295,13 @@
     "breaking": false
    },
    {
-    "title": "How allies and adversaries view the U.S. strikes on Cuba",
+    "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
     "source": "CNN",
     "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTlJVlVJV3JhM3hHZVE0OWM5VEkxb0pkbkVKZ1luVmlnMXB3czU3NVZMM0Y3VllHTkFhb2tabU85dk9UUDVaVjg4YU1wLUlHQ01aZm5QVWxEa3lJd3paYXlJX2RnYjY0dWpGcjdiNWJQQmR3SFVDNTBCNU1zTTBkYi1R?oc=5",
-    "time": "2026-12-29T20:01:36+00:00",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEswMEswd0pTb2t2VTJCbVdSRlRpbDlKdUVpdXpERmRHUkg1NnBHbU5Ma1ZSMGxKRGdvSllRSFRvVFNDS3BBM21aT05mTFdhWkIwN2EzRl9EQVB0NjNqdEJ0dW9yZGstZXdob0JxYm9DNEdXbkFLZ0J0NlhTLXdvdWs3SjJtSXc?oc=5",
+    "time": "2026-12-30T01:55:42+00:00",
     "sources": [
-     "Al Jazeera",
      "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Amb. Waltz: Trump Struck Cuba After Seeing New Evidence on Weapons",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQUxaM2ZfdW5CLUF6NUdTVGMxUTVLSWxwSVlWMzlRazEweTJKR0FvTXZMWExKRnB4NDRoQWpTSm5wOVl0QVpRcFpYbHNLRHIyN0Y2UGkyVXFsdDMyR05seUlWdzJmdWF4MWNEZ3RaQlJwVjhpaDFoWFJzX1dyWE4zcXpzNjJvRndldVpiRG54Zmh0WEd0WUdIYXhqZGhhai1UNVRnRUhfQ1ZJZFZpRURz?oc=5",
-    "time": "2026-12-29T19:26:38+00:00",
-    "sources": [
-     "BBC News",
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T18:52:52+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T18:33:55+00:00",
-    "sources": [
-     "BBC News"
     ],
     "breaking": false
    }
@@ -308,11 +310,662 @@
  "breakingLog": [],
  "history": [
   {
+   "title": "President Trump Defends U.S. Attack on Cuba",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T12:19:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzNhTDFTLWhEZ2FFeUx0bWEzMENONWpPaW10eHREblJsX3cyaEoyWU9lNEllUEQ5VnJhLWRSN2Fsc3l3T0NYYUI2Tkh2TFg2UmdGM1dHMk9pdjhVWkRlcmdYcVhmcE14dGRZc1RFMXB4bFZ5VW9wVHhGMUF6NW5CSFJPZEY2Sm1YSnVkZzFEUHp0TGRHN3gxVA?oc=5"
+  },
+  {
+   "title": "Nel 2026 la capitalizzazione di Piazza Affari cresce ancora a 1.181 miliardi",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T12:10:55+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/nel-2026-la-capitalizzazione-di-piazza-affari-cresce-ancora-a-1.181-miliardi_a2c24850-41ca-43d2-a305-14593c262afa.html"
+  },
+  {
+   "title": "La Pennicanza eccezionalmente su Rai1 il 10 gennaio, in seconda serata",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T12:10:39+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/la-pennicanza-eccezionalmente-su-rai1-il-10-gennaio-in-seconda-serata_1df87f6c-2454-476e-98df-ff8d791715a4.html"
+  },
+  {
+   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T12:01:59+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Giant hailstones pelt Argentina during severe storm",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T11:59:18+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss"
+  },
+  {
+   "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T11:56:25+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"C'est une vraie avancée\" : la loi contre la déforestation importée dans l'UE est saluée par les ONG, même si elle reste \"incomplète\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T11:51:35+00:00",
+   "link": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T11:51:06+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss"
+  },
+  {
+   "title": "Corsican crime figure shot dead in French Riviera",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T11:50:23+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"Ils ont pris du retard, on essaie de le pallier\" : la FCPE d'Ivry-sur-Seine organise des séances de soutien scolaire à destination des lycéens",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T11:46:46+00:00",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-ils-ont-pris-du-retard-on-essaie-de-le-pallier-face-aux-blocages-dans-les-lycees-des-professeurs-proposent-des-cours-de-soutien-scolaire-sur-la-base-du-volontariat_8349521.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Les sites de l'Assemblée nationale et des élections législatives piratés",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T11:43:48+00:00",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "What reasons are US leaders giving for Cuba strikes?",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T11:43:44+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Cremlino, 'provocatoria la dichiarazione francese su abbattimento missili russi'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T11:42:04+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/cremlino-provocatoria-la-dichiarazione-francese-su-abbattimento-missili-russi_972783e8-115b-4e94-99d9-e2820a0fceb1.html"
+  },
+  {
+   "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T11:39:47+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_b4e88a09-a3c5-40ed-a435-6b66d9a859b2.html"
+  },
+  {
    "title": "CNN International",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-30T04:40:14+00:00",
+   "time": "2026-12-30T11:35:51+00:00",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JNWtQT1J2cVRvUGtpd0RzdXk3VjFvQ1FJeUMzckxSMlN3RkpvWlVwMV9NTEh6VEs3bkh3dHl1WXRzdHNSV2Z0S2JXT1VQdV9Yb3J6TlNnUi1yWHVJRk1fcHJwZkdQdw?oc=5"
+  },
+  {
+   "title": "Resident investigated after eight killed in German building collapse",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T11:30:30+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T11:29:11+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T11:28:25+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss"
+  },
+  {
+   "title": "Ag.Entrate, nel 2026 record rimborsi fiscali, erogati 27 miliardi",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T11:23:55+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/ag.entrate-nel-2026-record-rimborsi-fiscali-erogati-27-miliardi_f9869b3f-6c69-428e-9e8a-b49ce69f1cda.html"
+  },
+  {
+   "title": "Une rentrée littéraire d'hiver à l'offre éclectique, entre best-sellers et expérimentations avec l'IA",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T11:12:02+00:00",
+   "link": "https://www.franceinfo.fr/culture/livres/une-rentree-litteraire-d-hiver-a-l-offre-eclectique-entre-best-sellers-et-experimentations-avec-l-ia_8349659.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Kering sotto pressione in Borsa, perde il 4% e scende ai minimi da luglio 2016",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T11:11:36+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/kering-sotto-pressione-in-borsa-perde-il-4-e-scende-ai-minimi-da-luglio-2016_85cc5d8d-a5f6-4790-abae-5926de39967c.html"
+  },
+  {
+   "title": "Une jeune femme meurt écrasée par une porte de parking à Nantes, les pompiers impuissants",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T11:08:47+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/une-jeune-femme-meurt-ecrasee-par-une-porte-de-parking-a-nantes-les-pompiers-impuissants_8349758.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Qui était Joseph Menconi, visage du grand banditisme corse assassiné à Cannes ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T11:03:46+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/qui-etait-joseph-menconi-visage-du-grand-banditisme-corse-assassine-a-cannes_8349569.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Governatore, salgono a 10 morti nel raid ucraino sulla regione russa Kursk",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T11:03:16+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/governatore-salgono-a-10-morti-nel-raid-ucraino-sulla-regione-russa-kursk_1f3a411a-b175-4122-a946-a82e4e3370f0.html"
+  },
+  {
+   "title": "Cubans react to ongoing tension between US and Cuba",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T11:02:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDYyZE5UWEdrWll2TnJqZS1UQ0Rfd3QtS3ZpZnRiNlBXMlY0VHptb3JtSHFnVFRxOWdZNG1jVFItSElEVjRwd1BLNVFkRVhobHM5UVdsaWJHSHhfbjJqVW1faXVhOTFobWY2Um5QQ2FxOURSc1hvNWo1NHEwZFVFZnNlV0Y?oc=5"
+  },
+  {
+   "title": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T10:56:01+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T10:53:25+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss"
+  },
+  {
+   "title": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d'année",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T10:51:22+00:00",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T10:49:17+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss"
+  },
+  {
+   "title": "\"Les humains sont tellement stupides\" : le directeur de l'intelligence artificielle de Meta s'excuse après avoir qualifié les humains d'\"attardés\"",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T10:47:36+00:00",
+   "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/les-humains-sont-tellement-stupides-le-directeur-de-l-intelligence-artificielle-de-meta-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_8349773.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T10:47:35+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Tassa di soggiorno vale 1,32 miliardi nel 2026, oltre 7 milioni e mezzo a Capodanno",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T10:45:31+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/tassa-di-soggiorno-vale-132-miliardi-nel-2026-oltre-7-milioni-e-mezzo_4798150d-be7a-4f09-b6e5-acc367d139fb.html"
+  },
+  {
+   "title": "Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T10:29:47+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_fd594a82-2238-4623-8926-36f907619c78.html"
+  },
+  {
+   "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T10:28:38+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "US defends strikes at UN, says Cuba are ‘Houthis of the Caribbean’",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T10:26:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcUtvdW5hU0pxc0lybThLX2t5QnhTYnBsc0Nab1dIbFNSQXZmYm5VNmQxM0RLRTRYWWFUXzhYR3gxTkkwXzZtMFhjeXY4SmZhdnRZd0MwVHRWT3A1OFFKUm1abFZEZ2lFdXpHQ29IcE5aLXdDM2pESVRSQXY4SnpBVEptelFSTWJhdG44?oc=5"
+  },
+  {
+   "title": "\"La génération kangourou\" : en Corée du Sud, les jeunes adultes retournent vivre chez leurs parents à cause du coût de la vie",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T10:20:23+00:00",
+   "link": "https://www.franceinfo.fr/monde/coree-du-sud/la-generation-kangourou-en-coree-du-sud-les-jeunes-adultes-retournent-vivre-chez-leurs-parents-a-cause-du-cout-de-la-vie_8347406.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux pays",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T10:18:33+00:00",
+   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why has JD Vance not said anything about the Cuba strikes?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T10:17:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0UtZklNYXFmS3RmZ3lXc0wyNHhiMG9Ub1NmaE5uWEhYWmlHcU9hLTkxOUkyd0ljcnV0VHVieFBVT191UThKZGVkTFJ2VXV4LUZiUms2VHVoNVJUcXRNeDlnSUlqWHAwLVpXd3hRS0ZLeFpBay1WUlhjS2U2ZEM1V2pmcU9ad211YzlsME1NOEhGX2o1YlAyY1VtNkFyeDVrc29CMElrMUFBV0Va?oc=5"
+  },
+  {
+   "title": "Amsterdam protesters condemn US military strikes on Cuba",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T10:15:46+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss"
+  },
+  {
+   "title": "Melting glaciers are revealing long lost secrets, from mysterious bodies to millennia-old spears",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T10:00:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzZuVFNNU1JrNmpxMGNiUXRucFhsRy0wODd2LXhkZmZhRkhMNXFtbWpnMUd0b2JvMDN5UHlIVGVRc29WcEpNcHVTeS1WYzkzU3gxcTg2b3U2b29HU19zbXVFM1Y0NXhWcXNwcy1NRHdsem1ZbWprQmVLWXdSMzV5REdXTWhDMVoyOVFYc1I3bU5DMjJa?oc=5"
+  },
+  {
+   "title": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T09:56:00+00:00",
+   "link": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Adoption rights campaigner Philomena Lee dies",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T09:54:11+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T09:50:07+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Des vents à 115 km/h attendus pour le Nouvel An sur le littoral de Vendée et de Loire-Atlantique en raison de la tempête Eric",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T09:41:12+00:00",
+   "link": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/ile-d-yeu/tempete-eric-des-vents-a-115-km-h-annonces-pour-le-nouvel-an-sur-le-littoral-de-vendee-et-loire-atlantique-3472925.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Un lot de saumon fumé vendu par Intermarché rappelé pour risque de listériose",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T09:23:56+00:00",
+   "link": "https://www.franceinfo.fr/sante/alimentation/un-lot-de-saumon-fume-vendu-par-intermarche-rappele-pour-risque-de-listeriose_8349578.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Grocery store shelves emptied as California braces for storms",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T09:23:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTC1aZFZNT1RQTXVDQmRDa3llY3FZajFRd1U1MlVxRXlNSE9aSjRKak10UlNoZGd5WkFNYjczaWJaZTFzWkdzZ3RVeEppSl9LTWE4MTFIUnBIUmFIazJ1WTJvQkg1NmR6d3NTQ1dxRFJOQ043RkdmSEphQmxuSzJEZ0JoZ0EwZUhRcXdNOHJIVFo4Wm1pSGhlSmROdnE0N3EzcVhWakExMTNuLXRSZ25sT3Vhcw?oc=5"
+  },
+  {
+   "title": "Stellantis cede a Samsung Sdi la sua quota nella fabbrica Usa di batterie",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-30T09:20:11+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/stellantis-cede-a-samsung-sdi-la-sua-quota-nella-fabbrica-usa-di-batterie_b376c30d-1669-45e6-9c58-0aafd6dbd7df.html"
+  },
+  {
+   "title": "Le site de télépaiement des contraventions de nouveau accessible, quelques jours après une suspicion de cyberattaque",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T09:18:05+00:00",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-telepaiement-des-contraventions-de-nouveau-accessible-quelques-jours-apres-une-suspicion-de-cyberattaque_8349647.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T09:16:55+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss"
+  },
+  {
+   "title": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T09:10:58+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T09:10:03+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
+  },
+  {
+   "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T09:00:49+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss"
+  },
+  {
+   "title": "New dementia study shows women’s resilience to brain aging could be delaying diagnosis",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T09:00:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5"
+  },
+  {
+   "title": "Change is coming to Washington – and it’s not just the politics",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T09:00:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWV0tiUmdvZ2dCbHUyTTZkdlJ4WU5VM3dGazJZVU1MUDhZWmV5M2VUdjdLMy1TODVRT1VQakhyS2NJRlpVbUIzMVBEdmM5eTVHV0NSNjQxN01va2pOdm9VSFZGbWZORkVmZlRkeWZXOW5PNG1IYU9QS0Zn?oc=5"
+  },
+  {
+   "title": "From Saddam to Khamenei, the US has learned little about regime change",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T09:00:00+00:00",
+   "link": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss"
+  },
+  {
+   "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T08:56:02+00:00",
+   "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss"
+  },
+  {
+   "title": "Two US fighter jets collide on airport runway",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T08:43:10+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss"
+  },
+  {
+   "title": "\"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité à propos des cadeaux de Noël",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T08:33:02+00:00",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T08:25:19+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "\"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T08:17:04+00:00",
+   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "In 2026, everyone could block and no one could build",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T08:09:45+00:00",
+   "link": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss"
+  },
+  {
+   "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T08:07:37+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss"
+  },
+  {
+   "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T08:06:36+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
+  },
+  {
+   "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T07:59:42+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Israel considers 427 new settlement homes in occupied West Bank",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T07:59:31+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss"
+  },
+  {
+   "title": "US mother arrested for leaving baby alone in car while shopping",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T07:40:23+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss"
+  },
+  {
+   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T07:34:28+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T07:29:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEswMEswd0pTb2t2VTJCbVdSRlRpbDlKdUVpdXpERmRHUkg1NnBHbU5Ma1ZSMGxKRGdvSllRSFRvVFNDS3BBM21aT05mTFdhWkIwN2EzRl9EQVB0NjNqdEJ0dW9yZGstZXdob0JxYm9DNEdXbkFLZ0J0NlhTLXdvdWs3SjJtSXc?oc=5"
+  },
+  {
+   "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T07:29:05+00:00",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss"
+  },
+  {
+   "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T07:28:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDY1YmxZTFBSSnZaZ01USmZoal9iOG4yRGNndW5SVERXUk1lNnFMdGFKanFvV1JsejFMTE8tVHZURnlveTgzOGNSMmdmOEpoeGZ3YlpfTWhSa3dsLWtXVi0zV0lzQ1htN3BlbEswOWdlR3M5aU9zblBBa2h3MVZDQ0RZLU5lU0JKWnpVSGg5RWgzM3RoWGhlTEJabmo3UGM?oc=5"
+  },
+  {
+   "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T07:24:08+00:00",
+   "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss"
+  },
+  {
+   "title": "Peru deploys helicopters to rescue people amid record El Nino rains",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T07:20:31+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss"
+  },
+  {
+   "title": "Vikings lead traditional torchlight procession in Scotland",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-30T07:19:56+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss"
+  },
+  {
+   "title": "\"On sent qu'il n’y a plus d'espoir\" : le frère de Christophe Gleizes témoigne et lance un appel à l\"aide au PSG",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T07:15:41+00:00",
+   "link": "https://www.franceinfo.fr/culture/livres/emprisonnement-du-journaliste-christophe-gleizes-en-algerie/il-va-bien-mais-on-sent-qu-il-n-y-a-plus-d-espoir-se-desole-le-frere-de-christophe-gleizes-detenu-en-algerie_8349554.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T07:09:20+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Seoul’s trees are bundling up for winter … literally",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T07:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzhOMDJ2ZDRoaEM4SGN2b1VTSnlmOTVmMjd1Rks0dUhYU084bFhfVHRKR3JWOFZCX3VKdlZ3NmVxb0V5SXA0XzM0RlI0SmdMT1JWMEZQa0pPZWJ1azBkR3JETU52ZTFDaFVyMzVHNklvT1R2ZHlYenpIdnhfTFpqdFBwdW1wWnVHaEEzR1JvSXp5ZHl2YnFKanQzcW1oRkw1U0syMnhR?oc=5"
+  },
+  {
+   "title": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T07:04:15+00:00",
+   "link": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Près de 190 millions d’entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T07:02:08+00:00",
+   "link": "https://www.franceinfo.fr/culture/cinema/cinema-pres-de-190-millions-d-entrees-vendues-en-2026-en-france-meilleure-annee-depuis-2019_8349533.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"C'était inévitable\" : pourquoi des policiers redoutaient la cavale de Mouez Kattoursi après sa remise en liberté surveillée",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T07:01:30+00:00",
+   "link": "https://www.franceinfo.fr/societe/drogue/c-etait-inevitable-pourquoi-ces-policiers-redoutaient-la-cavale-du-narcotrafiquant-mouez-kattoursi_8349506.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T07:00:35+00:00",
+   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/nouveaux-soupcons-de-paris-frauduleux-sur-polymarket-apres-les-frappes-americaines-sur-cuba_8349518.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Best places to visit around the world in 2027",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T07:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yMC1nTFNVNUFrVjdaRmRoSDhrM0NRZno2SlFkUU9xUkxvcXp3S1R0clNfSmlPRm05V01EWVQ2X1JfOVZ2WUdTemJtUnBGMm1SYTVudlExWVYtdUdPNko0WVM1Uk5RLTg?oc=5"
+  },
+  {
+   "title": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T06:54:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5"
+  },
+  {
+   "title": "\"On ne sait pas ce qui sera versé\" : un an après l'incendie de Crans-Montana, le casse-tête de l'indemnisation des victimes",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T06:21:54+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-se-sait-pas-ce-qui-sera-verse-un-an-apres-l-incendie-de-crans-montana-le-casse-tete-de-l-indemnisation-des-victimes_8335173.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T06:10:02+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'The space mission that's kept me awake at night'",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T06:05:25+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T05:42:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5"
+  },
+  {
+   "title": "Passenger sustains burn injury after electronic charging device catches fire on United flight, forcing it to abort takeoff",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T05:29:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4UGk4QUJFb1BidUFiSXltOTlFY2p0emNkN1A4LTJjZjZMdVk0WklYbFBlaUo0UUxYMUM1Yk1XcEhTZkJlSjhYN1oyNHFYRnFCRGcxbnlqSk9GbWs2LVcyUVNSNXdTeXNFVmNub1Y2Z0VNYW1td2EwZXNn?oc=5"
+  },
+  {
+   "title": "Has London finally sorted its phone-snatching problem?",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T05:29:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHNacVJpMzBsNWwwNFc1amZJR0hvcHBaTlhoa3VJT3diX0c1TmNCaVJabE9HNDFEQk5La3NGZC1uQV9rU05KaTNXMzhCNVZTc2dTZFM2YzliUWNWZzBVUk9kNzRrMVZPUzZtMDd4Q2libVp2cHg3Q2ktVmtfZjFFdkNnaXBxQ2ZGWmFuRWRhQ0Q?oc=5"
+  },
+  {
+   "title": "Trump’s shifting rhetoric on Taiwan rattles Taipei",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T05:23:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHNxUUlNRXZOYUdtakJpak5MR0dYYWxObnBMYnB6NE1iRU5IODEtVzF5SkxFNjdzZEZieFFRN1B4NmpJaGZZMkpUM3MtSy14M1FiWE56ZnppTk5UMlY1ZXR1UFRSeG0tRTJnVVo2X1RuT0R4bk5VRFduQ1E4ZDhfSjlOVWtURmJoY21wVW50YTZjZEZGUWVEdQ?oc=5"
+  },
+  {
+   "title": "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T05:17:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmFxUTZ3bVQ3Rzdsa1l3LU1uZDdjanJQZGx2a0Z2MGh3TXNaTW1OZHVXeEltX0VaYTR0MXlXMVJ2TXhIZGJ3WmotZHotRUZualVOQzJSbDZJaTB3NmtsSGZGTnM3NV84WUNVcXRQdVd4RDdvc1JUbXhacnBhc09oZlF5Wm1lTVdGNEdnZmNDbw?oc=5"
+  },
+  {
+   "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T05:02:01+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Questions Congress should ask about the Cuba strike",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T05:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWt4ZFgwUzFMRmh3cGpTNW42RnRpNThzRjlBbUdVWURXNzBfNXNfR2FaTjFOY2FhaHk4UFJ6RkhRRzh0RE5kd1RoeWszcndONEYxVzlmd2dXNlJhTlIwRFVhaG1KdWRTbEJyUThodnZnajlRZVNtTl9xVkRNRUxDT085cw?oc=5"
+  },
+  {
+   "title": "Thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite… Ce qui change en janvier",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T04:59:03+00:00",
+   "link": "https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Cuba n'occupe plus la place qu'elle occupait autrefois\" : quels sont les liens entre la Russie, la Chine et l'île visée par des frappes américaines ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-30T04:58:11+00:00",
+   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-n-occupe-plus-la-place-qu-elle-occupait-autrefois-quels-sont-les-liens-entre-la-russie-la-chine-et-l-ile-visee-par-des-frappes-americaines_8348630.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "CNN NewsNight with Abby Phillip",
@@ -343,18 +996,18 @@
    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_a4649a70-e309-434c-9a09-90e9e6d6ce2a.html"
   },
   {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T03:43:45+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Americans stranded in Cuba describe moment they learned about strike",
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-30T03:32:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUkllRk9EdWg1cGNjQnJRZHYtaFVkNzlmaVVQM0VTZnJxNTQ5Yk1wak5PQUVvbXprOExYb0NOTlFxMl9peUV4WW8yWnlIZWU4MUJaZDJrZjdXYnpUR2dqbDdLMS1qN1NtdmpjUTBsa0NxNnl6Q1lFcGtsWHgzSXozcmF0dGdfZw?oc=5"
+  },
+  {
+   "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T03:31:51+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
@@ -371,11 +1024,25 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEpkSi1sMWszTWhkMUpfeTlneUNTYUVucXUwWHN4RThsU1VXSnBvSXZXTDcteTBLV2l2TVY2Q1JWVnphNzdxbG0tNmptZUZjZ2FYeGwyWFhCRV82bU9hM2FhX3JnZHg4TV9BWlRDUzVNZGY3Z1J0SzV3S0x5eDdvc3Fjb0JhQXVWQ2ZUb0EyQzItMVR1T1RKc09YZTBTdk02TlE?oc=5"
   },
   {
+   "title": "Rubio suggests democracy is the endgame goal in Cuba",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T03:06:17+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjVYeWtVamtzOXRYMVk1aUhDSi1WT25WYzdxVDdtckJnRFpjWHlIQWNNUS04Qk9OVGJvSnVYaFVOaURST2poUmRTWHJjeUFJLXZ0b0h6RW1nLWxKSkVGMTZ0MTNUc1dXVXNtVWFhV0lfc1BfN2ZXbVF3ckxheTJsWjZNZTIwRUkxT2hBTG9jM3ZQb3puc2JldkJadUF6WjVFZmRneVZPazY?oc=5"
+  },
+  {
    "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
    "source": "Al Jazeera",
    "lang": "en",
    "time": "2026-12-30T02:59:33+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+  },
+  {
+   "title": "CNN Stream",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T02:31:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkN3h0Z1MxODJ6UDJzN3pkMm9keDlZRV9DdG4tbk9BUTB5RjZhcC12Vi0yZTUyMy1tUUYzSURkd1NKNG5xaEpFVVJ4dWd6Wl9od0NtT08wNnZxa1l4N25URW14Z3JOelNhcEJDaUFzaw?oc=5"
   },
   {
    "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
@@ -392,13 +1059,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Rubio suggests democracy is the endgame goal in Cuba",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T02:28:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFdzM3VFd1ZIcDVFNWhTUkk5NU1NaFZ2Yy1TSkRwZnJiUmRPMmZwR1RaZXUzTDVmY3BqZi12WUFHUnNodUxrTXNDNnlWY0l5eHlkNGNudjZkckMwMGx2RDF6YXY1anFKSWVsbGtOV1VLcnQ0X2xldmJ0ZFFtUTJyWUhTeEtJS1J0ak9sbUMxcnV4dzR6WTd2bjlSVkFvbHlGcHpWc1JVeWJVZ0M2TUZv?oc=5"
-  },
-  {
    "title": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
    "source": "ANSA",
    "lang": "it",
@@ -409,8 +1069,8 @@
    "title": "Panamanian president corrects Trump’s comment on Panama Canal",
    "source": "CNN",
    "lang": "en",
-   "time": "2026-12-30T02:20:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVROSnZsOGs3MmNNWFlXR2FCM21fMlQtdDBfa3pKcjAzMjE0WDh5dTc5WGMtV0Y4QXltUmVFQUNxOUQ3ZTlYd3c1QldIQ1VHbmV1VHMyX0JXOUppT0lTUllNX09USnBXR2JUR2xmanJ3bmgtS1E4X0ZKcF8tN1dQU0QxUm1JY1l2eU1jMWxGMDRjbWxzWWt5eFJvTU9QY2VsYS1uaVlDcXphZw?oc=5"
+   "time": "2026-12-30T02:24:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXU5bkVDeDFrOXNQa1p6N2cwZUk2SUlCejJ2Sm1sU1MzWDBvaUw0VFZreWp0SXR4Y1FNekhtWFlKWXNneWZfNUNXVmRURTRsdHVHZ0Rhd1EwbXdJUGNPVFZyQkVPU1pHYlVDRXRKZFNXelg1Rnp1Tk9lSnhzMl9GUWw1Uk9ZNlBOa1VZS2ZOdHk1dmxrX01iX2JEWC1mOWU1UThxQjczTTRGdGNkcWNJ?oc=5"
   },
   {
    "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
@@ -441,6 +1101,13 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMTVZdE12YlItMi05cUlaVmNBOVRPd3FtRHBhRXNVaFZhZlFLdm10OWNIcXhuaFBISkQ5M3hJa29KNzRQMFRoZlE4YUdCSWhhaEp3Zk5reTZTaWdyQnFzREdiSDNGUGFLR21HYzRGQkpCV1JuWDBHV1gxR0RFNTNRRGN1d1Y?oc=5"
   },
   {
+   "title": "Trump says he will ‘never apologize’ for using force to defend the US",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-30T01:55:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUtuTUU0VTNjSnRxbEplS0dXemg4NWNuV3VGRW1ZU3R2NTk3ZUo0Vldvb3dFcGZNQUszV3hIRUFTd29OXzNRaXRGRVNxT3NSWjM0MzJYS2d5d2pzQ3NhcVp6VjNKREkyV1U3dTliT3diRVhPQ0U2cHpJZWItelVXd3B4d1pLdElYRmswRg?oc=5"
+  },
+  {
    "title": "Sen. Kelly on U.S. strikes on Cuba: ‘People are gonna have to answer questions under oath’",
    "source": "CNN",
    "lang": "en",
@@ -448,11 +1115,25 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BZkxFWFdPNWhZMlRqd2RySVZrTWZ1b3pVMG5Db3Q5T3BrUzlTN0wtVEF2eE1zTzk2TXR1eWR6R19FNDlyVW1XdG1QZEItYVZweENSc1pOcWUxMTRKUlBuUlF2VlM1MXVaeFpoSjVEUU1pNXg4MUtldU9jYw?oc=5"
   },
   {
+   "title": "India's biggest corporate feuds that went public in 2026",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T01:40:10+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Democrats Vow to Reign in Trump’s War Powers After Cuba Strikes",
    "source": "CNN",
    "lang": "en",
    "time": "2026-12-30T01:38:29+00:00",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZIOXJ2ZXl6bGEyOVhtT3l6SFVIS0lfcHEyRWF2Y2JoMTBQVlBlSmdlekhLV1V0VzZkRVVndzVUX2dNb09qdFJJSDJCeWxaek9ocFUzUjJhNUd3N2xYU0FGRTEzbnpaVlkzSTQyeHJGclVwOENENUtpV3Ytc1lqZHhmeUtjVzA0Yk1iZTVXSG5pajFORFdmM1dCSGhkVjNpZkdFVVZKX3lOQVhmaGRN?oc=5"
+  },
+  {
+   "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-30T01:33:11+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Cuba backlash puts distance between US and European allies",
@@ -553,6 +1234,20 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
   },
   {
+   "title": "Latest Videos",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-29T23:51:30+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclRqYlI2dEZkRi1NZWNQMU8zT1FTNnRHcDg2NUk4UUVPa2hOcm9tX0M5TFk1Znk4Um1qdkdhV3N0bERlV2M3SzRVTnp5NWZFRzlmdzhyZnFOWkVHLVp0ejgwbXUtZ0xUeDZwMnpOVTZzek11Y2ZzTU5PSmZxSVhQc29BNHd1VkN1QnNv?oc=5"
+  },
+  {
+   "title": "Videos",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-29T23:51:30+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXJZcTA4OGlnUTNVZ0tKWERFUmtzUjM1aEZGS19mUUMwN3YtLXE4azY0QTYyRWw0ZzJHdktHU0czSVZ4WDZ2TFQ4Q24xVDBuNndmWVJvcHZ6ajJ1THRadUtSRTFHNDdzWVFzUUsxNlNMRE1zcVhsNVVqRmthNWg1U2RzQnVGb3o0eGwwU0JB?oc=5"
+  },
+  {
    "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
    "source": "BBC News",
    "lang": "en",
@@ -602,13 +1297,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUtFcGNScUdOUjV1a2JUWHZ5SFU3eENlX2VJMzRUc1J5Zzl0azF2YkF6Z25xZTVmalhUTEgzbFFqcTdtdWZ1d3JidDdGdWJWbjFUcElSZ0lhUXlyTGZ5RW40T1Zmc21IWm5aMm1BaHEtNHNJYkhVTkZ4MVRGXzVieFZLV3dnU0ZFM2NhTlRNNGRuMVpjV29CM2cwQkZJWXZYMy10U2JXTFY?oc=5"
   },
   {
-   "title": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T22:55:45+00:00",
-   "link": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]"
-  },
-  {
    "title": "As Rubio takes a starring role on Cuba strikes, Vance is conspicuously absent",
    "source": "CNN",
    "lang": "en",
@@ -628,13 +1316,6 @@
    "lang": "en",
    "time": "2026-12-29T22:26:11+00:00",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5"
-  },
-  {
-   "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T22:19:04+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion",
@@ -763,6 +1444,13 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss"
   },
   {
+   "title": "symbol__ Stock Quote Price and Forecast",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-29T21:16:17+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UcGxSb0JyMi1GNk9yYkNod1JraGtNME9SSlJ3M2IwQk5nREhnWlg4ZFFLeDFfWGZqcnRtVm1nTGh3NVBUYkpXSUFFTVRDOUk?oc=5"
+  },
+  {
    "title": "Après la cyberattaque du cadastre, 35 millions de propriétaires potentiellement piratés, selon un site spécialisé",
    "source": "franceinfo",
    "lang": "fr",
@@ -789,6 +1477,13 @@
    "lang": "en",
    "time": "2026-12-29T21:06:31+00:00",
    "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss"
+  },
+  {
+   "title": "CNN.com - Transcripts",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2026-12-29T21:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GaFZTOURuTGxiMDlHek9SdHJRZDItOF9OcEszMjhuWVpKUHEzU2xEUkVJUU9rMDRYeTFOZkNvSmhNZkw1eVRYVDZJS3ZiOVBJMjhFbHU5UHRDU19mX1dCX3lkTGZTcFF0RHUxNmhBWFo?oc=5"
   },
   {
    "title": "Le navigateur Kevin Escoffier, condamné pour agressions sexuelles, renonce à faire appel",
@@ -831,664 +1526,6 @@
    "lang": "fr",
    "time": "2026-12-29T20:23:30+00:00",
    "link": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T20:01:36+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss"
-  },
-  {
-   "title": "MSF suspends South Sudan clinics after staff attacks",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T20:01:23+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss"
-  },
-  {
-   "title": "Frappes américaines sur Cuba : à l'ONU, les Etats-Unis exhortés à s'abstenir de toute nouvelle attaque",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T19:55:30+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-a-l-onu-les-etats-unis-sont-exhortes-a-s-abstenir-de-toute-nouvelle-attaque_8348966.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Federal agent still sought 2 weeks after being charged in Alex Pretti’s killing",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T19:50:37+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11SjBwbnY5eVN0WkQxYmswcWxvVXI3NEVDdGhtaXNKNDlwV1Y2WjdCU1BodUl5d1FyVnprMEJrdEg1RUNTaHZkalQxTV9TYlJjWWRYYVRpSmhSVlRJNU9FekhOdE5sNVozX05FbQ?oc=5"
-  },
-  {
-   "title": "Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T19:32:21+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_8348990.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Cuban forces in state of ‘full combat readiness,’ UN envoy says",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T19:27:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWE8yMG16blNENURjdWtLOGtKUzlfQTBUMmJWNlRiSHlwWE1DUEFvSDczRWZGMHpjZ3B0THRIZTExNkozQ0ZnRFdaM0hiTExBakZjcTNmV04tWU03NEFUWjVFeHZ4Zm1JRllJcURvLTZJeHV6b05VZGhYcmVVaXRUcXBsU0F3bmVxbGRwRU9WRDdidDF3SThmOURHUE5fdkF2Z01uLWEyaGtnQzUyMkVLUFhMajdOZw?oc=5"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-29T19:26:38+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Deux astronautes ont réussi une réparation à l'extérieur de l'ISS après cinq heures d'intervention",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T19:25:00+00:00",
-   "link": "https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "UN Security Council members spar over US strike on Cuba, international law",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T19:15:05+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
-  },
-  {
-   "title": "Israel joining UNICEF board despite killing over 20,000 children",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T19:13:28+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss"
-  },
-  {
-   "title": "Their county signed an NDA. Then a giant data center rose next door",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T19:11:30+00:00",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3RpZjZPaGZDWUNaV0hTaUROcEc1MldvUlZQamNNLU1IZnVJVUxGa3J3RFZBNFJmT0hwaTFIeTVIcFFnbGtRRFpWVldvdnVrR2FRZUJmazNvNm9BeVdLZE5DSFNvRW5TNTFJeWI4Nzc0N3AyUk54NTdnS05hN05scmNDdEk1RkIyTmxfY3h0UmxudnJBTm1kT2pLUE5xNFZ5?oc=5"
-  },
-  {
-   "title": "After Airstrikes, Many Cubans Remain Defiant",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T19:06:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVBmWXRIZ3BzVEJGMGVCdHRBTWFIX0VrUjNDRmxrRDhfLVFvRlJuQWFaOGI2dDZmWGJ2ZlpvQjc4SlJfTXhHN0VZTzJWRkRqV1Q3cGptUkhwRWpBdXFNQV8yTmFHYW9SRXNnNU03Q0QxNjBRZG5IQkNGblQwWDNQZVFVZVotMTd6Z21ONWlnUTlTREU?oc=5"
-  },
-  {
-   "title": "From Taylor Swift’s wedding to saying goodbye to Stephen Colbert’s “Late Show”: The top entertainment stories of 2026",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T19:04:30+00:00",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01TTdkaHN5ZnZSMkdBQ2dtZjBxYjI2VWZEbU1iLUxvM05fdFlmOXdidm1WMTJ4SV84RTZNYmF6LVNDT2dfbGMweV8zQmw1ZFl6d2ZuU09JRkFGZHRNVklPbkFlb2ZYb21qUFMzdUVRWklMMFE?oc=5"
-  },
-  {
-   "title": "Ragazza morta in casa a Bologna, ipotesi omicidio",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T18:54:22+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_b5fdf8f9-68f7-4a4b-8c15-387f64e9d51c.html"
-  },
-  {
-   "title": "Joseph Menconi, figure du grand banditisme corse, a été abattu en pleine rue à Cannes",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T18:53:22+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/meurtres/joseph-menconi-figure-du-grand-banditisme-corse-a-ete-abattu-en-pleine-rue-a-cannes_8348930.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T18:52:52+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
-  },
-  {
-   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T18:51:11+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
-  },
-  {
-   "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T18:48:27+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss"
-  },
-  {
-   "title": "From the Microsoft outage to shocking corporate scandals: The top business stories of 2026",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T18:43:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONWdLQmRzRkl5dGRwSThYemR0dTZJc1dkSkZNQ0VkbWxiSGpyeDN4TDNPZlkxanBnSURjYmZpcnpCV0Z5TmhMdXpLcW1LVE9wY1dPUkNtZklMUVhVSHA1TU5FVU5Od1U2VTh5ag?oc=5"
-  },
-  {
-   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T18:43:30+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
-  },
-  {
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-29T18:33:55+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "La plateforme permettant l'information et le suivi des malades d'un Covid long voit enfin le jour",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T18:28:35+00:00",
-   "link": "https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Prefetto Roma 'omicidio molto grave, droga piaga per la città'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T18:23:47+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/prefetto-roma-omicidio-molto-grave-droga-piaga-per-la-citta_3420125e-7f88-488b-9b6d-a53a57bc1932.html"
-  },
-  {
-   "title": "He was cleared of rape hours before a crash killed him. The actual suspect, officials say, died with him",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T18:22:33+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb0ZkV2pXZGZKZVE5X3piUHR0TkROaUFlSXJGOEU3RWZrVWR0Z0NtNGdrVURwck1IX0FZUXQ5bjc4V2Y5QzZxWkxBa0dQdTM3X0VqcGFyUWhrbjFkVEpTYm5ZdG5JUHBpcDZHbWRvVXFMU2Y4cGNxWE5PZFZXSkVCQQ?oc=5"
-  },
-  {
-   "title": "He was cleared of rape hours before a crash killed him. The actual suspect, prosecutors say, died with him",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T18:22:33+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaVZxYWhaQWJaQllYaC1XM0tjRXo0MTJvNGdvTmlodTVnV01uREkzdHFheC1XTERuWU5UcGxaZTNrZDNXMk5hU3p0UUVkajJUYlM1YWNIT2M5T1lEc3NyaTdEamdlZ3Fqbm84dFhoNUZDYnlXSnQ5VDJkUE53ODhyclVRemJ1UQ?oc=5"
-  },
-  {
-   "title": "Après les frappes américaines sur La Havane, Cuba appelle l'ONU à \"empêcher toute nouvelle agression\" des Etats-Unis",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T18:15:07+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T18:01:22+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss"
-  },
-  {
-   "title": "UN Secretary-General condemns US strikes on Cuba",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T17:59:26+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9fMl9rcWRaNmloNTI4bzlnQXZfbTBRQTJFdHYwNmRFYmpUbThUU2RxWUZ6RldlTEh1RlcxdUJFemtOR3kyaU04ZXFYLXdUczdVa09YUklLWGtuYm9uQ2NmakhGNURrN0hGU3BnaHBxSkNvSS1MZFdDVUV6QzVYdXBqTXhOdWRHXzdDMTlNUXJzV0xxVE5uSTZ0Zm04OW4wRFlwc0VSREh1Rzg?oc=5"
-  },
-  {
-   "title": "Après la fermeture définitive du BHV, son président sera jugé en 2027 pour travail dissimulé",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T17:57:06+00:00",
-   "link": "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trump tests friendships everywhere in attempt to form new world order",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T17:54:06+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWJlcW1xYVg2U0l6cjZibElhdHB4endVc3NTeHI4dHBYYjhQcnVoRFRzUTBHckhVd2RGYWFOTG9IWElVSXpwaUhHazNTbGpXTXRaM2x4UE1XX3RyNVRKb3pfRnM4cDNEZldaQ0FMekpySlF6aXhaTDFsU3owQ3Y1RUZIM1hXUDRPNVNmQ2V3LWU4V0tsN1Rn?oc=5"
-  },
-  {
-   "title": "Trump invitó a sus aliados de América Latina a una cena en Florida. Solo algunos viajaron - CNN en Español",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T17:53:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkNuRnFzOTRLWVpRakVaa0tQRGdXNzRhaDRZekN2Mkg0STUyY2Q2cHVzRFdvZmJGTkJGRTZKaEU3MzV0b1VpYk03Zl9DVEJfQWJ5MXFLZGNTOVJ6U1R1UVNTZVhWVzZFdGVBRDBUckRUUXV3MDdfOFVMTENtQ1hjM0JWSjIxWnFId0RFa3JIdTlBUmx1bmRNUQ?oc=5"
-  },
-  {
-   "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-29T17:48:33+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T17:43:02+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
-  },
-  {
-   "title": "Il gas in calo (-4%) a 64 euro al Megawattora",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T17:35:24+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/il-gas-in-calo-4-a-64-euro-al-megawattora_b5a9fdb5-aeb7-4c84-8903-82be5b428ac0.html"
-  },
-  {
-   "title": "Barbados basics: Sun, sand and sugar - CNN",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T17:30:47+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX0hZRGk4NEk2cm9mbEhqRWxaaF82V2dRWVZqNFI0UU1rQjFhMll0YUxIa2dranlFekRlNWgzWTN6RDJrSzJSZzZyaHpNTWtCSmlTVWlMSUFUc0pabkFtVjR3YmhGOUc2QXVxbXJhb3VPeGxpOWRVWG82aElnYzdFUzZlVl9JclJjbE5z?oc=5"
-  },
-  {
-   "title": "Le décret qui modifie le cadre des conseils de discipline au lycée \"donne tout pouvoir\" aux représentants du ministère, dénonce un syndicat enseignant",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T17:29:47+00:00",
-   "link": "https://www.franceinfo.fr/societe/education/le-decret-qui-modifie-le-cadre-des-conseils-de-discipline-au-lycee-donne-tout-pouvoir-aux-representants-du-ministere-denonce-un-syndicat-enseignant_8348876.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Times Square tests confetti ahead of New Years Eve celebration",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T17:22:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcU5FVjduYVNhSE1wbUxtendTVkFhcVctM3dfRTBUTkhEVVl2VzhvMUhoWkR5enlnNmtZbVFmMGV3UVBUVU5jUjBzbWdkNGMtWXd4ZVZmUWRQeS0zVkN4QjBXUFhla0dZREc3ODBCaTVVX0lhd3lDZWYwTXpySVB4OUhSdjBobTNqWjg2WFFrMTBncDdPZEE?oc=5"
-  },
-  {
-   "title": "Times Square tests confetti ahead of New Year’s Eve celebration",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T17:22:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalVUbFI2WGNPZy1rWEpRTFdGV3QyLWkwV3loUVdlRnZ0Zmd2dzZZVFNLQUV4YVphanFoSkM2RkFlcGRUZFMzMi1LMWE2b2RhM0E4NjlxTm1UYU14V2Qxdk83bFdveGhod3lqMEttLWFYQlJLQ3hVSWY3c3FSX2luSmxMLTBhNGxmZ0NmWWZUd2s?oc=5"
-  },
-  {
-   "title": "Plus de 5 700 exilés sont morts en 2026 en tentant de rejoindre l'Espagne",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T17:18:27+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/migrants/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-l-espagne_8348633.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"Avis de tempête\" : Christian Clavier fait le pari de faire rire avec \"La Joconde\" et une crise diplomatique",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T17:14:10+00:00",
-   "link": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/avis-de-tempete-christian-clavier-fait-le-pari-de-faire-rire-avec-la-joconde-et-une-crise-diplomatique_8348519.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Mark Zuckerberg, Sam Altman, Elon Musk… Les grands patrons de l'IA auditionnés par le Congrès américain le 9 février",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T17:12:46+00:00",
-   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/mark-zuckerberg-sam-altman-elon-musk-les-grands-patrons-de-l-ia-auditionnes-par-le-congres-americain-le-9-fevrier_8348843.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Un réseau de prostitution démantelé entre la France, l'Espagne et la Colombie, 14 personnes interpellées",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T17:11:37+00:00",
-   "link": "https://www.franceinfo.fr/societe/prostitution/un-reseau-de-prostitution-demantele-entre-la-france-l-espagne-et-la-colombie-14-personnes-interpellees_8348849.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Lo spread tra Btp e Bund chiude in marginale crescita a 107 punti base",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T17:09:42+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/lo-spread-tra-btp-e-bund-chiude-in-marginale-crescita-a-107-punti-base_a57dca99-bf11-496a-b6f9-d6a2d2d48994.html"
-  },
-  {
-   "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T17:04:51+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss"
-  },
-  {
-   "title": "Max, le chiot de 6 mois offert au pape Léon XIV",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T17:00:01+00:00",
-   "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/max-le-chiot-de-6-mois-offert-au-pape-leon-xiv_8348750.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "CNN.com - Transcripts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T17:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1famI2RjdGZ2hBSW1WX3VpLTV6cGNNQWx6TWZpVFNpcUM1eTVVcXpuOGdZbzVyMTRLSjF6UjNuWEFoRDBJVVItVWJGbXpEY04xcTJGazh4YngyWTNmRVFGWTVjTGwzcy1rV3A4enRHVQ?oc=5"
-  },
-  {
-   "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T16:47:17+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss"
-  },
-  {
-   "title": "Russian attack on Ukraine kills three people",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T16:44:59+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
-  },
-  {
-   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-29T16:44:33+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Cristiano Ronaldo calls for world leaders to ‘stop the wars’",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T16:42:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2pxRklOZTZTOVY0WlFCcnQwWmZKdE1kT3o3UlVjcmZlamExVTR2amNYQktHZ21jSUE1OE95azhKR2hDRHdUQkpHU2g2VDE0cGFIYW4xbURsMWtwcXd4M1phQ3ZPdXQ3elpwMnFTbnFPWXk1ZnNSWG44YS1jclZXd3FxMXFBeDBKQXZPYnRna01zNDY1Y245djREM2NlYmp0UjRj?oc=5"
-  },
-  {
-   "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T16:39:01+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
-  },
-  {
-   "title": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T16:30:24+00:00",
-   "link": "https://www.franceinfo.fr/internet/bunker-reservoirs-d-eau-groupes-electrogenes-les-travaux-dans-la-villa-de-sam-altman-alimentent-les-fantasmes-sur-une-apocalypse-liee-a-l-ia_8348612.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T16:29:25+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_54eb5816-3e42-437e-b04b-b2cabacff53b.html"
-  },
-  {
-   "title": "En Espagne, le chef de la droite, Alberto Nuñez Feijoo, chargé de former un gouvernement",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T16:28:21+00:00",
-   "link": "https://www.franceinfo.fr/monde/espagne/en-espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_8348765.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Les douanes saisissent près de 300 000 produits dangereux au port de Marseille",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T16:27:14+00:00",
-   "link": "https://www.franceinfo.fr/economie/commerce/les-douanes-saisissent-pres-de-300-000-produits-dangereux-au-port-de-marseille_8348810.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "The Vatican has a new four-legged resident",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T16:23:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXJiS2JSOFBzT18xR2k3NDFnV0loMFRRTTk0Q1pyN0FvRjg1NzVub1pkTlJ5RWM3VGRSdkJVVlBibkx5eWZEOVVBTUpHVlJCY011X2M5bzJrbkMxVFR3aktUODJiVGFyVVdTajJvSzFncGlhYTFBMHZ2SFlXd1hjbnhUZHdqeXRSOFdQUE4xYTM?oc=5"
-  },
-  {
-   "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T16:15:34+00:00",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss"
-  },
-  {
-   "title": "People rescued after over two days trapped under snow, officials say",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T16:06:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzVzc3RMQjl5bFJVdFpkeFVnUEFfRDFZV0MwMFRkRjhBVy1YYlJ3dVJ5bWtNdHpIemJ4ci1waUN6VEc5TlBnWEZQdEQxYlZ6QWxZYXRuRzRhUUNHOV9jSHNFaTY5MC1JUFBqYnRNTi02YVo0ZnhhMW9iRGFheTZiSGVYS0YxRzlmV1ptZy1CU0FwUDVLM3VsY3dQUGFSdzRfMWlPd0QxOVczeVdaeTFEMzVUUXBhQQ?oc=5"
-  },
-  {
-   "title": "Ranucci ai pm, 'sondaggio su di me? Mai dato il via libera a Lavitola'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T15:58:46+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ranucci-ai-pm-sondaggio-su-di-me-mai-dato-il-via-libera-a-lavitola_fd5fcb1d-db5e-4ddd-90db-901f0341d8c7.html"
-  },
-  {
-   "title": "En Israël, Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre, invoquant des travaux de sécurisation de sa maison privée",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T15:55:26+00:00",
-   "link": "https://www.franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Finland boosts air defences after shooting down Russian missile",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T15:53:32+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
-  },
-  {
-   "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T15:52:50+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss"
-  },
-  {
-   "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T15:50:54+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss"
-  },
-  {
-   "title": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T15:46:26+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_08db6a6e-15b3-4ab3-921e-de18eb766579.html"
-  },
-  {
-   "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T15:32:13+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss"
-  },
-  {
-   "title": "A partir du 1er janvier, le stationnement devient interdit à proximité des passages piétons pour améliorer la visibilité",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T15:29:10+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-stationnement-devient-interdit-a-proximite-des-passages-pietons_8348669.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Filtrage aux urgences : les patients désemparés face à la mesure prise pour désengorger le service dans le Lot-et-Garonne",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T15:28:39+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/filtrage-aux-urgences-les-patients-desempares-face-a-la-mesure-prise-pour-desengorger-le-service-dans-le-lot-et-garonne_8348636.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Guterres in Consiglio Onu, la forza del diritto prevalga sul diritto della forza",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T15:25:42+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/guterres-in-consiglio-onu-la-forza-del-diritto-prevalga-sul-diritto-della_e02e9aa7-b575-4bde-b192-71e3149d4939.html"
-  },
-  {
-   "title": "De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T15:25:01+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trump's Cuba Strikes Raise Questions About the Threat",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T15:18:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmh6T2IxR19fSVcwYmg2TlNyY0dCREhtN2RQQUdfdlhVZ0dHUG5SYmpvSENlSElXUnhnTk1NemNMNkJnemFDMEVidXVrNXNMVWdvTjZGbnNad090bG12dGhOeUJQYTZqUGw3VmtDaXY2cEhPN0FmSEd0OHQyTHV0WHVNX1NtUkdiSUxkLVlxdnpOUDlfZ21CTjlDZFBYRE1RVEpv?oc=5"
-  },
-  {
-   "title": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An entre les deux pays",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T15:12:34+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Protests erupt across US against attack on Cuba",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T15:07:20+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
-  },
-  {
-   "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-29T15:05:19+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_b1763995-f2b7-4258-a089-aa6ce15434a2.html"
-  },
-  {
-   "title": "How the rivalry between the US and Cuba began",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-29T15:02:48+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "CNN Live Event/Special",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T14:48:19+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UNFhuRHlfMWRrU296VWpuSzZNYVp3TlZJVVRFT1Vac0RyR0x3Q3d5My1MTVg5OGI3S3lKWlQ5N2NBMHoxcGtNOFduUWxkNXR5Q0pkbmZTQnVEZDU5ZU42bmVHbFduWV83SnFBd0ZiWQ?oc=5"
-  },
-  {
-   "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T14:41:51+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss"
-  },
-  {
-   "title": "Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de la mort, des analyses biologiques toujours en cours",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T14:28:54+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "One dead and five injured after California Sikh temple shooting",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-29T14:27:41+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T14:24:30+00:00",
-   "link": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss"
-  },
-  {
-   "title": "Figure importante du narcotrafic, détenu dans un quartier de haute sécurité… Qui est Mouez Kattoursi, qui s'est volatilisé après avoir été remis en liberté surveillée ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T14:11:11+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"Aucune guerre n'a libéré un pays et sa population\" : à New York, ces Américains désapprouvent les frappes à Cuba",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T14:04:35+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/reportage-aucune-guerre-n-a-libere-un-pays-et-sa-population-a-new-york-ces-americains-desapprouvent-les-frappes-a-cuba_8348222.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "CNN News Central",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-29T14:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CZDhPUUo5a3NFbFFmSGZVdHJQdDNnQUdKMlFrM2NDSGpRWVREcEl6cHl6eDV0VG9RTXNqZDMzbTJFdF9WSTRTU1FSUzcyY0E0Q3hLdjY5dV9uRGxneFFNZUtFNFVsQ0xnU1I0eWlSWmQ?oc=5"
-  },
-  {
-   "title": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T13:56:38+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-29T13:52:30+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "\"On a le même problème partout\" : France nature environnement s'indigne face à la multiplication des projets de centres de données, contestés en Ile-de-France et à Marseille",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T13:50:25+00:00",
-   "link": "https://www.franceinfo.fr/environnement/plusieurs-projets-de-centres-de-donnees-contestes-a-marseille-et-en-ile-de-france-on-a-le-meme-probleme-partout-deplore-france-nature-environnement_8348609.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T13:49:17+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss"
-  },
-  {
-   "title": "\"Ça tire de partout\" : à Toulouse, les habitants du quartier Empalot vivent dans la peur des balles perdues",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T13:48:37+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/ca-tire-de-partout-a-toulouse-les-habitants-d-empalot-vivent-dans-la-peur-des-balles-perdues_8348594.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Ce qu'il faut savoir de la \"doctrine Monroe\", un texte vieux de deux siècles exhumé par Donald Trump pour justifier sa politique étrangère",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T13:38:13+00:00",
-   "link": "https://www.franceinfo.fr/monde/venezuela/attaque-americaine-sur-le-venezuela/la-doctrine-monroe-un-texte-vieux-de-deux-siecles-exhume-par-donald-trump-pour-justifier-sa-politique-etrangere_7719877.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "US strike on Havana in maps and images",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-29T13:34:52+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Les avocats du Canon Français déposent plainte contre X après les \"événements\" survenus lors du \"banquet basque\" à Biarritz",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-29T13:19:26+00:00",
-   "link": "https://www.franceinfo.fr/societe/le-canon-francais/les-avocats-du-canon-francais-deposent-plainte-contre-x-apres-les-evenements-survenus-lors-du-banquet-basque-a-biarritz_8348591.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T13:11:16+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
-  },
-  {
-   "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T13:03:00+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss"
-  },
-  {
-   "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T13:01:13+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss"
-  },
-  {
-   "title": "Lebanon’s second airport brings optimism over potential economic boost",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-29T13:00:27+00:00",
-   "link": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss"
   }
  ]
 }
