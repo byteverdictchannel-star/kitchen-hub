@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-31T07:26:43+00:00",
+ "updated": "2026-12-31T15:35:18+00:00",
  "items": [
   {
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-31T07:20:23+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Trump signs order banning money transfers to Somalia from or through US",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-31T06:53:03+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss"
-  },
-  {
-   "title": "Les textes budgétaires pour 2027 promulgués au Journal officiel, la France dotée d'un budget au 1er janvier pour la première fois depuis 2024",
+   "title": "Fléchettes : un célèbre joueur vend 6 000 euros son orteil amputé conservé dans de la vodka",
    "source": "franceinfo",
    "lang": "fr",
-   "time": "2026-12-31T06:39:13+00:00",
-   "link": "https://www.franceinfo.fr/economie/budget/les-textes-budgetaires-pour-2027-promulgues-au-journal-officiel-la-france-sera-dotee-d-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-la-dissolution-de-2024_8350952.html#xtor=RSS-3-[lestitres]"
+   "time": "2026-12-31T15:26:57+00:00",
+   "link": "https://www.franceinfo.fr/monde/royaume-uni/une-legende-des-flechettes-vend-aux-encheres-son-orteil-ampute-conserve-dans-de-la-vodka_8351345.html#xtor=RSS-3-[lestitres]"
   },
   {
-   "title": "Analysis: Is 2027 the year that Russia’s war in Ukraine finally ends?",
-   "source": "CNN",
+   "title": "Why has the US banned Chinese cars?",
+   "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-31T05:01:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXJsRkN2QXZvYi05UTZvRUNWN19XUHB3Nk9kUUFBRkJiX2RIZ3hoYzA2VjFFQjhxMlF5UXZhNGcydFByM2I5bHRzaDFoNTJ1NzNPUnN3OXh3anVLUXV1WmRYdFVmd2dYM1RTVWptclp6MUpCZnJOME1BejVzTnVvX0NrQ3pNR3pQMkE?oc=5"
+   "time": "2026-12-31T15:16:36+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Uomo fermato dopo aver gridato 'Allah akbar' nella cattedrale di Strasburgo",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T14:40:27+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_b9d86887-b80a-4b12-8fe0-f4bc89ea1c70.html"
+  },
+  {
+   "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:55:28+00:00",
+   "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
   }
  ],
  "breaking": null,
@@ -45,67 +45,77 @@
    "channelId": "UC1mX9vuLOYf8fhaXS_KcDRg"
   }
  },
- "errors": [],
+ "errors": [
+  "CNN: HTTP Error 429: Too Many Requests"
+ ],
  "alerted": [],
  "phone": [
   {
-   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "title": "Why has the US banned Chinese cars?",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-31T07:20:23+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-31T15:16:36+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Trump signs order banning money transfers to Somalia from or through US",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-31T06:53:03+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss"
-  },
-  {
-   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-31T06:49:42+00:00",
+   "time": "2026-12-31T14:55:56+00:00",
    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-31T06:48:30+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
-  },
-  {
-   "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-31T06:35:08+00:00",
-   "link": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss"
-  },
-  {
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
    "source": "BBC News",
    "lang": "en",
-   "time": "2026-12-31T06:32:41+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+   "time": "2026-12-31T14:48:18+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Analysis: Is 2027 the year that Russia’s war in Ukraine finally ends?",
-   "source": "CNN",
+   "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+   "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-31T05:01:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXJsRkN2QXZvYi05UTZvRUNWN19XUHB3Nk9kUUFBRkJiX2RIZ3hoYzA2VjFFQjhxMlF5UXZhNGcydFByM2I5bHRzaDFoNTJ1NzNPUnN3OXh3anVLUXV1WmRYdFVmd2dYM1RTVWptclp6MUpCZnJOME1BejVzTnVvX0NrQ3pNR3pQMkE?oc=5"
+   "time": "2026-12-31T13:55:28+00:00",
+   "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
   },
   {
-   "title": "An up-close look at the NYE Ball in Times Square",
-   "source": "CNN",
+   "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+   "source": "Al Jazeera",
    "lang": "en",
-   "time": "2026-12-31T04:13:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mbXlnNlltNXNqbElWanJXaGlGZGRkS0Z1UnJqVGllV043SzQ4Y3d0T0VNa3RkVzU4MGpWcVplOVljTjYxN0VETVd0YldsRkdTUWlWblhUVVdyZ1dmZUhuOUt3dFpDdHVGdUthTHpIbDVHN0hzY1E?oc=5"
+   "time": "2026-12-31T13:48:53+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss"
+  },
+  {
+   "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:42:20+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss"
+  },
+  {
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T13:29:33+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Dozens killed after avalanche buries village in Kashmir",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:28:38+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
   }
  ],
  "podcasts": [
+  {
+   "show": "Briefing Room",
+   "title": "Don't Mess With Cuba – The CIA Learned That the Hard Way",
+   "time": "2026-12-31T14:00:00+00:00",
+   "audio": "https://traffic.megaphone.fm/APO2744965647.mp3",
+   "dur": 2463,
+   "link": "https://podcasters.spotify.com/pod/show/john-kiriakou-admin6/episodes/Dont-Mess-With-Cuba--The-CIA-Learned-That-the-Hard-Way--Episode-52-e3vf87b"
+  },
   {
    "show": "Briefing Room",
    "title": "Don't Mess With Cuba – The CIA Learned That the Hard Way",
@@ -139,14 +149,6 @@
    "link": "https://podcasters.spotify.com/pod/show/john-kiriakou-admin6/episodes/The-CIAs-Christmas-Secrets-How-the-Holidays-Led-to-Its-Deadliest-Missions--Episode-49-e3uttti"
   },
   {
-   "show": "Briefing Room",
-   "title": "Is Melania in the Epstein Files? Massie Makes MAJOR Accusation While Leaving Congress",
-   "time": "2026-12-22T14:00:00+00:00",
-   "audio": "https://traffic.megaphone.fm/APO5692593745.mp3",
-   "dur": 3145,
-   "link": "https://podcasters.spotify.com/pod/show/john-kiriakou-admin6/episodes/Is-Melania-in-the-Epstein-Files--Massie-Makes-MAJOR-Accusation-While-Leaving-Congress--Episode-48-e3upl99"
-  },
-  {
    "show": "Dead Drop",
    "title": "S3E14 Show Him The Money",
    "time": "2026-12-21T08:00:00+00:00",
@@ -159,69 +161,70 @@
   "since": "2026-12-30T22:00+04:00",
   "items": [
    {
-    "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T21:03:27+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "source": "BBC News",
-    "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T00:40:46+00:00",
-    "sources": [
-     "Al Jazeera",
-     "BBC News"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+    "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-    "time": "2026-12-30T21:45:57+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+    "time": "2026-12-31T01:34:00+00:00",
     "sources": [
      "Al Jazeera",
+     "BBC News",
      "CNN"
     ],
     "breaking": false
    },
    {
-    "title": "Budget de la Sécu : \"On va continuer à avoir quelques patients qui n'ont aucun sens civique\", estime le médecin Jérôme Marty après la censure de la \"taxe lapin\"",
+    "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+    "time": "2026-12-31T02:26:07+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T02:25:41+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/sante/budget-de-la-secu-on-va-continuer-a-avoir-quelques-patients-qui-n-ont-aucun-sens-civique-estime-le-medecin-jerome-marty-apres-la-censure-de-la-taxe-lapin_8350898.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-30T19:23:18+00:00",
+    "link": "https://www.franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-31T10:09:10+00:00",
     "sources": [
      "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral",
+    "title": "Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
     "source": "franceinfo",
     "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html#xtor=RSS-3-[lestitres]",
-    "time": "2026-12-30T19:53:52+00:00",
+    "link": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html#xtor=RSS-3-[lestitres]",
+    "time": "2026-12-31T06:06:14+00:00",
     "sources": [
      "franceinfo"
     ],
     "breaking": false
    },
    {
-    "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
+    "title": "Uomo fermato dopo aver gridato 'Allah akbar' nella cattedrale di Strasburgo",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_c4164c2b-cd76-4da5-af35-f07e1fd8e161.html",
-    "time": "2026-12-31T05:56:19+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_b9d86887-b80a-4b12-8fe0-f4bc89ea1c70.html",
+    "time": "2026-12-31T14:40:27+00:00",
     "sources": [
      "ANSA"
     ],
@@ -233,11 +236,24 @@
   "since": "2026-12-30T22:00+04:00",
   "items": [
    {
-    "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-    "source": "BBC News",
+    "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+    "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T21:03:27+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+    "time": "2026-12-31T01:34:00+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+    "time": "2026-12-31T02:26:07+00:00",
     "sources": [
      "Al Jazeera",
      "BBC News"
@@ -245,10 +261,22 @@
     "breaking": false
    },
    {
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
     "source": "BBC News",
     "lang": "en",
-    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T02:25:41+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+    "source": "Al Jazeera",
+    "lang": "en",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
     "time": "2026-12-31T00:40:46+00:00",
     "sources": [
      "Al Jazeera",
@@ -257,47 +285,26 @@
     "breaking": false
    },
    {
-    "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-    "source": "Al Jazeera",
+    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "source": "BBC News",
     "lang": "en",
-    "link": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-    "time": "2026-12-30T21:45:57+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T09:03:59+00:00",
     "sources": [
      "Al Jazeera",
-     "CNN"
+     "BBC News"
     ],
     "breaking": false
    },
    {
-    "title": "Sources: Trump convenes Cabinet members as he considers new Iran strikes",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53czVYWTVoeEdMUG54OUtRNS11QVhTcDV3cmhheTNhTU5Wejkya3A0Vkxnb28yWWtyQ05zTmx1ZDVnYWFta3hnX094WFItMkVXVk5GQ3gzeDFsSUpxZEtjUFNrU3VYSEdKdDJYVExBbDVteG1O?oc=5",
-    "time": "2026-12-31T01:34:00+00:00",
-    "sources": [
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Oklahoma Sues DOJ Over Epstein Files - The Lead with Jake Tapper - Podcast on CNN Podcasts",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjlmeGp6SG04UDR6a05QRW5sNW9Mem9fVWJRaEFMaUloZjdsdE85OFRFWUx4QzVoUjMtVzYyaXZNdG5DREZUd3ZXNE1tdEYxUjVwR1JzYkJ2S2hNRGNseUh0VWZhT0ZGYW5UZHVxTXI3ekl5a0hUdXRRTWlvNExlMW0wVFQzbE8yWldvd1BhdTh0NlFvZnlmcEZrMVNsajA0T3lqNVlkd0doQQ?oc=5",
-    "time": "2026-12-30T23:34:54+00:00",
-    "sources": [
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Israeli president condemns racist attacks against Arab minority",
+    "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-    "time": "2026-12-30T23:29:19+00:00",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+    "time": "2026-12-31T08:35:33+00:00",
     "sources": [
-     "Al Jazeera"
+     "Al Jazeera",
+     "BBC News"
     ],
     "breaking": false
    }
@@ -305,6 +312,454 @@
  },
  "breakingLog": [],
  "history": [
+  {
+   "title": "Fléchettes : un célèbre joueur vend 6 000 euros son orteil amputé conservé dans de la vodka",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T15:26:57+00:00",
+   "link": "https://www.franceinfo.fr/monde/royaume-uni/une-legende-des-flechettes-vend-aux-encheres-son-orteil-ampute-conserve-dans-de-la-vodka_8351345.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why has the US banned Chinese cars?",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T15:16:36+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Le ministère de l'Intérieur confirme que \"des données à caractère personnel\" ont pu être dérobées\", après la cyberattaque de France Titres",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T15:13:36+00:00",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T15:07:16+00:00",
+   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/une-fois-le-premier-coup-parti-on-ne-sait-pas-comment-ca-peut-tourner-a-cuba-la-crainte-de-nouvelles-frappes-americaines_8351417.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T14:56:18+00:00",
+   "link": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T14:55:56+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T14:53:32+00:00",
+   "link": "https://www.franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T14:48:18+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Uomo fermato dopo aver gridato 'Allah akbar' nella cattedrale di Strasburgo",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T14:40:27+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_b9d86887-b80a-4b12-8fe0-f4bc89ea1c70.html"
+  },
+  {
+   "title": "Donald Trump impose 15% de droits de douane sur le cuivre à partir du 1er janvier",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T14:23:11+00:00",
+   "link": "https://www.franceinfo.fr/monde/usa/droits-de-douane/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre-a-partir-du-1er-janvier_8351381.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T14:13:52+00:00",
+   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:55:28+00:00",
+   "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
+  },
+  {
+   "title": "Donna di 80 anni uccisa a martellate nel Barese, il marito ha confessato",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T13:52:57+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/donna-di-80-anni-uccisa-a-martellate-nel-barese-il-marito-ha-confessato_d82a177b-3111-4f0f-8c8e-16d13980274a.html"
+  },
+  {
+   "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:48:53+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss"
+  },
+  {
+   "title": "Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T13:45:29+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:42:20+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss"
+  },
+  {
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T13:29:33+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Dozens killed after avalanche buries village in Kashmir",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:28:38+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+  },
+  {
+   "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:28:29+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss"
+  },
+  {
+   "title": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T13:24:23+00:00",
+   "link": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T13:19:06+00:00",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
+  },
+  {
+   "title": "La militante irlandaise pour les droits des personnes adoptées qui a inspiré le film \"Philomena\" est morte à 93 ans",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T13:15:48+00:00",
+   "link": "https://www.franceinfo.fr/culture/cinema/la-militante-irlandaise-pour-les-droits-des-personnes-adoptees-qui-a-inspire-le-film-philomena-est-morte-a-93-ans_8351258.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T13:01:22+00:00",
+   "link": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Qui est Jojo Mehta, celle qui veut faire de l'écocide un crime inscrit dans le droit international ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T13:01:00+00:00",
+   "link": "https://www.franceinfo.fr/replay-radio/ils-vont-agiter-2027/qui-est-jojo-mehta-celle-qui-veut-faire-de-l-ecocide-un-crime-inscrit-dans-le-droit-international_8346947.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T12:59:41+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss"
+  },
+  {
+   "title": "Nouvel An : Wallis-et-Futuna est le premier territoire français à basculer en 2027",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T12:58:46+00:00",
+   "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T12:57:12+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_5b63dc3d-ada0-48e3-ac0d-6308c6a9115f.html"
+  },
+  {
+   "title": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T12:45:48+00:00",
+   "link": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "La validation par le Conseil constitutionnel de l'élargissement de l'indemnisation des victimes des essais nucléaires français est \"une bonne nouvelle\", salue un député",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T12:44:35+00:00",
+   "link": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/la-validation-par-le-conseil-constitutionnel-de-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires-francais-est-une-bonne-nouvelle-salue-un-depute_8351351.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T12:33:17+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T12:12:55+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss"
+  },
+  {
+   "title": "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemblée nationale revendique un vol de données",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T11:57:48+00:00",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T11:29:13+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T11:29:04+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss"
+  },
+  {
+   "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T11:28:13+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss"
+  },
+  {
+   "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T11:18:21+00:00",
+   "link": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss"
+  },
+  {
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T11:08:35+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Per la notte di Capodanno 93.000 poliziotti mobilitati in tutta la Francia",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T11:05:38+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/per-la-notte-di-capodanno-93.000-poliziotti-mobilitati-in-tutta-la-francia_203dd338-e055-49a7-8415-6aa8c183cbd9.html"
+  },
+  {
+   "title": "What happened to the year of peacemaking?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T11:01:45+00:00",
+   "link": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss"
+  },
+  {
+   "title": "En 2026, les températures ont été plus élevées que la moyenne pendant 310 jours dans l'Hexagone",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T11:01:26+00:00",
+   "link": "https://www.franceinfo.fr/environnement/crise-climatique/info-franceinfo-en-2026-les-temperatures-ont-ete-plus-elevees-que-la-moyenne-pendant-310-jours-dans-l-hexagone_8346851.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T10:52:37+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Araghchi, 'l'Iran è più pronto che mai alla guerra'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T10:48:07+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_be4b515f-50c3-4290-8e80-d376c9ca367b.html"
+  },
+  {
+   "title": "Media, Eisenkot convoca gabinetto sicurezza dopo incontro Alon e Vance su Iran",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T10:46:48+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/media-eisenkot-convoca-gabinetto-sicurezza-dopo-incontro-alon-e-vance-su-iran_2aeba1d5-0dcc-4856-ade7-6bd560f32be7.html"
+  },
+  {
+   "title": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T10:44:19+00:00",
+   "link": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "En Australie, un écrivain multirécompensé accusé d'avoir utilisé l'IA générative",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T10:39:29+00:00",
+   "link": "https://www.franceinfo.fr/culture/livres/en-australie-un-ecrivain-multirecompense-accuse-d-avoir-utilise-l-ia-generative_8351048.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Photos: New Year 2027 celebrations around the world",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T10:38:07+00:00",
+   "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss"
+  },
+  {
+   "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T10:37:01+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss"
+  },
+  {
+   "title": "Nouvel An 2027 : 93 000 policiers et gendarmes seront mobilisés en France, annonce Laurent Nunez",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T10:36:30+00:00",
+   "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T10:26:02+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Il mondo entra nel 2027, nell'atollo di Kiritimati già scattata la mezzanotte",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T10:12:52+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/il-mondo-entra-nel-2027-nellatollo-di-kiritimati-gia-scattata-la-mezzanotte_7fcc061c-ebd7-4d48-96a6-0b23e38e5f4d.html"
+  },
+  {
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T10:11:44+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Derniers vœux d'Emmanuel Macron : un discours à l'heure du bilan pour le président de la République",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T10:09:10+00:00",
+   "link": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T09:56:24+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss"
+  },
+  {
+   "title": "What’s next for the global economy in 2027?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T09:56:11+00:00",
+   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss"
+  },
+  {
+   "title": "Saldi al via il 2 gennaio, giro d'affari di 6 miliardi",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2026-12-31T09:53:48+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/saldi-al-via-il-2-gennaio-giro-daffari-di-6-miliardi_27310ae5-efc3-46d6-b1ee-6ca0bb4a8f65.html"
+  },
+  {
+   "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T09:51:41+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss"
+  },
+  {
+   "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T09:50:37+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss"
+  },
+  {
+   "title": "Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2026-12-31T09:25:08+00:00",
+   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T09:14:17+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss"
+  },
+  {
+   "title": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T09:03:59+00:00",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss"
+  },
+  {
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T08:39:21+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+  },
+  {
+   "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T08:36:54+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
+  },
+  {
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T08:35:33+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2026-12-31T08:30:17+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss"
+  },
   {
    "title": "Trump signs legislation to ban Chinese cars from US market",
    "source": "BBC News",
@@ -325,6 +780,13 @@
    "lang": "en",
    "time": "2026-12-31T06:49:42+00:00",
    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Former Liberia vice-president ordered back to prison over drug charges",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2026-12-31T06:48:52+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
@@ -353,13 +815,6 @@
    "lang": "fr",
    "time": "2026-12-31T06:34:32+00:00",
    "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-une-petition-pour-interdire-les-feux-d-artifice-prives-pendant-le-nouvel-an-recolte-plus-de-trois-millions-de-signatures_8350208.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-31T06:32:41+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "\"Il faut qu'on retrouve une dynamique.\" : une tombola géante à Marseille a offert 65 000 euros de cadeaux pour relancer la fréquentation des magasins",
@@ -451,13 +906,6 @@
    "lang": "fr",
    "time": "2026-12-31T06:04:13+00:00",
    "link": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-l-allocation-journaliere-pour-un-demandeur-d-asile-va-t-elle-vraiment-etre-multipliee-par-huit-a-partir-du-1er-janvier_8349767.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "En 2026, les températures ont été plus élevées que la moyenne pendant 310 jours dans l'Hexagone",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-31T06:02:14+00:00",
-   "link": "https://www.franceinfo.fr/environnement/crise-climatique/info-franceinfo-en-2026-les-temperatures-ont-ete-plus-elevees-que-la-moyenne-pendant-310-jours-dans-l-hexagone_8346851.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "\"J'ai vu des gens s'effondrer en pleurs\" : des salariés dénoncent un management brutal à l'Unesco",
@@ -577,13 +1025,6 @@
    "lang": "en",
    "time": "2026-12-31T02:25:41+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
-  },
-  {
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-31T02:19:56+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "2026: The year Trump’s fake image frenzy intensified",
@@ -745,713 +1186,6 @@
    "lang": "en",
    "time": "2026-12-30T23:52:31+00:00",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnlMdWthYlBIem10ZGVsS29wNWg0WHJwaUJJbXFiWkl6bXhBbzZKcER6WU1JbDI1aE9Ed1BESVlqWDctOUV6ajZIbFhxblhWal9uQ2s4ak1LekNudmJNaHNHNEZCd0UyRUFYR2VUTFA2bVlPdTc5RG4xU1IxUmJqN2ZySzFHOVNWNEE?oc=5"
-  },
-  {
-   "title": "Oklahoma becomes first state to sue Trump’s DOJ over Epstein files",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T23:34:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjY1dElXUGNJemlDektrQlJJdTZFS05zRFpwaDlpZTV6MTFjdktFTmpoLV9iaUNmV0JsQlJ6Z2pISGhTRzR0amFqaWVQZTBKOGxCNVZid1FxM3pOWFFZRlRDS2NacG5MRkEzdktYbFVvQURGV29vdWxTNmJzTkNhQWhPY2Y4YU1xaHc?oc=5"
-  },
-  {
-   "title": "American couple stranded in Cuba details experience there since U.S. strikes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T23:31:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTdhZ3ZmVXZRc1NqZy1fd3JNcjI4ZU0yX1htUm5xLThsVFFFNFhDenNhVE8xR01BQzJDQmxhSWZnXzhMM2lHdGUzVDRQNjhzU3ZWOTNxWlgtY3o5M2F2emhHZUk1OU1sTC1SbGdPLVFkWlBZVGhCeHdWcEtVOEJMcVljZTJudGlJTVpmS3V3OE5qQzdhbEhsdw?oc=5"
-  },
-  {
-   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T23:29:19+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
-  },
-  {
-   "title": "Rubio calls 'Raulito' as Cuban government entrenches American efforts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T23:25:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlZvc1VqQlJlMHpic0JQVElCX2U4WDQ1WXdmaEc2bG1xeDlMcjVBWGt1Nmkxb0ZxX24yNDEtaEQyZ2hWemdCZ0x1XzMwelBoRXc5bTluY0xrUHA2MzN0VVU0SzRhMC1ZSmhkdTB5Ym45UjVrbjhqNWFKaU15UFI4SlpNT2dGWnNNcGR2ajVSaw?oc=5"
-  },
-  {
-   "title": "The 'quiet' Indian films that made a mark in 2026",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T23:17:53+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, assure que son pays n'est pas \"disposé\" à \"s'agenouiller devant l'empire\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T22:55:22+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T22:54:56+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T22:50:03+00:00",
-   "link": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "How are Cubans reacting to the US attack on Havana?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T22:42:02+00:00",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss"
-  },
-  {
-   "title": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T22:36:51+00:00",
-   "link": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T22:23:01+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5"
-  },
-  {
-   "title": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T22:19:08+00:00",
-   "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"J'ai l'impression qu'on minimise jusqu'au bout mes blessures\" : les victimes oubliées de Crans-Montana",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T22:16:48+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Presidente Corte Suprema israeliana, 'i coloni violenti sono terroristi ebrei'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T22:04:14+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/presidente-corte-suprema-israeliana-i-coloni-violenti-sono-terroristi-ebrei_b0fd6d27-9b17-4d32-9485-0f5d4b288e56.html"
-  },
-  {
-   "title": "\"Maison nuage\" : à Londres, une demeure rose bonbon mise en vente à 3 millions d'euros",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T21:53:50+00:00",
-   "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/maison-nuage-a-londres-une-demeure-rose-bonbon-mise-en-vente-a-3-millions-d-euros_8350535.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T21:52:46+00:00",
-   "link": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T21:48:32+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
-  },
-  {
-   "title": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T21:45:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWE9GMEpQTUVfbVdGdzBBc3h3UmFHTjdVeHhYS3ZwS3lVa0lzLTdpQVFvMy1oNUd2NUcxa29ET3dZMl9TbmIwUlV5dVg0LWlrSU9hY09Oc3JoQ3ZfNldGcjFhcHB3MGxJaktzYlg5SFRQX2dldXJWaUd2UXNQSk0tZTRGc243R0hJMGc?oc=5"
-  },
-  {
-   "title": "CNN International",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T21:41:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JNWtQT1J2cVRvUGtpd0RzdXk3VjFvQ1FJeUMzckxSMlN3RkpvWlVwMV9NTEh6VEs3bkh3dHl1WXRzdHNSV2Z0S2JXT1VQdV9Yb3J6TlNnUi1yWHVJRk1fcHJwZkdQdw?oc=5"
-  },
-  {
-   "title": "The Situation Room with Wolf Blitzer and Pamela Brown",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T21:39:58+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRkNLX09JenlBaW92Q3JkNV91c29VQVZBMTJaVjlTNkFUSkZYb1NWa3h6b0JoQXFjU0tKRVpuOGo2YTUzcXdpYXZSRWVZZXBxb0VXcEw2alFZRUhOLVlDdUl3RVpqbXk4ZW9CQndOS0M4UUphbG1VUU53NjU3ZmQ3Zl9PQzQ5T09zMGZTbG04b3R1d2ljT19QS3pvcFBpSUF0bGZrM0tWb0k1RXc4RDJlcnhIVUZGUTFLQnQ0RU5jQ18zNEdXdEViYTBObkhhdzA?oc=5"
-  },
-  {
-   "title": "Thousands of travelers stranded in Cuba face uncertainty",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T21:36:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMlN6UnpZS3FSM01ZRzZhdTFwT3EwN1pxdWtqY1FHVUFMM0hKOFB1OTllbW80dktucFpWSzJLS1l4aW5XX3RrMXdRX0tENTlZN3FxYUdqZGpqaW9pbXF5UWYzbTZ6V3BsU0xzdUZSRHA4MUhINUVMUGdkcXlqT0RZLUI4YnpINFk3V2VnNTdPZG5HWVBINE1BWHkxQk0zNXpwNlp5QmNZZzYxejRX?oc=5"
-  },
-  {
-   "title": "US Intelligence: Cuban Regime Remains Entrenched Despite Strikes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T21:26:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWtFQ2hvTzNEZ2ZfQjlsc3dYZmJKV2t4THZpZU84ZFlSbDZ6SS1MQ2dZS3VGQU5kVEh2TVhaT3dFQnY4clpVRTlySEI4LXZnaGViZllVbmp3Z0RlT19LWW9mRnRRcTlBTGw1WmVkbDA2RnN3TU13Qk5CUElZdW1HNnFNbXgyZzZ6NE1pYURmRE1YNkFWMTV3R1lyOVQ?oc=5"
-  },
-  {
-   "title": "Travelers sleeping at airport, uncertain when they can fly out of Cuba",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T21:05:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3hzdGJDNWhScEJNdHhUSWZRdF82dk9UZE9TSjZyUzVKSW02SUR3UlpfYUw4XzVPbldWb0pGR1dmRXMwMWl2dVVsejh0U1ZMazQ3NmU5aW5xVVI2ZnBFYzVSaGdEMDVDelVEQndkLUczb0JVOFp4ZHVzTnlrdmF1bDN3S0xYdVFlZ1htc1FtWHk1VV9iY2hxd0NyXzhKLUJvOWdBY2lTRF9lVW1mZ0tHTFlPTG93bnozOEE?oc=5"
-  },
-  {
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T21:03:27+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T21:02:50+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
-  },
-  {
-   "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T21:00:10+00:00",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
-  },
-  {
-   "title": "Pour le retour de vacances, la circulation sera difficile en Auvergne-Rhône-Alpes et dans l'est de la France samedi",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T20:58:31+00:00",
-   "link": "https://www.franceinfo.fr/decouverte/vacances/pour-le-retour-de-vacances-la-circulation-sera-difficile-en-auvergne-rhone-alpes-et-dans-l-est-de-la-france-samedi_8350532.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T20:55:39+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss"
-  },
-  {
-   "title": "Attacco ucraino nella regione di Kursk, il bilancio sale a 18 morti e 40 feriti",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T20:54:12+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_b050f9c2-f75b-42f7-b02b-b2db3952cecf.html"
-  },
-  {
-   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T20:41:40+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss"
-  },
-  {
-   "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T20:40:36+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
-  },
-  {
-   "title": "'Trump ha convocato una riunione sull'Iran questa sera'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T20:37:29+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/trump-ha-convocato-una-riunione-sulliran-questa-sera_64de19c7-be6b-4f2e-be5a-0cccd6aaec1e.html"
-  },
-  {
-   "title": "Greece to enforce social media ban for under-15s from January 1",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T20:35:04+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
-  },
-  {
-   "title": "DOJ investigating former attorney at US firm for possible Chinese intelligence ties",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T20:30:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOczFzdWdIVC1HdXRjd1M3OU85OXVSV28zeTdJZEx1aTFTMmVrSVNoVmx0M1REbXRlOWJYUnlzX000Q284cEw2MUg4N2o5Q2JRRUxPVzhZOE5yNWdpYUJvOW40X2FoLXZLcE9iWjRObHl1Zzk3SEstUUtTUUNGWnJmREdROXlvXzRxOFVHRzVVVzNRaFJ0N3NoZmV0TQ?oc=5"
-  },
-  {
-   "title": "CNN News Central",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T20:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNSll2SkpuQW1uZkFJWDlQdC1NRW04UDVOeXJvS1hxcEp4b3ZUamRQTXpiaUNFMEZrZFRrUXFDRG0tUEw5VWNac3lNVWphUjRYeG9Nc21sT2pGZ3k3blY2dTJkcUdDclVyeWkxQnBuc3E?oc=5"
-  },
-  {
-   "title": "New Ukraine peace talks possible in January, Kremlin says",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T20:26:15+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
-  },
-  {
-   "title": "Affaire des actions Hermès : LVMH annonce la fin des procédures judiciaires avec l'héritier Nicolas Puech",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T20:21:16+00:00",
-   "link": "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T20:08:32+00:00",
-   "link": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "In Lebanon’s capital, one crisis bleeds into the next",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T19:59:29+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss"
-  },
-  {
-   "title": "Watch: On the ground in Cuba after US strikes",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T19:59:03+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "La loi américaine qui libéralise les appellations alimentaires est une \"offensive\" des Etats-Unis sur les marchés tiers, selon la ministre de l'Agriculture",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T19:53:52+00:00",
-   "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-loi-americaine-qui-liberalise-les-appellations-alimentaires-est-une-offensive-des-etats-unis-sur-les-marches-tiers-selon-la-ministre-de-l-agriculture_8350451.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "The iconic Rose Bowl and Rose Parade face a serious flood and thunderstorm threat",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T19:39:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1KRHJ3dGRQYVhqNnlWbkNnNmc1cGhyaHFEQTMwUmhhdDZpWmxJeVRaOVhlRFY5UEM0MUpCZ0Q3TUE3UHJNVFpfVkpuZHZuSkQ1SFU1UVVTNjR5d2k2RUJmOWRMWGNmYW1xeFUwWGpjUlFrRG4xQ0tBOWRkTGNVR09ERXAyc0J0U3kwamNIWGVBSExlMjVOMHo1cVVEN3JHbmxhblRqemtDaUtfX0xtdg?oc=5"
-  },
-  {
-   "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T19:32:35+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss"
-  },
-  {
-   "title": "Storms cancel Los Angeles New Year’s Eve events, threaten Rose Parade",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T19:27:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2ZMdFBNTnBZWTVkUjdYR1lNSnZtc2NkaGtUZVE3aDR3YmdsQWJqbEFyRzN4NXJ4bDBLQ1hjalJKSG9fbjBJbVo4MGp4WHNlYTYzWHRya21KZ1lndFYwR1JHcm52a1ZYWUlrZERCVDhUQUJsaU9vR28ySHRGYU95SktxQ1BEckdmUlNUMkpsT0RsLTlSalBSallWMXBGVmFBNGt2TkhzTGExX2w3cmkwdDRVZnBjQ051YXc?oc=5"
-  },
-  {
-   "title": "Le remboursement du Rasonque, médicament contre le cancer du pancréas, est \"une nouvelle très importante dans notre discipline\", salue l'oncologue Pascal Hammel",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T19:26:39+00:00",
-   "link": "https://www.franceinfo.fr/sante/cancer/le-remboursement-du-rasonque-medicament-contre-le-cancer-du-pancreas-est-une-nouvelle-tres-importante-dans-notre-discipline-salue-l-oncologue-pascal-hammel_8350439.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la Sécu pour 2027, mais censure la taxe sur les rendez-vous médicaux non honorés",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T19:23:18+00:00",
-   "link": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T19:21:54+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
-  },
-  {
-   "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T19:21:53+00:00",
-   "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
-  },
-  {
-   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T19:17:46+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Les tirs qui ont tué un père de famille à Valence visaient à \"intimider la population\" sur fond de narcotrafic",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T19:12:48+00:00",
-   "link": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T19:12:46+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_dd53c397-52f6-4ba3-a064-e57a7b5591c2.html"
-  },
-  {
-   "title": "New York City adds tightened security for Times Square ball drop amid evolving threats",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T19:12:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcFpUUXBaUmdqQ3hCRGo2ZDVKZW9lRzhDUGdiRVNJUzV0VFU5UnZpQk5GRUlXN1pxZVpVdmlaUkFfVUZYZVk5dGx2SFlxdDhZT2huTmhtNm4tWEp0Yzk5b0hvcnlYRnRPM0pYa3hnRC1uTGhsblQ0YTRQSVJVUG9xcUZ4RXRlZw?oc=5"
-  },
-  {
-   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T19:08:05+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss"
-  },
-  {
-   "title": "Why Californians Are Right to Worry About This Rain",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T19:06:10+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclR2QWxyTTJqMEVyQTIxVWJFYmNkMi11LTJ3TnM1WmNDUU53OWZTczJMSHVXQzQ2YWVacjZNNGg2Rm5HbE90YkRnV0psZUhNWDktaU5XSkxaWkc3R3MteHBVdkRNZENyenZFY3BpTmNTd252QmJRaGhMYXlrR280blRBVnJqT1JWODcxeUFLQVd3YkE?oc=5"
-  },
-  {
-   "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T18:56:01+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss"
-  },
-  {
-   "title": "Her face broke out in a rash when a data center moved in next door",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T18:50:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUtfZzFUbEoxUy1DekJQcjFpVjJqU3BGSXAzYnJnOTI5Y3l1NXY0c29idUJiNFc0cUdJb3NrVXJIeWdGbEtTOGh2ckYxcDdTSm1BUG0tSmctcUp6VkVNRGhSTmhfd0drb0E5OUtHMWFEM2Z3UEpCZmt4UXYyMVQ4YUVRZw?oc=5"
-  },
-  {
-   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T18:49:24+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "L'IA identifie des données falsifiées dans des centaines de publications scientifiques et jette le doute sur le monde de la recherche",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T18:37:34+00:00",
-   "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Ukrainians hope for respite ahead of new year ceasefire",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T18:33:47+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "L'épidémie de grippe marque le pas en France et le Covid recule",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T18:22:25+00:00",
-   "link": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-marque-le-pas-en-france-et-le-covid-recule_8350358.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "NYPD prepares for New Year’s Eve amid ‘threat environment’ tied to Iran war",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T18:18:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXdXR3dCcThISi1GZWp3M24zbkt3NkQ2eGpfX0dJOUFQYUU0WVlRWUVtX25MX1lTZHIzem5kR09VVms4ZWZacU5Td0htNzNSUmxmV2NqeDRYU3ZGcmtNRHA4TXpmLXhjX05lX0c5ZHdmeUN5N044ZlVfcHJyTjBhYWg2c0VCV3BCaWFNeDFmX3hmYXgzMHhGSHZYOGFFS3ZRRW1oeXB2ZXp2SGpWVzU2dWNrNXVOS1k?oc=5"
-  },
-  {
-   "title": "Pupi Avati, 'lascio l'incarico di consigliere del Centro Sperimentale'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T18:10:22+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/pupi-avati-lascio-lincarico-di-consigliere-del-centro-sperimentale_e4fbb0d9-999c-4ae5-abbc-3257189779b6.html"
-  },
-  {
-   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T18:09:22+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T18:06:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlV2xsR1NTSV9aTG1KMEJTd2owSnlkek9zeDJRbzFvZEpGQ1pmcmVyYXdwcUhKX21ZNWFwWUN5R2ZQdVY4QXVtTjJtQTZ5RkFmaHBzMUJEMmJ4UFljaFdWRThfaW9iOXBhUXk5eFlCLTUxOE1DeS1tNw?oc=5"
-  },
-  {
-   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T18:02:06+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Trump's Cuba Strikes Face Growing Opposition - CNN This Morning with Audie Cornish - Podcast on CNN Podcasts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T17:51:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDVxRHdCbHd5R0pleHpyM19EOTg1M01DTXhSdFNHVlIyOFhlU2pzYzBBU05NTl9HUGRJM3Y2M2ZDeW5LenpqbnJVUnk5d2gzdjBBdGY1cGxUY1FSbHdSYUdkMi1uR3pvV25wdTh2RmlIZVZaWVZxM2NFZ3hURkpUbC0wdjVHWVJpTFAybEIwY1V4dVV5YnJPbkQ4NWpwUQ?oc=5"
-  },
-  {
-   "title": "Trump's Cuba Strikes Face Growing Opposition",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T17:51:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDVxRHdCbHd5R0pleHpyM19EOTg1M01DTXhSdFNHVlIyOFhlU2pzYzBBU05NTl9HUGRJM3Y2M2ZDeW5LenpqbnJVUnk5d2gzdjBBdGY1cGxUY1FSbHdSYUdkMi1uR3pvV25wdTh2RmlIZVZaWVZxM2NFZ3hURkpUbC0wdjVHWVJpTFAybEIwY1V4dVV5YnJPbkQ4NWpwUQ?oc=5"
-  },
-  {
-   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T17:50:01+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T17:46:28+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Il prezzo del gas è in calo a 63,91 euro al megawattora",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T17:45:02+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/il-prezzo-del-gas-e-in-calo-a-6391-euro-al-megawattora_4f5eeee8-b421-4320-aa81-c1faa024160a.html"
-  },
-  {
-   "title": "Le hacker qui revendique les cyberattaques contre l'Assemblée nationale affirme avoir agi \"pour l'argent\" et \"pour le fun\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T17:44:11+00:00",
-   "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/document-franceinfo-le-hacker-qui-revendique-les-cyberattaques-contre-l-assemblee-nationale-et-le-cadastre-affirme-avoir-agi-pour-l-argent-et-pour-le-fun_8350052.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T17:42:11+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss"
-  },
-  {
-   "title": "Quasi tutta Kiev e quattro distretti della regione sono senza elettricità",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T17:39:15+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/quasi-tutta-kiev-e-quattro-distretti-della-regione-sono-senza-elettricita_55351b80-609b-430e-b3ae-37e3ae7e260d.html"
-  },
-  {
-   "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T17:29:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSjVyT0cwMV9lZ1NqTFhQZGlWLW5QT0JUcXFiTDVJRDlVQnZHVGNWOFI3WGNIMm1WUGlSV0xIRVNxUmd3ZXFwbUxmQ1A1VG1xc2NZeXRGZHBhaTU0NGJ0TzZvWGhBZm9BdVdYbGFvX0dOVEg2WHpLZXgxSVp1SDZ4azBsSnB3NkxTNk5hZjR3X3ZYaGYxVlA5QjhPYWNIa0tLbk1aY2ZIYjliT3NyV2RFYmk4SXNtYzdiTW9j?oc=5"
-  },
-  {
-   "title": "Car leaves path of destruction in Colorado craft store crash",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T17:22:24+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "A Montauban, Pedro Sanchez se recueille sur la tombe du dernier président républicain espagnol",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T17:21:28+00:00",
-   "link": "https://www.franceinfo.fr/monde/espagne/a-montauban-le-premier-ministre-espagnol-sortant-pedro-sanchez-se-recueille-sur-la-tombe-du-dernier-president-republicain-espagnol_8350253.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "See how this French restaurant fêtes NYE",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T17:11:39+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWU5VmZnY3lENmx0d3F1VURDa0lzek9hZFZDa3ZBMUV6SkF0RG9TRkR0Ui1jZzVjSmJDczNkTjVISXRvNDRCc0tzR0JWOHVRaGotZUNhVWJ6dmk2bUxoOXFiTENmUEFlS2ZLWVMxZ21qekJaY0RMcWZza05BcEUxcTNoLUlpOHNXNGE4WndMekxETl9Y?oc=5"
-  },
-  {
-   "title": "Lo spread tra Btp e Bund chiude sopra i 107 punti",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T17:10:46+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/lo-spread-tra-btp-e-bund-chiude-sopra-i-107-punti_ea5a62a9-bcef-4145-8886-44a6bc05b9cf.html"
-  },
-  {
-   "title": "Kering chiude in Borsa a -2%, resta su minimi 10 anni",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T17:09:43+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/kering-chiude-in-borsa-a-2-resta-su-minimi-10-anni_6717f19c-59fb-46c8-bf89-8cabfd1c91df.html"
-  },
-  {
-   "title": "Why does Trump keep calling Taiwan part of China?",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T17:06:02+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHZndDk4R3lLVkowWUJ4cnVrUTY2cGsybGcwTXRjbUszQ1dxYTJSQmZUMEc3Z0NoSHRNZE1KQ2lLcWpsUUwwRkNiVmNURnc4MXQtU3BYM3lmOHQ0RHM0RzVFdDZLLWVuVkNPVS0tVnVlT0lOYlo3YUNybVhrX3FuR0VJSjFvT2ZkSHZhUTZYVU9Odm1U?oc=5"
-  },
-  {
-   "title": "Des \"faits incompréhensibles\" : les conclusions de l'Inspection générale de la justice sur la remise en liberté par \"erreur\" d'un narcotrafiquant \"seront rendues publiques\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T17:02:13+00:00",
-   "link": "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Record crises, eroding rules: Is the world becoming more unstable?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T17:00:00+00:00",
-   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss"
-  },
-  {
-   "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T16:58:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1wZVFOWVlGLWpXZGFJYWM4bUZQZ1luMEt3eHFja3NObmZIZ2VzRFAtUlE2N2ttR0h5NTdTVWctbVhHS2hoQ3gxX1Y3YThIWDlOeWhwVGNicmY0dFJFRXhMNERrdVlFcFI4cnpwZ0R1MnRDVnRlbl9VV1o5c3ZQZEoteTZDMktpcU5MamF3?oc=5"
-  },
-  {
-   "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T16:57:55+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
-  },
-  {
-   "title": "Giovani democratici, il voto ai sedicenni alle primarie per noi è identitario",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T16:56:33+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_c557a503-36e5-4196-a9bb-9fe1b6ac7903.html"
-  },
-  {
-   "title": "Fonti Kiev, 'l'esplosione nel palazzo non legata ad un attacco russo'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2026-12-30T16:55:45+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_85d733ef-796f-419d-8bcb-fd52a6a81fb5.html"
-  },
-  {
-   "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T16:51:37+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
-  },
-  {
-   "title": "CNN.com - Transcripts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T16:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kc05lV3czbkJrYmxfTzNsVTgtVEtRMUd3SkdWR3JTOHhqZzZMZkVwSG5ROWhTWFhVMFV6Qm82ejVabzdnX0JaRHRZV0xKWVdGTnNlc05mMVJ1am10WDh5RDg5eGVOeE43ZjhsU2xjT3ZDYy1oREE?oc=5"
-  },
-  {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T16:27:31+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T16:23:27+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
-  },
-  {
-   "title": "Meta AI chief apologizes for disparaging humans",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T16:23:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1kwNkhoX1U3MjJwRWNubzV3NEVzN05BZnNoRi1VY2JnLUM2TXRzUkJqQnFpQUxmVVpSTUJuZ1FkeHlIVUYtOUtaa0h0RkMxWUg0SXhCYWlVQ1dmY3ZDNl82aFNCd3pPSFIzMXQ2cWppWmgxMnNsb0FfNU5WVFlOa05UaWlUeGNCWmlNQkxSLUxXU0FqZG1GM1JsYUVMeEI5Y2U5emtaMGI4b013MnlUSHRjMmVlcnlfYkFXNUZR?oc=5"
-  },
-  {
-   "title": "\"Les salles sont une forme de refuge\" : comment expliquer le succès du cinéma en France en 2026",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T16:16:30+00:00",
-   "link": "https://www.franceinfo.fr/culture/cinema/les-salles-sont-une-forme-de-refuge-comment-expliquer-le-succes-du-cinema-en-france-en-2026_8350067.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T16:12:12+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Meurtre de Marie-Thérèse Bonfanti : le parquet de Grenoble requiert un non-lieu, malgré les aveux du suspect",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T15:57:22+00:00",
-   "link": "https://www.franceinfo.fr/societe/justice/meurtre-de-marie-therese-bonfanti-le-parquet-de-grenoble-requiert-un-non-lieu-malgre-les-aveux-du-suspect_8350181.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T15:56:32+00:00",
-   "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss"
-  },
-  {
-   "title": "House committee weighs war powers resolution over Cuba strikes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T15:47:53+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RyWW9zWS0wWmRneFhFSUF1dnVPVWs0Ym1jOWhKeDRsbW4wZGY1X09DWENqeVNMNl9JbmpLZVhPYkF6UHNQMFRmRzBLUk5Fb1B5Q2R0bGZycGlkSkZPSDRCVi1iRlhscFBtU0pEZFNCdmFnVERFdUF3dDljNVdiZjBGM2x0QlV4eWhqOFZnWnF4VGV3REMtaFUwYl9zQQ?oc=5"
-  },
-  {
-   "title": "\"Je suis allé trop loin\" : Luca de Meo, directeur général du groupe de luxe Kering, s'excuse après avoir qualifié ses plus gros clients de \"fous\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T15:46:05+00:00",
-   "link": "https://www.franceinfo.fr/culture/mode/je-suis-alle-trop-loin-luca-de-meo-le-directeur-general-du-groupe-de-luxe-kering-presente-ses-excuses-dans-une-video_8350115.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Thousands of Americans feared stranded in Cuba after US strikes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2026-12-30T15:42:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3UtZVZfeU81MHlvYmpVTzMxWUxmQVhsMnJaZHAta3JyUnNGV1hVcUY2cjlndTRabHM0c2tGcGdFZ21fdTIyREk5dkt2ZWdKUlExUTEzanpDdXJacFhLdHVwQ1RzbVBPQkpOSmF2ZkNxME8zd3BLSG9DcHVPQzJIc0ZpcWFON1NnSG5WTXhvaFJEOFk4SC1fYWEteUtWQWhUcVpZNS1id19Jdw?oc=5"
-  },
-  {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2026-12-30T15:32:19+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2026-12-30T15:31:35+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
-  },
-  {
-   "title": "Livret A, LEP, LDDS... A quelle date toucherez-vous les intérêts de vos comptes d'épargne ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2026-12-30T15:27:23+00:00",
-   "link": "https://www.franceinfo.fr/economie/livret-a-lep-ldds-a-quelle-date-toucherez-vous-les-interets-de-vos-comptes-d-epargne_8349674.html#xtor=RSS-3-[lestitres]"
   }
  ]
 }
