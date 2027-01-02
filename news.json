@@ -1,33 +1,33 @@
 {
- "updated": "2027-01-02T03:00:25+00:00",
+ "updated": "2027-01-02T10:11:04+00:00",
  "items": [
   {
-   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-02T02:06:00+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
-  },
-  {
-   "title": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days",
+   "title": "Multiple drone attacks target US embassy in Baghdad, Iraqi military says",
    "source": "CNN",
    "lang": "en",
-   "time": "2027-01-02T01:49:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0xQcWhUVTRqUF9hRkctR3U0N2J0Y0twZ2xJNUtJb1lRZzBwck4yZ1oxdXFhYnBUTG4yaFBpbndjdmU2TFljOWhuX2liZVZCc05FQ1RKcGpOSjF2dkVPeC1SUjhPcDlwcW1TZk5WeENNUnE2N3hQajltZWRwdw?oc=5"
+   "time": "2027-01-02T10:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUtJRWRzYVR3Sy1XaHJfQWxMVGlMY2RUdzM2ZHpGTjNKeUppYmY3SVpqdkRpOHczaS1maGZWd1J1MndiTldXM0lVNDloakx1N2c1REU0Vkk3QkItdFJBNGJOekpxN0M1UTBjbGJTZkRuTFBhQXA1dnNQc3hLZkl6Z0xoejl1WmlDbDNkR0xsOXlkV3MxNXp0SVpkcElFejFPN2I1S0FHYTNWM2IxRVJHbDduNjhPRXBxZFdaUUhsRS1wY2o2NjJLRkVR?oc=5"
   },
   {
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T23:42:46+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+   "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
    "source": "franceinfo",
    "lang": "fr",
-   "time": "2027-01-01T20:05:37+00:00",
-   "link": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]"
+   "time": "2027-01-02T10:02:00+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T09:48:13+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T09:33:32+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
   }
  ],
  "breaking": null,
@@ -49,60 +49,60 @@
  "alerted": [],
  "phone": [
   {
-   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "title": "Multiple drone attacks target US embassy in Baghdad, Iraqi military says",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T10:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUtJRWRzYVR3Sy1XaHJfQWxMVGlMY2RUdzM2ZHpGTjNKeUppYmY3SVpqdkRpOHczaS1maGZWd1J1MndiTldXM0lVNDloakx1N2c1REU0Vkk3QkItdFJBNGJOekpxN0M1UTBjbGJTZkRuTFBhQXA1dnNQc3hLZkl6Z0xoejl1WmlDbDNkR0xsOXlkV3MxNXp0SVpkcElFejFPN2I1S0FHYTNWM2IxRVJHbDduNjhPRXBxZFdaUUhsRS1wY2o2NjJLRkVR?oc=5"
+  },
+  {
+   "title": "The blue tsunami is arriving in DC. America’s affordability problems won’t break easily",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T10:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQ1Fwc09mb0liV0Z2MEhjUGRJZFRkZkl2b1hUZ01kYnl0WmF6NndpVklrUkJaSnVoaFd2M3JpTU9wbzdDZTV1dU9tYXcwbzlpSlBTdmZvVEhxRmptUjlHajgzal9kNExVOV91bTBZSUtFLU5M?oc=5"
+  },
+  {
+   "title": "He spent six months interrogating Saddam Hussein. Their conversations offer lessons for today’s volatile world",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T10:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmNIbXJ3OEVzQTJ3c3prMnhIZVg5UFZkVWlrMUVCcnJ5dDd3T19jc1VXcHliTjVtOE1qNjllVVBZVWZUSnhybGdQV0J5Sng0N0p2X18zcnk0S2NXRVlMdFl1LUpUS2ZON3FJZUhGSkRLRFpDdUN5cEQ5YWR4Mlg2Xy13ZkpZRFhD?oc=5"
+  },
+  {
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2027-01-02T02:06:00+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+   "time": "2027-01-02T09:48:13+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
   },
   {
-   "title": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-02T01:49:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0xQcWhUVTRqUF9hRkctR3U0N2J0Y0twZ2xJNUtJb1lRZzBwck4yZ1oxdXFhYnBUTG4yaFBpbndjdmU2TFljOWhuX2liZVZCc05FQ1RKcGpOSjF2dkVPeC1SUjhPcDlwcW1TZk5WeENNUnE2N3hQajltZWRwdw?oc=5"
-  },
-  {
-   "title": "Trump: U.S. Struck Iran in Missile, Aerial and Drone Attack - The Lead with Jake Tapper - Podcast on CNN Podcasts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-02T01:39:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXV6SGl5UjVMYURDZi1mQzU0a3hTSHRXR04wOTJabk9rdHgzTllWdHlBbW1qR1o0WTY5Q3J2ZTFKWS11S3V2WmV3aTc1ZVlZVXg1S1pxdTctY3Z4b184eWdrT3dMbzE2ZjZSVGlHRFctanBxaFNUbmxxblU1XzZQa19fUGswRDNBSlZvS1dKZ3FGWlBpSWRJNHVMQ2NaTUdqWU0xV1MzVndCQQ?oc=5"
-  },
-  {
-   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
    "source": "Al Jazeera",
    "lang": "en",
-   "time": "2027-01-02T01:30:16+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+   "time": "2027-01-02T09:43:48+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss"
   },
   {
-   "title": "Deb Haaland sworn in as first Native American female governor in US history",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-02T01:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlJMMWRGU2lkVjRVSVhSNndWWTFMamdvUUh6WWFobTU2RE9FcEtOMjNEZ3IzWWVKQldCNVhTdWVzUTN2OWdjcmhzT2U2alpBLUxMWTQxY2VYbWpoTU05WFMxRGtVMmlWQWRuZzh6N1pZbkpIbE9TSDdCS1Jnd2hmcU9scm53Tm41VmVCX2J1c1ZWc2V1ZVE?oc=5"
-  },
-  {
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "title": "What we know about US and Israel's latest strikes on Iran",
    "source": "BBC News",
    "lang": "en",
-   "time": "2027-01-01T23:42:46+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+   "time": "2027-01-02T09:33:32+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "title": "Smokejumping and other unusual career paths to new US Congress",
    "source": "BBC News",
    "lang": "en",
-   "time": "2027-01-01T22:20:53+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+   "time": "2027-01-02T08:45:58+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
    "source": "BBC News",
    "lang": "en",
-   "time": "2027-01-01T21:48:47+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+   "time": "2027-01-02T06:53:12+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "podcasts": [
@@ -159,10 +159,23 @@
   "since": "2027-01-01T22:00+04:00",
   "items": [
    {
-    "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T22:32:50+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+    "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
     "time": "2027-01-01T23:15:56+00:00",
     "sources": [
      "Al Jazeera",
@@ -172,11 +185,11 @@
     "breaking": false
    },
    {
-    "title": "Explosions reported in Tel Aviv and Jerusalem",
-    "source": "Al Jazeera",
+    "title": "Damage seen across Iran after renewed US-Israeli strikes",
+    "source": "CNN",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-    "time": "2027-01-01T23:22:52+00:00",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5",
+    "time": "2027-01-01T23:14:56+00:00",
     "sources": [
      "Al Jazeera",
      "CNN"
@@ -184,14 +197,13 @@
     "breaking": false
    },
    {
-    "title": "Multiple people killed, injured by gunfire during New Year’s celebrations",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TQXB4Ykc3ZjI0MHlfNmNCMVFTR1JkNzY2RkQwbXZqRldGbHVKSGZJRmhuVXNRM3VKMmZya1pWR3dFY3o0bUk4dGdIWjdqa0taakdDUlQzZzRwMDRTbkpjMFJRelVpdzRjN1E?oc=5",
-    "time": "2027-01-01T19:52:32+00:00",
+    "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+    "source": "franceinfo",
+    "lang": "fr",
+    "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+    "time": "2027-01-02T07:03:33+00:00",
     "sources": [
-     "BBC News",
-     "CNN"
+     "franceinfo"
     ],
     "breaking": false
    },
@@ -207,24 +219,13 @@
     "breaking": false
    },
    {
-    "title": "Uomo chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
+    "title": "QuatarEnergy sospende operazioni nei propri porti e allontana le petroliere",
     "source": "ANSA",
     "lang": "it",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/uomo-chiama-il-112-e-confessa-di-aver-ucciso-la-moglie-a-cagliari_62051e1a-8e11-49ef-b718-686b6064afcd.html",
-    "time": "2027-01-01T21:58:04+00:00",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/quatarenergy-sospende-operazioni-nei-propri-porti-e-allontana-le-petroliere_1ea03dbf-096a-45a3-b92d-e71866204f64.html",
+    "time": "2027-01-02T10:08:20+00:00",
     "sources": [
      "ANSA"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-    "source": "franceinfo",
-    "lang": "fr",
-    "link": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]",
-    "time": "2027-01-01T20:05:37+00:00",
-    "sources": [
-     "franceinfo"
     ],
     "breaking": false
    }
@@ -234,14 +235,39 @@
   "since": "2027-01-01T22:00+04:00",
   "items": [
    {
-    "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "source": "BBC News",
+    "lang": "en",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T22:32:50+00:00",
+    "sources": [
+     "Al Jazeera",
+     "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
     "source": "Al Jazeera",
     "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+    "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
     "time": "2027-01-01T23:15:56+00:00",
     "sources": [
      "Al Jazeera",
      "BBC News",
+     "CNN"
+    ],
+    "breaking": false
+   },
+   {
+    "title": "Damage seen across Iran after renewed US-Israeli strikes",
+    "source": "CNN",
+    "lang": "en",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5",
+    "time": "2027-01-01T23:14:56+00:00",
+    "sources": [
+     "Al Jazeera",
      "CNN"
     ],
     "breaking": false
@@ -281,33 +307,417 @@
      "CNN"
     ],
     "breaking": false
-   },
-   {
-    "title": "Inside the Cuban military drone facility hit by US airstrikes",
-    "source": "CNN",
-    "lang": "en",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUxTdGpLOXlRTUdYZUltWEp5SmhBNFJGbFI4Q1lOZndKanFOcXBiaXdJa3RSQnRoVmRQQVdySU56RU1qX0VRc1Q0NDdldGw4LXdtTnFnLU9pUXM4M2ozcDJVWE9XTnRseWlGNmx6Mkh5YjdFZGpjTEsydURfSW9Bbml3N3ViblpWZld3ZldUNC1RejdoYnc0?oc=5",
-    "time": "2027-01-01T21:52:45+00:00",
-    "sources": [
-     "CNN"
-    ],
-    "breaking": false
-   },
-   {
-    "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-    "source": "Al Jazeera",
-    "lang": "en",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-    "time": "2027-01-01T23:14:56+00:00",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "breaking": false
    }
   ]
  },
  "breakingLog": [],
  "history": [
+  {
+   "title": "QuatarEnergy sospende operazioni nei propri porti e allontana le petroliere",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T10:08:20+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/quatarenergy-sospende-operazioni-nei-propri-porti-e-allontana-le-petroliere_1ea03dbf-096a-45a3-b92d-e71866204f64.html"
+  },
+  {
+   "title": "Multiple drone attacks target US embassy in Baghdad, Iraqi military says",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T10:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUtJRWRzYVR3Sy1XaHJfQWxMVGlMY2RUdzM2ZHpGTjNKeUppYmY3SVpqdkRpOHczaS1maGZWd1J1MndiTldXM0lVNDloakx1N2c1REU0Vkk3QkItdFJBNGJOekpxN0M1UTBjbGJTZkRuTFBhQXA1dnNQc3hLZkl6Z0xoejl1WmlDbDNkR0xsOXlkV3MxNXp0SVpkcElFejFPN2I1S0FHYTNWM2IxRVJHbDduNjhPRXBxZFdaUUhsRS1wY2o2NjJLRkVR?oc=5"
+  },
+  {
+   "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T10:02:00+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T10:01:26+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "The blue tsunami is arriving in DC. America’s affordability problems won’t break easily",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T10:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQ1Fwc09mb0liV0Z2MEhjUGRJZFRkZkl2b1hUZ01kYnl0WmF6NndpVklrUkJaSnVoaFd2M3JpTU9wbzdDZTV1dU9tYXcwbzlpSlBTdmZvVEhxRmptUjlHajgzal9kNExVOV91bTBZSUtFLU5M?oc=5"
+  },
+  {
+   "title": "He spent six months interrogating Saddam Hussein. Their conversations offer lessons for today’s volatile world",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T10:00:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmNIbXJ3OEVzQTJ3c3prMnhIZVg5UFZkVWlrMUVCcnJ5dDd3T19jc1VXcHliTjVtOE1qNjllVVBZVWZUSnhybGdQV0J5Sng0N0p2X18zcnk0S2NXRVlMdFl1LUpUS2ZON3FJZUhGSkRLRFpDdUN5cEQ5YWR4Mlg2Xy13ZkpZRFhD?oc=5"
+  },
+  {
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T09:48:13+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
+  },
+  {
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T09:43:48+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss"
+  },
+  {
+   "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T09:37:42+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why AI Threats Demand Stronger Defenses",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T09:34:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWxpR0QzNzdUdVE3WV9fdTgtRmVGZ21FUjc5VjA3RnZWRVkyWWNyU0Z4QXc3RUdTMHlQV0RLUGxkVDQzTC03aTZjWXlpUzF0STJ2RlUxTWh3MTItb1ZMbUlYUW9HWEVodXR1dDNGQU1BS1NhZEpUX2k1Zzk2T0hIN05zY2FOYmpWaTZLdmNFTDB4eVE?oc=5"
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T09:33:32+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Frappes en Iran : \"L'essentiel pour Donald Trump est de montrer que la puissance américaine est toujours aussi déterminante et aussi centrale dans le monde\", estime Bertrand Badie",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T09:15:02+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/frappes-en-iran-l-essentiel-pour-donald-trump-est-de-montrer-que-la-puissance-americaine-est-toujours-aussi-determinante-et-aussi-centrale-dans-le-monde-estime-bertrand-badie_8353340.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Damage seen across Iran after renewed US-Israeli strikes",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T09:03:33+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5"
+  },
+  {
+   "title": "Iran pledges military response after new US-Israel attacks on key officials",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T09:03:12+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss"
+  },
+  {
+   "title": "Cnn, l'attacco Usa durerà giorni non ore",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T09:00:30+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/cnn-lattacco-usa-durera-giorni-non-ore_ef806c88-1070-4e89-99f3-fa92f10f3a35.html"
+  },
+  {
+   "title": "Deputato dem, il 3 gennaio introduco articoli per l'impeachment di Trump",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T08:59:58+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/deputato-dem-il-3-gennaio-introduco-articoli-per-limpeachment-di-trump_7f866623-b0f8-4d0e-ab0d-841de47b1bef.html"
+  },
+  {
+   "title": "Eisenkot, 'operazione congiunta, intensa e mirata contro capacità nucleari Iran'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T08:57:56+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/eisenkot-operazione-congiunta-intensa-e-mirata-contro-capacita-nucleari-iran_1d53eca9-0845-41e9-a1ec-b0201714e0e0.html"
+  },
+  {
+   "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T08:57:50+00:00",
+   "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss"
+  },
+  {
+   "title": "Les engrais chimiques désormais interdits aux particuliers",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T08:57:15+00:00",
+   "link": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/les-engrais-chimiques-desormais-interdits-aux-particuliers_8352923.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Media, 'colpito anche l'Iraq, raid a Baghdad, Kerbala e Erbil'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T08:55:33+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/media-colpito-anche-liraq-raid-a-baghdad-kerbala-e-erbil_0084dd20-efc9-49f2-928b-dd63cf4e6737.html"
+  },
+  {
+   "title": "Politics",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T08:53:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRVFhRjhmV2k1Qk91SkQ0TVUwVWlOUE1Id2ZnMThqQkhydlVsdUFCYmFkTDdycU5iLXgtbEZqNHpMUXdudGZ4X0FDSDdDX3FNbndWUDQ4U0YwVkFPVkJEV05YTE93NUNKbGlwekJCUUVyeHJsZU43UW5PeEs5UEhqNmdxZzQ4UjZvaElvV3BNb3hubS0tRXdpS0JESE5xbDNKLWhLaWpib1NPTXBCOUtoRE5qVXlhOGQ4S2xyN3IyazVvLWJjZ01lal9XQnlzekpSbElMMlJBd0xpQ1UtSGpHTjN5bXRIUEhCRld6OW1xWWMyWUZUbThOaGx5azRMV0MxZzExM3hqcw?oc=5"
+  },
+  {
+   "title": "Tajani sente Meloni dopo i primi attacchi in Iran",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T08:51:13+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/tajani-sente-meloni-dopo-i-primi-attacchi-in-iran_fcd6968b-5fa0-48b5-95ed-ae3656003d5c.html"
+  },
+  {
+   "title": "Nyt, 'bunker Khamenei colpito, con lui anche capo delle Guardie Rivoluzionarie'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T08:50:36+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/nyt-bunker-khamenei-colpito-con-lui-anche-capo-delle-guardie_9e6123f9-180d-4fe8-a24d-9d12ed3d4e67.html"
+  },
+  {
+   "title": "Schlein sull'Iran, l'Italia ripudia la guerra, Meloni esca dal silenzio e condanni",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T08:49:47+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/schlein-sulliran-litalia-ripudia-la-guerra-meloni-esca-dal-silenzio-e-condanni_528a46dc-474e-431d-b2c7-f317f366147c.html"
+  },
+  {
+   "title": "Pezeshkian, 'la risposta dell'Iran sarà schiacciante'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T08:49:30+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/pezeshkian-la-risposta-delliran-sara-schiacciante_543b851e-bb4d-45c4-b666-94a11e7eb056.html"
+  },
+  {
+   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T08:48:47+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
+  },
+  {
+   "title": "Smokejumping and other unusual career paths to new US Congress",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T08:45:58+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Media Iran, '8 morti e 68 feriti in attacco a Mashhad'",
+   "source": "ANSA",
+   "lang": "it",
+   "time": "2027-01-02T08:45:10+00:00",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/media-iran-8-morti-e-68-feriti-in-attacco-a-mashhad_5975b549-0952-4175-b682-9d3156e9df77.html"
+  },
+  {
+   "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T08:42:48+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss"
+  },
+  {
+   "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T08:37:02+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss"
+  },
+  {
+   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T08:32:40+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss"
+  },
+  {
+   "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T08:13:06+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss"
+  },
+  {
+   "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T08:01:11+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss"
+  },
+  {
+   "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T07:57:35+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss"
+  },
+  {
+   "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T07:40:24+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss"
+  },
+  {
+   "title": "Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T07:16:44+00:00",
+   "link": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"C'est de pire en pire\" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles iraniens",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T07:03:33+00:00",
+   "link": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/c-est-de-pire-en-pire-apres-de-nouvelles-frappes-americaines-et-israeliennes-en-iran-les-villes-d-israel-sous-la-menace-des-missiles-iraniens_7999868.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T07:00:26+00:00",
+   "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss"
+  },
+  {
+   "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T07:00:06+00:00",
+   "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss"
+  },
+  {
+   "title": "Trump wants all of Latin America to do as he says",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T06:55:13+00:00",
+   "link": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss"
+  },
+  {
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T06:53:12+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Israel on high alert after waves of Iranian missile attacks",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T06:47:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGZrU3hKdzhmR3F5YnYzelhSTlJLeDdQV3VfcVdZd3N2S1dNZG1MNlFIRkM3ZDNMSEpoemYwUjFMeF9tSU9CSDdJdzVBZTNQb2UtSUtYWDJGVXNYajI2aGN1ZWhtWUdXSFQyZV8wQWFETXFoQ2tUck5LNG1vejBaR0s5SGdPNVRZRUlTYndWR3R0WEd2X0tzUDZNTGlQcVJYSG1ocmxwaDNydzhVY20zNjNoR19acmxPVnBzRjloM09zcF9NMGZZdE5EcjRmZw?oc=5"
+  },
+  {
+   "title": "De nouveaux épisodes des franchises Star Wars et Le Seigneur des anneaux, le nouveau film de Justine Triet, les biopics de Johnny Hallyday et Robert Badinter... Focus sur les films les plus attendus en 2027",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T06:24:51+00:00",
+   "link": "https://www.franceinfo.fr/replay-radio/les-experts-cinema/de-nouveaux-episodes-des-franchises-star-wars-et-le-seigneur-des-anneaux-le-nouveau-film-de-justine-triet-les-biopics-de-johnny-hallyday-et-robert-badinter-focus-sur-les-films-les-plus-attendus-en-2027_8326446.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T06:01:22+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T06:01:19+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
+  },
+  {
+   "title": "Tchernobyl, Léon Marchand, Céline Dion… Cinq documentaires marquants de 2026 à voir ou à revoir sur france.tv",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T05:50:36+00:00",
+   "link": "https://www.franceinfo.fr/culture/cinema/documentaires/videos-tchernobyl-leon-marchand-celine-dion-cinq-documentaires-marquants-de-2026-a-voir-ou-a-revoir-sur-france-tv_8321481.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Why did Trump attack Iran now?",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T05:47:36+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss"
+  },
+  {
+   "title": "A new state-funded film in Russia is a hit with Putin but even state media says it sanitizes history",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T05:01:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wV1ZiTlp6eHNhcVFYNzFQQS0yb3hCd2FBV1J6WnBleXA4cjRFTmdLQk9XMGFBV21pak9nZ193VVh5VkY2Y1I0b1FpcUJJVnR2NUNscUk5ZVo0YWthTDhmTTlYeEpSVmJoX09tVGpTc19SejRyTlFDSzgzbw?oc=5"
+  },
+  {
+   "title": "\"You Can See Everything\", \"The Last Pickpocket in New York\", \"Les Cœurs affamés\"... Quels sont les films à voir (ou pas) cette semaine au cinéma ?",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T05:00:03+00:00",
+   "link": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/you-can-see-everything-the-last-pickpocket-in-new-york-les-c-urs-affames-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8350331.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "\"Le Fils idéal\" : Hirokazu Kore-eda s'empare de l'IA pour parler de ce qui fait de nous des humains",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-02T05:00:02+00:00",
+   "link": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/le-fils-ideal-hirokazu-kore-eda-s-empare-de-l-ia-pour-parler-de-ce-qui-fait-de-nous-des-humains_8349704.html#xtor=RSS-3-[lestitres]"
+  },
+  {
+   "title": "Trump believes Iran attack is ‘his closing act’ of the war analyst says",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T04:59:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5"
+  },
+  {
+   "title": "US and Israel launch new strikes against Iran",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T04:53:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORnZJcnM0QVhnMC1zWlZqVE1BeHlUUE8wRGgtZ2kwMG5UTl90ZkhSaXNwdFh1Z2g3bWlVT3VONmF0OENfbXkxNG1wOE5qOHlpZ2FmdnJfLWxpRi1JTzlNVjlvYlpPV2pRWmtiLVd1NUdBb0hVU2JJbktnTnIyYzlncTRmdGQ5X0dFN3BramhaaVhVTXU3cTNVc09qa0FuSVg2b19V?oc=5"
+  },
+  {
+   "title": "US and Israel attack Iran again: What we know so far",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "time": "2027-01-02T04:35:53+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
+  },
+  {
+   "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T03:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5"
+  },
+  {
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T03:28:53+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T02:33:52+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "How Agustín Tapia became the world’s best padel player",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T02:10:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04U3RYdHZDWU94TkthajBnTmZxaWEyV0g0NGJJV1kwOWFnYkVpRlRLYXhpTzFBRXJUZTB4TXoxODYxd0tjMDZvSlBjTElGS052R3hwMF9EUFFUZEFOMGRCY3NCVVRyLU5BV3BWSFoxV1lTZHlycFhIa05TR190UQ?oc=5"
+  },
+  {
+   "title": "JetBlue plane lands with front landing gear up in Florida",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T02:10:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXY3cTVhbU04Nk5YS3lsMThZM1o3UE9TZ2lNMFhnYlRoQ0RRSnQxaF9QWU9Gc2MxT3Bad00wRGhVX2hHSG8yWHVXbXBGMnlPZ0pQcHZ5YTFyRGRreWE4UnFEOG5tQ1Jub0s3RU9Id0hYWnB5RWVVQTNha1hnUWh4Q0xpQ0xwSWU4ckhBTGZOY1dLaVB4VEVOOWN0aWxieWJtZEs1TnIzaHo4NGJWZlE?oc=5"
+  },
   {
    "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
    "source": "Al Jazeera",
@@ -321,6 +731,13 @@
    "lang": "en",
    "time": "2027-01-02T01:49:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0xQcWhUVTRqUF9hRkctR3U0N2J0Y0twZ2xJNUtJb1lRZzBwck4yZ1oxdXFhYnBUTG4yaFBpbndjdmU2TFljOWhuX2liZVZCc05FQ1RKcGpOSjF2dkVPeC1SUjhPcDlwcW1TZk5WeENNUnE2N3hQajltZWRwdw?oc=5"
+  },
+  {
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T01:47:25+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Trump: U.S. Struck Iran in Missile, Aerial and Drone Attack - The Lead with Jake Tapper - Podcast on CNN Podcasts",
@@ -349,6 +766,13 @@
    "lang": "en",
    "time": "2027-01-02T01:29:08+00:00",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+  },
+  {
+   "title": "How Pepsi lost its fizz in the soda wars",
+   "source": "BBC News",
+   "lang": "en",
+   "time": "2027-01-02T01:07:52+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "California hit by flash floods on New Year’s Day",
@@ -400,11 +824,25 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcFY2Nm5haVBkbVBCcTdRWnhrd1ZIS0F5VEVuVjdUUFFkX1VqX1c2cXlqdnNOVFhrUUszZlJva0MtcC1RNFZtWDBHdWt0SmhVUG9zczJuaFdBMkhWeDVJV1pLN1FfN09vYmsycU8zUlJjejliSnlPUnFrV0dJRjdHampuX19kbENHclhnbHlXV3pkd2NNNWlBdUZUb3o4OXp5Q2EwMENzbFB2RDBYLXV3bG14NGQ0NlZNdEVpNGMwZnNCSE0zLUhYMTh5NW5UUVN1Xzc2RU9FQThldWJ1MXc?oc=5"
   },
   {
+   "title": "CNN.com - Transcripts",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-02T00:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WakJ2VWhBaXB1Z2FOdlh1OEZBTTlDbHpXQkZJU2VtdWlMTTN0Z3pyY1A2WDM5R2NvTEZLYW5OSzg2RXJta2hzVGVOWktuZC1Pcno5Wk9wNjVqdHZNRG9hNDRYWVRLMU1oVjZacy1VZw?oc=5"
+  },
+  {
    "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
    "source": "Al Jazeera",
    "lang": "en",
    "time": "2027-01-02T00:00:00+00:00",
    "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+  },
+  {
+   "title": "- CNN",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-01T23:54:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1dCem9TTEI1OFdWY3VDN3loaGFNTS05bF9CemMxMzlYNl9KdGE5cG1Xc1hOM2g1VERBLXJPSGZwaFVxT01JSW9semlrVUZ0alE5N2R3SHhwSmZMNzFVTUVucFRXTUNSY21GRzNKWjh0V0p6TnZ3bmtoaWhnWWVxazNmaDRubW9nX0JJcg?oc=5"
   },
   {
    "title": "CNN witnesses air raid sirens sounding in Tel Aviv",
@@ -488,14 +926,14 @@
    "source": "CNN",
    "lang": "en",
    "time": "2027-01-01T22:35:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taTFxcmRDNEpwdXU4N3h0alhieHlMWHNfQkNOZTR3MXdZdjd4UlYxVnUwT0Z1bllaSXk3NnV3S3VxeXQzaDBLakV0SUtQWWJIem1CNnBVZkVSTlRUS2J3SS0xXzAzcEU1M3c?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jck1kVk5tREF0eF9Fa1FYcXVoWWVsa0VWNDRpWUVzakJIM0trb3JoQmVHcTlUWEF1dl9DMlJHUTdRMkpRRWlscXYwaHpRMHlobXlKSEI1NUhFTTFkVGhKY3F3eHF4aWhyVVhaMGJZWQ?oc=5"
   },
   {
    "title": "JetBlue flight lands with collapsed front landing gear at Fort Lauderdale airport",
    "source": "CNN",
    "lang": "en",
    "time": "2027-01-01T22:35:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jck1kVk5tREF0eF9Fa1FYcXVoWWVsa0VWNDRpWUVzakJIM0trb3JoQmVHcTlUWEF1dl9DMlJHUTdRMkpRRWlscXYwaHpRMHlobXlKSEI1NUhFTTFkVGhKY3F3eHF4aWhyVVhaMGJZWQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYlBEQ0NkQ19NT0JoOUxLN1VCaWNYN2VQXzBKd215OWhSMTdWTncxRmZ5MTU4eXBEYVo2UmxKbl9ON2M0TXE3eUEtT1NPWV9NR1ZuZjVrZ3pIVVVST1hSbFBiMkZaR0tpX1pVdzd1RVp5eGdSbTA2SVU2VEV6cE9jS1hNTVFVX3pmVklRcXVDVjZZckNkZnpjQ1JWN2Vuc28xWkVZT3lNTDJOc2pHZWoxQndkTmdvMm1qdkJVdmMxMDZMbmJYQzhyT0lFSXhmOWF4SUU5UVB2bkRMM2pLWVJF?oc=5"
   },
   {
    "title": "Did Iran supply Cuba with drones? What we know about US claims",
@@ -544,7 +982,7 @@
    "source": "CNN",
    "lang": "en",
    "time": "2027-01-01T21:50:31+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONXg4am1BZnpxdzFOelJwc2tDbFpTcy0tZ3czeXF4Y3FCS2I4dXdkZVBiQnlzYXVrS3lSMWY5UjJ6cUdUVDA3Umd3UXRaV1U0TXlkODZOYnZza3pTQzRNQi1rdXNLOXA2LXUtZXVSQkoyZkhoZTkzYUFSbGVHUzhpTzR5N3RaQU1YUlROUlBnZ3FIb1kweVB1MWsxaw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWVFMmtKVGhWLTlpcU9zdVFTNVo2azVTNXlrVHc5SzFuQ21fdW56TWEwSXRQMkJ3TlVVakQ0dlN6d0lfdlBoZWc2cnFSNTlFNnEzZHFld2hESWtRRDNKTS1WWTJhX1BUdDdScHV5M1FMbm1nODFpQ1FjT1hrWVhzMm12bTlsSEtmcmhkNlg2dFVoNUNsVU1yZEVQZmltVEVo?oc=5"
   },
   {
    "title": "Several injured after truck explodes in New York",
@@ -568,18 +1006,18 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
   },
   {
+   "title": "Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue",
+   "source": "franceinfo",
+   "lang": "fr",
+   "time": "2027-01-01T21:45:04+00:00",
+   "link": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-[lestitres]"
+  },
+  {
    "title": "The Situation Room with Wolf Blitzer and Pamela Brown",
    "source": "CNN",
    "lang": "en",
    "time": "2027-01-01T21:41:47+00:00",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTGc4aEdDbDNhMnljdW9jZEdZSWpZeGlOUXRlQ0pabmVxSWhaOUtpUU8zcW9FVVB3ZW85V0ViZUViNDhySno2MkIwUlR2Q09yX2VmLUVMc0NfY29zbV9LejZUSVU3aTFHQXVWb1Q3Vms2dlMzNkRJbmxONmpFaDh1QTVSREZGMFp0QUR5MFd2U0tGeFc5RXJTWXBYeTNzY0V6OWszVDlUU2JtWmt0YjdMbDhpcHlaYkRUZ3dzSWprRUFSRXJDZGZLaC1qT3F6OU0?oc=5"
-  },
-  {
-   "title": "CNN.com - Transcripts",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T21:36:03+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vZzlaT3pac0FidFhpTnNlMzhLV1JhNnhIc094RkhDbWRMYnlrREFrc2dtTXR0S09acXZoMU5QQWZjWVdLbW0zSFQ5aGRjWDV5d09uWVRqLTJVWlpPX3lmY1J4MVppclZxeW1yeXJGSQ?oc=5"
   },
   {
    "title": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
@@ -593,7 +1031,7 @@
    "source": "CNN",
    "lang": "en",
    "time": "2027-01-01T21:34:16+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFByRUt1bXMxVFZuT3E2ZGowbVZvWmJxMlpZUEp0b0lwMHdndFRvbXRkRml1YnUwV3BzdmRjNjRHMzR0SHFJdFNHd24yYzQwM3J5dkR2dHRESlRBNmphVUY2c3J0eXQzMUhWd2xzMjV2dTlsTmluOE82LTF4M1daaFkxMFZNak91c3NKRGZFaXJieFhJNGdFU0Z3aWVsUmNMaUE?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbHczdE5ZdFBtQU9RU2NCUkRiemdxTDF2X2JKNUp1T0hrQk1IRi1mWFJBT1F2WnlDWDZJbk9VYzU1aE1Ta1VSUWRhOXBaZlNrLTJmbWRQVkxwZkNOQ1RaVUJrSERMbUNwaDFuc2RjTGI0MTdIazFvSVM4cmwxbm5iNTFKYjJidjZZWkQwb2hPYzc5M19tY0RiV1pWMVo?oc=5"
   },
   {
    "title": "French police investigate new year explosion that injured dozens",
@@ -603,11 +1041,25 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
   },
   {
+   "title": "Latest Videos",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-01T21:24:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnlMdWthYlBIem10ZGVsS29wNWg0WHJwaUJJbXFiWkl6bXhBbzZKcER6WU1JbDI1aE9Ed1BESVlqWDctOUV6ajZIbFhxblhWal9uQ2s4ak1LekNudmJNaHNHNEZCd0UyRUFYR2VUTFA2bVlPdTc5RG4xU1IxUmJqN2ZySzFHOVNWNEE?oc=5"
+  },
+  {
    "title": "Life-threatening flooding rain spreads across Southern California",
    "source": "CNN",
    "lang": "en",
    "time": "2027-01-01T21:24:12+00:00",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFhwUGN0WXdxX3ZXaDZQblNLUFpGUkxNOEhxWnkyb2lGMGh6VnhEXy1WYm41WnVuVDdLOE1LOTFjYWoyUG13SHBFSXJOdWVLSlI1R0tJamRQRGNTalFrTGtuMUtFVlM1OEo0UDlsR2FKTDFBUm1SdEUwazVaU1lnMzVyNUdkUQ?oc=5"
+  },
+  {
+   "title": "Videos",
+   "source": "CNN",
+   "lang": "en",
+   "time": "2027-01-01T21:24:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMXJwaFVtem5TaFBwdFhWWWY1dVpHaDlXUjIyeU1SN0tFWXJxWGs0X3IxcTU3ODJleWE4TDF2VnZ2aDJNYlM4QTY2S2VFSnU0MzJiaUljcmJ0dGdJa18yX2pUZ3JOWmNhdVV2Y1JqNXBfY3ZwU2E2Smo1OUZEeU1KQlp6Q3VYc2hmZndwZndsN0VuRDNZYnVF?oc=5"
   },
   {
    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -643,13 +1095,6 @@
    "lang": "en",
    "time": "2027-01-01T20:18:34+00:00",
    "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
-  },
-  {
-   "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T20:05:37+00:00",
-   "link": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]"
   },
   {
    "title": "Thousands take part in Dutch new year dive into sea",
@@ -769,566 +1214,6 @@
    "lang": "en",
    "time": "2027-01-01T18:18:02+00:00",
    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "US intelligence letter stops short of calling Cuba’s drone program a direct threat to the homeland",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T17:45:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHgxamhvVThfLTdoSmNQMWFfU2J4UlRFT0Y5YWc5Y1ZvNkJ2LWJuaXMtUmk0R0FDRV96NDNPMEpWd09UdFNBbWdaYkluZnA4U08weDJjcHpROTVLZkZsYkhnVFdNM2RId29MLUs1WnB3QVVMeHFKZ3VOcXowWHNSWkZHak52TEVkTld5MWs5OEtCSE1vWkhBelFR?oc=5"
-  },
-  {
-   "title": "Cuba relying on China to develop drones, US intel assessment claims",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T17:42:13+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
-  },
-  {
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T17:37:50+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T17:33:51+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss"
-  },
-  {
-   "title": "Le suspect interpellé après l'assassinat de Joseph Menconi reste silencieux en garde à vue",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T17:23:22+00:00",
-   "link": "https://www.franceinfo.fr/societe/justice/le-suspect-interpelle-apres-l-assassinat-de-joseph-menconi-reste-silencieux-en-garde-a-vue_8352728.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T17:15:45+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Inside Havana shipyard targeted by US strikes",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T17:12:38+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "New Year floods and landslides hit Indonesia",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T17:11:11+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss"
-  },
-  {
-   "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T17:06:40+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss"
-  },
-  {
-   "title": "Media, via libera commissione a piano Trump su quattro progetti a Washington",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T17:05:23+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/media-via-libera-commissione-a-piano-trump-su-quattro-progetti-a-washington_1b4fab57-e863-444d-a899-4bc8e1a27f35.html"
-  },
-  {
-   "title": "Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T16:58:34+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_2bb242a0-0168-4089-bdb3-3f6df45dda2d.html"
-  },
-  {
-   "title": "Le groupe britannique The Who annonce la sortie d'un album en 2027",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T16:57:34+00:00",
-   "link": "https://www.franceinfo.fr/culture/musique/le-groupe-britannique-the-who-annonce-la-sortie-d-un-album-en-2027_8352707.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Ufficiale cubano, 'droni nel sito bombardato dagli Usa erano solo a scopo difensivo'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T16:57:31+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/ufficiale-cubano-droni-nel-sito-bombardato-dagli-usa-erano-solo_d5fc7a7b-9338-454c-b8a8-630ff68056e1.html"
-  },
-  {
-   "title": "Israeli tanks advance in southern Syria on first day of 2027",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T16:47:45+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
-  },
-  {
-   "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T16:41:52+00:00",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T16:37:30+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T16:31:35+00:00",
-   "link": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Chinese astronauts ring in 2027 from orbit",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T16:30:47+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss"
-  },
-  {
-   "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T16:27:30+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T16:22:45+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "CNN Newsroom",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T16:18:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Fc05IR0I3VkE0b0RFNkozV0hmcGs4ejcwZE56MHc0VEIwT1BILWRKMVBZMVM1RXUwV3ZtVTd5TDAybV9qRVp1MEFTNDhmQnBCLXBGeTJHSEVOR3VIR25sZ0FxalM5TWplSlBZcnJHcUc?oc=5"
-  },
-  {
-   "title": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électrique",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T16:11:15+00:00",
-   "link": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Louie Pérez, cofondateur du groupe Los Lobos et artisan du succès de \"La Bamba\", est mort à 73 ans",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T16:10:52+00:00",
-   "link": "https://www.franceinfo.fr/culture/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-artisan-du-succes-de-la-bamba-est-mort-a-73-ans_8352629.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Sept blessés dont trois enfants, après un incendie d'origine pour l'instant inconnue dans un immeuble",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T16:02:58+00:00",
-   "link": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hauts-de-seine/sept-blesses-dont-trois-enfants-apres-un-incendie-d-origine-pour-l-instant-inconnue-dans-un-immeuble-3474140.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Fontana, dal Papa monito a un uso responsabile dell'intelligenza artificiale",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T16:02:15+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/fontana-dal-papa-monito-a-un-uso-responsabile-dellintelligenza-artificiale_8f25057c-4581-4580-824e-1b7a822abc9a.html"
-  },
-  {
-   "title": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T16:02:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUNVeUlYcmdJS3NxNkt2VVQ0aDU4YzgyOXVzTzhfNG1EZW9najJDZnZSNlB2QnJ4dWZCQk5ZcF9fN3pBWG1CaVQ4dXlIekVXTTFMYzZGRVJzQ3hEbC1FY0xVc25wREdwNW52N1lLbVNXbVF0U1VLdHhlSEd0aW1aSnUzdk1vZVhlbnBYYlFnQ3NjM2dma3l5OFc3MTBKSEdPdUM0U2R4Qk9oTV9iOHJ0MzZuS3VZckJBWERDRjk4Nm1nNGk3Zm9QYnZ3?oc=5"
-  },
-  {
-   "title": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T16:02:00+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_96f5f080-7c13-4742-a476-629f8efa3646.html"
-  },
-  {
-   "title": "CNN News Central",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T16:00:26+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zQ0hUYTJ1dFBxNV94WTVRdTlKOVh5WXNvdk1fRVlKalRlY29URlU2dTlqT0JnOFNWUkR4OThnWXVYVjdheXpjR3A1S2tMaFppM0dYT3o5aDRITU54Z2czT2lkcEFoekhoa2EtRlRibGI?oc=5"
-  },
-  {
-   "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T16:00:13+00:00",
-   "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss"
-  },
-  {
-   "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T15:48:31+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss"
-  },
-  {
-   "title": "Kashmiri man mourns 28 family members killed in avalanche",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T15:42:13+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss"
-  },
-  {
-   "title": "Oggi Cuba celebra il 68mo anniversario della rivoluzione",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T15:35:55+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/oggi-cuba-celebra-il-68mo-anniversario-della-rivoluzione_762fb46d-63e3-4e08-b380-4acba55f6050.html"
-  },
-  {
-   "title": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T15:32:21+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/procura-stato-israele-uso-granate-stordenti-in-proteste-e-una-risposta-proporzionata_553a71ac-a3bc-4867-8725-001048c75f15.html"
-  },
-  {
-   "title": "\"C'est magique !\" : le nouvel An sur les Champs-Élysées, étape obligée pour de nombreux touristes et Parisiens",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T15:30:37+00:00",
-   "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/reportage-c-est-magique-le-nouvel-an-sur-les-champs-elysees-etape-obligee-pour-de-nombreux-touristes-et-parisiens_8352134.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "In Francia 52mila utenze al buio per la tempesta Eric",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T15:30:34+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/in-francia-52mila-utenze-al-buio-per-la-tempesta-eric_ebcf1fb3-e895-41d8-bda5-ca8a587ad454.html"
-  },
-  {
-   "title": "Cuba’s Castro makes first address since US attack",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T15:30:23+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss"
-  },
-  {
-   "title": "Rock français : cinq groupes prometteurs à écouter ou à voir en concert en 2027",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T15:29:05+00:00",
-   "link": "https://www.franceinfo.fr/culture/musique/rock-francais-cinq-groupes-prometteurs-a-ecouter-ou-a-voir-en-concert-en-2027_8339717.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Crans-Montana, presidente Svizzera 'famiglie hanno diritto a giustizia'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T15:26:55+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/crans-montana-presidente-svizzera-famiglie-hanno-diritto-a-giustizia_25e3ecc5-d659-40a3-8200-12043f4d98c8.html"
-  },
-  {
-   "title": "Un chef russe, un ballet dans l'Académie des sciences, les Petites Chanteuses de Vienne… Voici dix instantanés marquants du prestigieux concert du Nouvel An 2027 à Vienne",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T15:24:13+00:00",
-   "link": "https://www.franceinfo.fr/culture/musique/un-chef-russe-un-ballet-dans-l-academie-des-sciences-les-petites-chanteuses-de-vienne-voici-dix-instantanes-marquants-du-prestigieux-concert-du-nouvel-an-2027-a-vienne_8352389.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T15:21:46+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Crans-Montana, ambasciatore italiano 'spero in sentenza entro il 2028'",
-   "source": "ANSA",
-   "lang": "it",
-   "time": "2027-01-01T15:16:38+00:00",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/crans-montana-ambasciatore-italiano-spero-in-sentenza-entro-il-2028_35cea488-b2ae-4d16-a307-2a02d0c0eab9.html"
-  },
-  {
-   "title": "Tens of thousands rally in Istanbul in support of Palestine",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T15:14:24+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss"
-  },
-  {
-   "title": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T15:01:01+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSTJpMzVHQno5TU9NRnVsYWlBSjVKTEN0Y0syZ3BmX3c0RWtoa3JOTkU5U3BCQ2VJaWljVVpGVkx2Mmk1SEdBM0ZMbFVwVTFSMWdRaExCX3p6enBJV20zbVh4a1NWNk9kSXd4Sjl0YnBRZXdQYW5zQQ?oc=5"
-  },
-  {
-   "title": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T14:58:22+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T14:57:25+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss"
-  },
-  {
-   "title": "\"Nous allons voir si c'est efficace\" : la Grèce devient le premier pays européen à interdire les réseaux sociaux au moins de 15 ans",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T14:56:30+00:00",
-   "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/nous-allons-voir-si-c-est-efficace-la-grece-devient-le-premier-pays-europeen-a-interdire-les-reseaux-sociaux-au-moins-de-15-ans_8352503.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T14:51:36+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss"
-  },
-  {
-   "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T14:47:35+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss"
-  },
-  {
-   "title": "À Marseille, le corps calciné découvert mercredi est celui d'un adolescent de 15 ans qui a reçu quatre coups de couteau",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T14:44:34+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/a-marseille-le-corps-calcine-decouvert-mercredi-est-celui-d-un-adolescent-de-15-ans-qui-a-recu-quatre-coups-de-couteau_8352551.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T14:39:55+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T14:35:31+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss"
-  },
-  {
-   "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T14:33:53+00:00",
-   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T14:16:47+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
-  },
-  {
-   "title": "Israeli strikes kill at least 19 in Gaza in highest daily toll since Eisenkot took office, health officials say",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T14:13:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSTJpMzVHQno5TU9NRnVsYWlBSjVKTEN0Y0syZ3BmX3c0RWtoa3JOTkU5U3BCQ2VJaWljVVpGVkx2Mmk1SEdBM0ZMbFVwVTFSMWdRaExCX3p6enBJV20zbVh4a1NWNk9kSXd4Sjl0YnBRZXdQYW5zQQ?oc=5"
-  },
-  {
-   "title": "A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T14:01:17+00:00",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T14:00:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oblhJdXExWFRxdmZ3dWg3YS1LalhERFZKX3pnX203aEJLZTc0dVNCcUFaNjJEdEFwLW1sRUJCMDFaRE93Q0Fna2xQRHVqaVY0M21IdmdMVjc1RjBuRUJFOEZXaEdWZm4ybW44VzlOd0xlYk9N?oc=5"
-  },
-  {
-   "title": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T13:56:47+00:00",
-   "link": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T13:54:17+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss"
-  },
-  {
-   "title": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T13:46:44+00:00",
-   "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss"
-  },
-  {
-   "title": "Trump says ‘good chance’ of working with Democrats",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T13:33:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1hJRElRZmlDaGVBUFU0Q1dQM1pqM3c2bWQ4cjdfcXFsaHRmLVc1T0s3bUZUWVhVNGdWTVNSQlNuWTVvaUJjeV9yQWJ3VDNTYTJtQjlfX01kWTdiaG9FVzMxb20zbUJvS2J3anJEcHJOdDdyTzhWMFBSZDA2UWdDdzFNTU5SbmtsenZJOC12Zl9mLXdnbXRHS09fdUZCT2dl?oc=5"
-  },
-  {
-   "title": "Lil Jon reflects on losing his son",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T13:30:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUxSUHRYUTZwOXZrYzc2ZXVsWmJPU2tub2s5cGJXOGozVXQwTTB0R1VUU1pWZ3htSEs2SFdzSmExaUlnVUVFSURSZ1BQaTVrNVU2bC1QcG5GSkxyNVpvRTBwcWhIYzRNeUhXbVJVa1cwQWZySklUcmNtdEhVSmlJOWlPSm94T1Bn?oc=5"
-  },
-  {
-   "title": "Pope Leo warns against ‘worship of power’ in New Year address",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T13:25:57+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss"
-  },
-  {
-   "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T13:22:14+00:00",
-   "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
-  },
-  {
-   "title": "2026: Al Jazeera’s year in numbers",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T13:20:49+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss"
-  },
-  {
-   "title": "Iran to host meeting with five regional countries: Why it matters",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T13:20:02+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss"
-  },
-  {
-   "title": "\"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T13:13:07+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/accident/reportage-on-aurait-dit-une-bombe-dans-l-oise-les-habitants-de-montataire-choques-apres-l-explosion-durant-un-traditionnel-feu-du-nouvel-an_8352413.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T12:54:02+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
-  },
-  {
-   "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T12:52:59+00:00",
-   "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss"
-  },
-  {
-   "title": "Explosion lors d'un feu de joie pour le Nouvel An dans l'Oise : \"Aucune piste n'est écartée\" après un \"effet blast\"",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T12:48:42+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise-aucune-piste-n-est-ecartee-apres-un-effet-blast_8352422.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T12:41:03+00:00",
-   "link": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
-   "source": "franceinfo",
-   "lang": "fr",
-   "time": "2027-01-01T12:40:06+00:00",
-   "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]"
-  },
-  {
-   "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T12:26:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbGhYSmxWdnY5cUFRN1hGVnlSUkZpTS1tUzZBZHdRX3NTemtOQWZXeDdvdWhzWVRab1NHcFg0cTVZUTd6LVJuaHIwMWdHd1JqeEhZQnlnLUpPOTA5cWVGSGJtZ0w4NjN2R0ZSQzAxUmtxcHFUbWxabm1n?oc=5"
-  },
-  {
-   "title": "Trump says Iran is \"misbehaving\" as he weighs new strikes",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T12:23:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTFkV0U3Z28xSFpPN1dhQ3lYNUhkSV9kaUFaVXktdk5nclozenRnTU05c05WeDdxRURxRExoT1pTTzJWU0plWVNtYzNZT3VEc09YbGt2Z0htTnJnVUtic2RWRU01WngtemM3VXdwLUh2SWhhN3k2YXRiUVJlaDhLV1R6dVZTSTZQS0JGMFlR?oc=5"
-  },
-  {
-   "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T12:16:53+00:00",
-   "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T12:11:38+00:00",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fX0p6dHFWcElGSzhCTkM3MENzMHpnb24xNjlfZHR2cnJscndIQUdHRXZ0aEN6YnNSZE9kWC1TM1h2N2E4Q3l5ekxRRkp4WlVQcU1oallJVWtCaEUxN3U3c1JSd0lwMVBhckhWTldGcDNLdEFUcjFZMw?oc=5"
-  },
-  {
-   "title": "Lil Jon joins CNN for New Year’s Eve celebration",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T12:11:02+00:00",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR19XNmU2Q01JbVZIUXRIalBhU3lEUnJQZlVhZzRCNU5BdDNJN2NoYjNiN3BYTWg5T2pCU2FLbmQ2a3lMMzJBNnktUllNNXg2NlVwR0IwUTljS0RNMjR6U0ROZU9nczRKaGJ5OGwzNTc4aVF3Y2ZvMEh2cGpwa2I1SHoyYjFBMndvLU9OX1pKOHYtaWNKNlZMZ094bFgzeGM?oc=5"
-  },
-  {
-   "title": "Indian-administered Kashmir mourns avalanche victims",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T12:01:22+00:00",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss"
-  },
-  {
-   "title": "Ethiopia’s elusive quest for regional hegemony",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "time": "2027-01-01T11:59:41+00:00",
-   "link": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss"
-  },
-  {
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "source": "BBC News",
-   "lang": "en",
-   "time": "2027-01-01T11:47:07+00:00",
-   "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-   "source": "CNN",
-   "lang": "en",
-   "time": "2027-01-01T11:42:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXo4Rm4tSnNmYlBDRWFJeDhYTS1TdWI2ZXNHZllqaE03VEttQkpJZ0NIUFR5SWxpV2NraE9TUmdYcXA1b1RZQUczZGRyWUM5dDRFalJSZW1yVHp2UnMzZHpHSGRWUHRRVVBPX0pMdk44QVoxdXVMbEd5dG1SMzAtWA?oc=5"
   }
  ]
 }
